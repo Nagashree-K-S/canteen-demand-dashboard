@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CanteenDemand"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "67d6e382-8f7b-5ee3-b564-b3e41c0583f5"
+  }
+}

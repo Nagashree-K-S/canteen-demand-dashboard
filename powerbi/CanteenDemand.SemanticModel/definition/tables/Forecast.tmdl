@@ -1,0 +1,72 @@
+/// Forecasts for every method: past test weeks and next week.
+table Forecast
+
+	column 'Service date'
+		dataType: dateTime
+		isHidden
+		formatString: d mmm yyyy
+		summarizeBy: none
+		sourceColumn: Service date
+
+	column 'Session ID'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Session ID
+
+	column Period
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Period
+
+	column Method
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Method
+
+	column 'Is chosen'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Is chosen
+
+	column 'Forecast value'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Forecast value
+
+	column 'Actual value'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Actual value
+
+	column 'Low value'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Low value
+
+	column 'High value'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: High value
+
+	partition Forecast = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "fact_forecast.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+				    Picked = Table.SelectColumns(Source, {"date", "session_id", "period", "method", "is_chosen", "forecast", "actual", "low", "high"}),
+				    Renamed = Table.RenameColumns(Picked, {{"date", "Service date"}, {"session_id", "Session ID"}, {"period", "Period"}, {"method", "Method"}, {"is_chosen", "Is chosen"}, {"forecast", "Forecast value"}, {"actual", "Actual value"}, {"low", "Low value"}, {"high", "High value"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Service date", type date}, {"Session ID", Int64.Type}, {"Period", type text}, {"Method", type text}, {"Is chosen", Int64.Type}, {"Forecast value", type number}, {"Actual value", type number}, {"Low value", type number}, {"High value", type number}}, "en-US")
+				in
+				    Typed

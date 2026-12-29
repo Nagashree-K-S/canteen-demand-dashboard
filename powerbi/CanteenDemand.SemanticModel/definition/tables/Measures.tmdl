@@ -1,0 +1,148 @@
+/// All calculations live here, so each number is defined once.
+table Measures
+
+	/// All bookings, whatever happened to them.
+	measure Bookings = COUNTROWS(Booking)
+		formatString: #,##0
+		displayFolder: Bookings
+
+	measure Collected = CALCULATE([Bookings], Booking[Status] = "Collected")
+		formatString: #,##0
+		displayFolder: Bookings
+
+	/// People who came but found their dish finished.
+	measure 'Sold out' = CALCULATE([Bookings], Booking[Status] = "Sold out")
+		formatString: #,##0
+		displayFolder: Bookings
+
+	measure 'No-shows' = CALCULATE([Bookings], Booking[Status] = "No-show")
+		formatString: #,##0
+		displayFolder: Bookings
+
+	measure Cancelled = CALCULATE([Bookings], Booking[Status] = "Cancelled")
+		formatString: #,##0
+		displayFolder: Bookings
+
+	/// People who came for a meal, whether or not they got it. This is what we forecast.
+	measure 'Meals wanted' = CALCULATE([Bookings], Booking[Status] IN {"Collected", "Sold out"})
+		formatString: #,##0
+		displayFolder: Bookings
+
+	measure 'Sold out %' = DIVIDE([Sold out], [Meals wanted])
+		formatString: 0.0%
+		displayFolder: Bookings
+
+	/// Share of bookings not cancelled whose owner never came.
+	measure 'No-show %' = DIVIDE([No-shows], [Bookings] - [Cancelled])
+		formatString: 0.0%
+		displayFolder: Bookings
+
+	measure 'Days with bookings' = DISTINCTCOUNT(Booking[Service date])
+		formatString: #,##0
+		displayFolder: Bookings
+
+	/// Average per open day, so short months compare fairly.
+	measure 'Meals wanted per day' = DIVIDE([Meals wanted], [Days with bookings])
+		formatString: #,##0.0
+		displayFolder: Bookings
+
+	/// Used for the busy-times chart.
+	measure 'Meals collected per day' = DIVIDE([Collected], CALCULATE([Days with bookings], ALL(Booking[Collection time])))
+		formatString: #,##0.0
+		displayFolder: Bookings
+
+	measure 'Portions prepared' = SUM(Production[Prepared])
+		formatString: #,##0
+		displayFolder: Kitchen
+
+	measure 'Portions served' = SUM(Production[Served])
+		formatString: #,##0
+		displayFolder: Kitchen
+
+	measure 'Leftover portions' = [Portions prepared] - [Portions served]
+		formatString: #,##0
+		displayFolder: Kitchen
+
+	/// Share of cooked portions nobody ate.
+	measure 'Leftover %' = DIVIDE([Leftover portions], [Portions prepared])
+		formatString: 0.0%
+		displayFolder: Kitchen
+
+	measure 'Leftover cost' = SUMX(Production, (Production[Prepared] - Production[Served]) * RELATED(Dish[Unit cost (INR)]))
+		formatString: "₹"#,##0
+		displayFolder: Kitchen
+
+	/// Last day with booking data.
+	measure 'Latest day' = CALCULATE(MAX(Booking[Service date]), ALL(Booking))
+		formatString: ddd d mmm yyyy
+		displayFolder: Today
+
+	measure 'Meals wanted, latest day' = VAR LatestDay = [Latest day] RETURN CALCULATE([Meals wanted], 'Date'[Date] = LatestDay)
+		formatString: #,##0
+		displayFolder: Today
+
+	measure 'Portions prepared, latest day' = VAR LatestDay = [Latest day] RETURN CALCULATE([Portions prepared], 'Date'[Date] = LatestDay)
+		formatString: #,##0
+		displayFolder: Today
+
+	measure 'Leftover %, latest day' = VAR LatestDay = [Latest day] RETURN CALCULATE([Leftover %], 'Date'[Date] = LatestDay)
+		formatString: 0.0%
+		displayFolder: Today
+
+	measure 'Sold out %, latest day' = VAR LatestDay = [Latest day] RETURN CALCULATE([Sold out %], 'Date'[Date] = LatestDay) + 0
+		formatString: 0.0%
+		displayFolder: Today
+
+	/// First open day in the plan.
+	measure 'Next cooking day' = CALCULATE(MIN('Cooking plan'[Service date]), ALL('Cooking plan'))
+		formatString: ddd d mmm yyyy
+		displayFolder: Today
+
+	/// Forecast plus buffer, rounded up for each dish.
+	measure 'Portions to cook' = SUM('Cooking plan'[Recommended value])
+		formatString: #,##0
+		displayFolder: Plan
+
+	/// Forecast before the buffer.
+	measure 'People expected' = SUM('Cooking plan'[Forecast value])
+		formatString: #,##0
+		displayFolder: Plan
+
+	measure 'Portions to cook, next day' = VAR PlanDay = [Next cooking day] RETURN CALCULATE([Portions to cook], 'Date'[Date] = PlanDay)
+		formatString: #,##0
+		displayFolder: Today
+
+	measure 'People expected, next day' = VAR PlanDay = [Next cooking day] RETURN CALCULATE([People expected], 'Date'[Date] = PlanDay)
+		formatString: #,##0
+		displayFolder: Today
+
+	/// Meals missed, over or under, as a share of meals wanted. Unseen test weeks only.
+	measure 'Forecast error' = CALCULATE(DIVIDE(SUMX(Forecast, ABS(Forecast[Forecast value] - Forecast[Actual value])), SUM(Forecast[Actual value])), Forecast[Period] = "Test")
+		formatString: 0.0%
+		displayFolder: Forecast
+
+	measure 'Forecast error, method used' = CALCULATE([Forecast error], Forecast[Is chosen] = 1)
+		formatString: 0.0%
+		displayFolder: Forecast
+
+	measure 'Forecast error, same day last week' = CALCULATE([Forecast error], Forecast[Method] = "Same day last week")
+		formatString: 0.0%
+		displayFolder: Forecast
+
+	measure 'Test weeks: actual' = CALCULATE(SUM(Forecast[Actual value]), Forecast[Is chosen] = 1, Forecast[Period] = "Test")
+		formatString: #,##0
+		displayFolder: Forecast
+
+	measure 'Test weeks: forecast' = CALCULATE(SUM(Forecast[Forecast value]), Forecast[Is chosen] = 1, Forecast[Period] = "Test")
+		formatString: #,##0
+		displayFolder: Forecast
+
+	column Placeholder
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition Measures = m
+		mode: import
+		source = #table(type table [Placeholder = text], {})

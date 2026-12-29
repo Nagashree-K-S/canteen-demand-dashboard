@@ -1,0 +1,125 @@
+measure,session,value
+Bookings,All,263640.0
+Bookings,Breakfast,62500.0
+Bookings,Lunch,160731.0
+Bookings,Dinner,40409.0
+Collected,All,223412.0
+Collected,Breakfast,52720.0
+Collected,Lunch,136791.0
+Collected,Dinner,33901.0
+Sold out,All,15928.0
+Sold out,Breakfast,4044.0
+Sold out,Lunch,9109.0
+Sold out,Dinner,2775.0
+No-shows,All,14891.0
+No-shows,Breakfast,3504.0
+No-shows,Lunch,9039.0
+No-shows,Dinner,2348.0
+Cancelled,All,9409.0
+Cancelled,Breakfast,2232.0
+Cancelled,Lunch,5792.0
+Cancelled,Dinner,1385.0
+Meals wanted,All,239340.0
+Meals wanted,Breakfast,56764.0
+Meals wanted,Lunch,145900.0
+Meals wanted,Dinner,36676.0
+Sold out %,All,0.06654967828194201
+Sold out %,Breakfast,0.07124233669226974
+Sold out %,Lunch,0.06243317340644277
+Sold out %,Dinner,0.07566255862144182
+No-show %,All,0.05857271536516003
+No-show %,Breakfast,0.05814030663038428
+No-show %,Lunch,0.05833908828635786
+No-show %,Dinner,0.06016810168101681
+Days with bookings,All,593.0
+Days with bookings,Breakfast,593.0
+Days with bookings,Lunch,593.0
+Days with bookings,Dinner,593.0
+Meals wanted per day,All,403.6087689713322
+Meals wanted per day,Breakfast,95.72344013490725
+Meals wanted per day,Lunch,246.03709949409782
+Meals wanted per day,Dinner,61.84822934232715
+Meals collected per day,All,376.74873524451937
+Meals collected per day,Breakfast,88.90387858347385
+Meals collected per day,Lunch,230.67622259696458
+Meals collected per day,Dinner,57.16863406408095
+Portions prepared,All,276420.0
+Portions prepared,Breakfast,67665.0
+Portions prepared,Lunch,164480.0
+Portions prepared,Dinner,44275.0
+Portions served,All,225086.0
+Portions served,Breakfast,53099.0
+Portions served,Lunch,137822.0
+Portions served,Dinner,34165.0
+Leftover portions,All,51334.0
+Leftover portions,Breakfast,14566.0
+Leftover portions,Lunch,26658.0
+Leftover portions,Dinner,10110.0
+Leftover %,All,0.18571015121915926
+Leftover %,Breakfast,0.21526638587157318
+Leftover %,Lunch,0.16207441634241246
+Leftover %,Dinner,0.22834556747600226
+Leftover cost,All,2739417.0
+Leftover cost,Breakfast,430030.0
+Leftover cost,Lunch,1795818.0
+Leftover cost,Dinner,513569.0
+Latest day,All,46382.0
+Latest day,Breakfast,46382.0
+Latest day,Lunch,46382.0
+Latest day,Dinner,46382.0
+"Meals wanted, latest day",All,120.0
+"Meals wanted, latest day",Breakfast,39.0
+"Meals wanted, latest day",Lunch,67.0
+"Meals wanted, latest day",Dinner,14.0
+"Portions prepared, latest day",All,240.0
+"Portions prepared, latest day",Breakfast,60.0
+"Portions prepared, latest day",Lunch,140.0
+"Portions prepared, latest day",Dinner,40.0
+"Leftover %, latest day",All,0.5
+"Leftover %, latest day",Breakfast,0.35
+"Leftover %, latest day",Lunch,0.5214285714285715
+"Leftover %, latest day",Dinner,0.65
+"Sold out %, latest day",All,0.0
+"Sold out %, latest day",Breakfast,0.0
+"Sold out %, latest day",Lunch,0.0
+"Sold out %, latest day",Dinner,0.0
+Next cooking day,All,46384.0
+Next cooking day,Breakfast,46384.0
+Next cooking day,Lunch,46384.0
+Next cooking day,Dinner,46384.0
+Portions to cook,All,2156.0
+Portions to cook,Breakfast,510.0
+Portions to cook,Lunch,1303.0
+Portions to cook,Dinner,343.0
+People expected,All,1900.8104822411008
+People expected,Breakfast,446.82919609277684
+People expected,Lunch,1154.3542131729287
+People expected,Dinner,299.62707297539566
+"Portions to cook, next day",All,525.0
+"Portions to cook, next day",Breakfast,116.0
+"Portions to cook, next day",Lunch,326.0
+"Portions to cook, next day",Dinner,83.0
+"People expected, next day",All,463.5957372639739
+"People expected, next day",Breakfast,101.61448467767615
+"People expected, next day",Lunch,289.72077049148083
+"People expected, next day",Dinner,72.2604820948169
+Forecast error,All,0.12019882517317768
+Forecast error,Breakfast,0.12526541565467258
+Forecast error,Lunch,0.11164828654944225
+Forecast error,Dinner,0.14644612120025852
+"Forecast error, method used",All,0.10573720796933966
+"Forecast error, method used",Breakfast,0.10911587677906226
+"Forecast error, method used",Lunch,0.09853382965719022
+"Forecast error, method used",Dinner,0.1292404372445807
+"Forecast error, same day last week",All,0.1468003152838298
+"Forecast error, same day last week",Breakfast,0.15765175619190216
+"Forecast error, same day last week",Lunch,0.1340022459840828
+"Forecast error, same day last week",Dinner,0.18097560975609756
+Test weeks: actual,All,67241.0
+Test weeks: actual,Breakfast,16029.0
+Test weeks: actual,Lunch,40962.0
+Test weeks: actual,Dinner,10250.0
+Test weeks: forecast,All,67825.04237869589
+Test weeks: forecast,Breakfast,16147.26446173757
+Test weeks: forecast,Lunch,41352.43180077252
+Test weeks: forecast,Dinner,10325.346116185725

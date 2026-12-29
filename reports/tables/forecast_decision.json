@@ -1,0 +1,15 @@
+{
+  "baseline": "Same day last week",
+  "challenger": "Ridge regression",
+  "chosen_method": "Ridge regression",
+  "challenger_beats_baseline": true,
+  "test_wape_baseline": 0.1468003152838298,
+  "test_wape_challenger": 0.10573720796933966,
+  "improvement_points_low": 0.025890786020871442,
+  "improvement_points_high": 0.05626571537075977,
+  "test_weeks": 26,
+  "test_start": "2026-06-29",
+  "test_end": "2026-12-27",
+  "test_range_coverage": 0.8366890380313199,
+  "recommended_buffer": 0.12
+}

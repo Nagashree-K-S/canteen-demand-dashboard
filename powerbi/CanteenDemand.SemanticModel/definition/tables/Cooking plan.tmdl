@@ -1,0 +1,53 @@
+/// Suggested portions per dish for the coming week.
+table 'Cooking plan'
+
+	column 'Service date'
+		dataType: dateTime
+		isHidden
+		formatString: d mmm yyyy
+		summarizeBy: none
+		sourceColumn: Service date
+
+	column 'Session ID'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Session ID
+
+	column 'Item ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Item ID
+
+	column 'Forecast value'
+		dataType: double
+		isHidden
+		formatString: #,##0.0
+		summarizeBy: none
+		sourceColumn: Forecast value
+
+	column Buffer
+		dataType: double
+		formatString: 0%
+		summarizeBy: none
+		sourceColumn: Buffer
+
+	column 'Recommended value'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Recommended value
+
+	partition 'Cooking plan' = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "fact_item_plan.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+				    Picked = Table.SelectColumns(Source, {"date", "session_id", "item_id", "forecast", "buffer", "recommended"}),
+				    Renamed = Table.RenameColumns(Picked, {{"date", "Service date"}, {"session_id", "Session ID"}, {"item_id", "Item ID"}, {"forecast", "Forecast value"}, {"buffer", "Buffer"}, {"recommended", "Recommended value"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Service date", type date}, {"Session ID", Int64.Type}, {"Item ID", type text}, {"Forecast value", type number}, {"Buffer", type number}, {"Recommended value", Int64.Type}}, "en-US")
+				in
+				    Typed

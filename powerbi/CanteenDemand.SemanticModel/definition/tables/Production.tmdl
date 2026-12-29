@@ -1,0 +1,47 @@
+/// Portions cooked and served: one row per dish and sitting, from the kitchen log.
+table Production
+
+	column 'Service date'
+		dataType: dateTime
+		isHidden
+		formatString: d mmm yyyy
+		summarizeBy: none
+		sourceColumn: Service date
+
+	column 'Session ID'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Session ID
+
+	column 'Item ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Item ID
+
+	column Prepared
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Prepared
+
+	column Served
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Served
+
+	partition Production = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "fact_production.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+				    Picked = Table.SelectColumns(Source, {"service_date", "session_id", "item_id", "portions_prepared", "portions_served"}),
+				    Renamed = Table.RenameColumns(Picked, {{"service_date", "Service date"}, {"session_id", "Session ID"}, {"item_id", "Item ID"}, {"portions_prepared", "Prepared"}, {"portions_served", "Served"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Service date", type date}, {"Session ID", Int64.Type}, {"Item ID", type text}, {"Prepared", Int64.Type}, {"Served", Int64.Type}}, "en-US")
+				in
+				    Typed

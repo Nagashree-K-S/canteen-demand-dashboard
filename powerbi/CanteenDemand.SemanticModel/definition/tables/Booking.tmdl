@@ -1,0 +1,64 @@
+/// One row per meal booking, after cleaning.
+table Booking
+
+	column 'Booking ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Booking ID
+
+	column 'Service date'
+		dataType: dateTime
+		isHidden
+		formatString: d mmm yyyy
+		summarizeBy: none
+		sourceColumn: Service date
+
+	column 'Session ID'
+		dataType: int64
+		isHidden
+		formatString: #,##0
+		summarizeBy: none
+		sourceColumn: Session ID
+
+	column 'Item ID'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Item ID
+
+	column Channel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Channel
+
+	/// Collected, Sold out, No-show or Cancelled.
+	column Status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Status
+
+	column 'Days booked ahead'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Days booked ahead
+
+	/// Start of the 15-minute slot in which the meal was collected.
+	column 'Collection time'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Collection time
+
+	partition Booking = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "fact_booking.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+				    Ahead = Table.AddColumn(Source, "days_ahead", each Duration.Days(Date.FromText([service_date], [Format = "yyyy-MM-dd"]) - Date.FromText(Text.Start([booked_at], 10), [Format = "yyyy-MM-dd"])), Int64.Type),
+				    Slot = Table.AddColumn(Ahead, "slot", each if [collected_at] = "" then null else Text.Middle([collected_at], 11, 3) & Text.PadStart(Text.From(15 * Number.IntegerDivide(Number.FromText(Text.Middle([collected_at], 14, 2)), 15)), 2, "0"), type text),
+				    Picked = Table.SelectColumns(Slot, {"booking_id", "service_date", "session_id", "item_id", "channel", "status", "days_ahead", "slot"}),
+				    Renamed = Table.RenameColumns(Picked, {{"booking_id", "Booking ID"}, {"service_date", "Service date"}, {"session_id", "Session ID"}, {"item_id", "Item ID"}, {"channel", "Channel"}, {"status", "Status"}, {"days_ahead", "Days booked ahead"}, {"slot", "Collection time"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Booking ID", type text}, {"Service date", type date}, {"Session ID", Int64.Type}, {"Item ID", type text}, {"Channel", type text}, {"Status", type text}, {"Days booked ahead", Int64.Type}, {"Collection time", type text}}, "en-US")
+				in
+				    Typed

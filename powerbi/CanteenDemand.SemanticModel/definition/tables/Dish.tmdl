@@ -1,0 +1,42 @@
+/// Dishes on the menu. "Unknown dish" holds bookings whose dish code was lost.
+table Dish
+
+	column 'Item ID'
+		dataType: string
+		isHidden
+		isKey
+		summarizeBy: none
+		sourceColumn: Item ID
+
+	column Dish
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Dish
+
+	column Diet
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Diet
+
+	column 'Unit cost (INR)'
+		dataType: double
+		formatString: #,##0.00
+		summarizeBy: none
+		sourceColumn: Unit cost (INR)
+
+	column 'Portion (kg)'
+		dataType: double
+		formatString: 0.00
+		summarizeBy: none
+		sourceColumn: Portion (kg)
+
+	partition Dish = m
+		mode: import
+		source =
+				let
+				    Source = Table.PromoteHeaders(Csv.Document(File.Contents(DataFolder & "dim_item.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+				    Picked = Table.SelectColumns(Source, {"item_id", "item_name", "diet", "unit_cost_inr", "portion_kg"}),
+				    Renamed = Table.RenameColumns(Picked, {{"item_id", "Item ID"}, {"item_name", "Dish"}, {"diet", "Diet"}, {"unit_cost_inr", "Unit cost (INR)"}, {"portion_kg", "Portion (kg)"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"Item ID", type text}, {"Dish", type text}, {"Diet", type text}, {"Unit cost (INR)", type number}, {"Portion (kg)", type number}}, "en-US")
+				in
+				    Typed

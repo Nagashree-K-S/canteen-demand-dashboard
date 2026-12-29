@@ -1,0 +1,17 @@
+session_name,item_name,days_on_menu,meals_wanted,wanted_per_menu_day,rank_in_session,sold_out_pct,leftover_pct,leftover_cost_inr
+Breakfast,Idli sambar,593,18149,30.6,1,6.4,19.2,114296.0
+Breakfast,Masala dosa,593,16564,27.9,2,7.0,20.5,140770.0
+Breakfast,Bread omelette,593,11869,20.0,3,7.5,22.8,104960.0
+Breakfast,Poha,593,9980,16.8,4,8.1,25.6,70004.0
+Lunch,Chicken biryani,95,11756,123.7,1,6.7,14.7,186144.0
+Lunch,Paneer butter masala meal,99,8511,86.0,2,6.5,15.0,118188.0
+Lunch,Veg thali,593,49911,84.2,3,6.1,15.3,528364.0
+Lunch,Chicken curry meal,593,37139,62.6,4,5.4,15.7,581240.0
+Lunch,Rajma chawal,100,5648,56.5,5,5.2,15.2,50180.0
+Lunch,Veg pulao,100,5526,55.3,6,6.9,17.4,52944.0
+Lunch,Fish curry meal,97,4621,47.6,7,6.3,16.8,80592.0
+Lunch,Curd rice,593,20358,34.3,8,7.8,20.0,180310.0
+Lunch,Lemon rice,102,1903,18.7,9,5.7,21.6,17856.0
+Dinner,Chapati and dal,593,14527,24.5,1,7.0,21.0,163755.0
+Dinner,Veg fried rice,592,11050,18.7,2,7.4,23.5,159400.0
+Dinner,Egg curry rice,593,10971,18.5,3,8.5,24.4,190414.0

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Rebuilt by `canteen all`
+data/
+
+# Excel lock files and Power BI local state
+~$*
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

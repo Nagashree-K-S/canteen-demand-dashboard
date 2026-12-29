@@ -1,0 +1,1185 @@
+booking_id,service_date,session,item_id,customer_id,channel,booked_at,status,collected_at,reason
+B0007532,2025-01-23,BREAKFAST,I02,674,App,2025-02-22 07:43:57,Collected,2025-01-23 08:53:16,Booked after the service date
+B0008696,2025-01-27,Lunch,I06,665,App,2025-02-25 10:33:32,Collected,2025-01-27 12:42:29,Booked after the service date
+B0009398,2025-01-28,LUNCH,I06,160,Counter,2025-02-27 14:01:43,Collected,2025-01-28 14:01:43,Booked after the service date
+B0009972,2025-01-30,Breakfast,I03,229,App,2025-02-27 09:02:12,Collected,2025-01-30 08:23:33,Booked after the service date
+B0012004,2025-02-05,Breakfast,I02,598,App,2025-03-06 05:06:15,Collected,2025-02-05 08:39:45,Booked after the service date
+B0017775,2025-02-19,Lunch,I06,83,App,2025-03-21 12:40:53,Collected,2025-02-19 13:37:04,Booked after the service date
+B0018119,2025-02-20,Breakfast,I03,526,Counter,2025-03-22 09:33:44,Sold out,,Booked after the service date
+B0018462,2025-02-20,Lunch,I06,30,Counter,2025-03-22 12:27:04,Collected,2025-02-20 12:27:04,Booked after the service date
+B0018622,2025-02-20,Dinner,I15,73,App,2025-03-22 19:14:58,Collected,2025-02-20 20:17:47,Booked after the service date
+B0022538,2025-03-04,Breakfast,I02,324,Counter,2025-04-03 07:40:29,Collected,2025-03-04 07:40:29,Booked after the service date
+B0024281,2025-03-07,Lunch,I06,221,App,2025-04-05 14:55:43,Collected,2025-03-07 12:38:30,Booked after the service date
+B0024794,2025-03-10,Breakfast,I01,198,App,2025-04-09 08:58:19,Collected,2025-03-10 09:33:11,Booked after the service date
+B0034551,2025-04-09,Breakfast,I03,40,App,2025-05-09 06:20:01,Collected,2025-04-09 07:55:35,Booked after the service date
+B0036756,2025-04-15,Lunch,I06,133,App,2025-05-15 12:46:35,Collected,2025-04-15 13:20:26,Booked after the service date
+B0038108,2025-04-21,Lunch,I05,514,App,2025-05-21 12:12:13,Collected,2025-04-21 12:57:20,Booked after the service date
+B0039840,2025-04-25,Lunch,I05,469,App,2025-05-25 11:32:28,Collected,2025-04-25 13:35:54,Booked after the service date
+B0043656,2025-05-08,Lunch,I11,10,Counter,2025-06-07 13:01:22,Collected,2025-05-08 13:01:22,Booked after the service date
+B0046829,2025-05-19,Dinner,I15,723,Counter,2025-06-18 20:52:53,Collected,2025-05-19 20:52:53,Booked after the service date
+B0047933,2025-05-22,Lunch,I05,615,App,2025-06-21 11:04:45,Collected,2025-05-22 12:16:07,Booked after the service date
+B0050402,2025-05-29,Dinner,I15,349,App,2025-06-28 19:43:16,Collected,2025-05-29 20:14:44,Booked after the service date
+B0055763,2025-06-13,Lunch,I06,591,App,2025-07-12 15:15:59,Collected,2025-06-13 12:11:47,Booked after the service date
+B0061283,2025-06-30,Breakfast,I02,410,App,2025-07-29 09:52:13,Collected,2025-06-30 09:27:43,Booked after the service date
+B0063775,2025-07-05,Lunch,I05,233,Counter,2025-08-04 12:27:05,Collected,2025-07-05 12:27:05,Booked after the service date
+B0064003,2025-07-07,Lunch,I05,663,App,2025-08-05 11:07:57,Collected,2025-07-07 12:46:03,Booked after the service date
+B0064130,2025-07-07,Lunch,I06,540,App,2025-08-06 11:34:48,Collected,2025-07-07 12:42:26,Booked after the service date
+B0064899,2025-07-09,Breakfast,I04,643,App,2025-08-08 05:55:48,Collected,2025-07-09 08:11:23,Booked after the service date
+B0071958,2025-07-28,Lunch,I07,411,Counter,2025-08-27 12:59:09,Collected,2025-07-28 12:59:09,Booked after the service date
+B0072864,2025-07-30,Lunch,I10,448,App,2025-08-28 11:37:37,Collected,2025-07-30 12:53:10,Booked after the service date
+B0073075,2025-07-30,Lunch,I05,55,Counter,2025-08-29 12:33:58,Collected,2025-07-30 12:33:58,Booked after the service date
+B0077240,2025-08-11,Lunch,I06,505,App,2025-09-10 10:46:31,Collected,2025-08-11 12:00:00,Booked after the service date
+B0083244,2025-08-29,Breakfast,I02,94,App,2025-09-28 07:31:39,Collected,2025-08-29 08:53:34,Booked after the service date
+B0085580,2025-09-04,Lunch,I06,214,App,2025-10-02 09:20:29,Collected,2025-09-04 12:24:53,Booked after the service date
+B0087900,2025-09-10,Lunch,I05,513,Counter,2025-10-10 12:25:48,Collected,2025-09-10 12:25:48,Booked after the service date
+B0089797,2025-09-16,Breakfast,I02,598,App,2025-10-16 06:30:12,Collected,2025-09-16 07:51:36,Booked after the service date
+B0091326,2025-09-18,Lunch,I05,494,Counter,2025-10-18 12:22:50,Collected,2025-09-18 12:22:50,Booked after the service date
+B0092180,2025-09-20,Lunch,I07,495,Counter,2025-10-20 13:07:51,Collected,2025-09-20 13:07:51,Booked after the service date
+B0093299,2025-09-24,Breakfast,I03,567,Counter,2025-10-24 08:09:26,Collected,2025-09-24 08:09:26,Booked after the service date
+B0094593,2025-09-26,Lunch,I07,531,App,2025-10-26 11:10:29,Collected,2025-09-26 13:03:24,Booked after the service date
+B0095425,2025-09-29,Dinner,I15,487,App,2025-10-28 20:31:20,Sold out,,Booked after the service date
+B0099514,2025-10-14,Breakfast,I04,627,App,2025-11-11 06:29:56,Collected,2025-10-14 08:31:04,Booked after the service date
+B0099837,2025-10-14,Lunch,I06,207,App,2025-11-13 11:34:13,Collected,2025-10-14 12:43:12,Booked after the service date
+B0101368,2025-10-17,Lunch,I05,562,App,2025-11-16 11:41:59,Collected,2025-10-17 12:21:47,Booked after the service date
+B0103682,2025-10-28,Lunch,I09,155,App,2025-11-25 12:48:24,Collected,2025-10-28 13:34:29,Booked after the service date
+B0104363,2025-10-29,Lunch,I10,576,App,2025-11-28 12:17:47,No-show,,Booked after the service date
+B0104617,2025-10-30,Breakfast,I02,,Counter,2025-11-29 09:12:20,Collected,2025-10-30 09:12:20,Booked after the service date
+B0106798,2025-11-05,Lunch,I10,253,Counter,2025-12-05 13:10:40,Collected,2025-11-05 13:10:40,Booked after the service date
+B0108017,2025-11-08,Dinner,I16,457,App,2025-12-08 19:30:39,Collected,2025-11-08 20:15:06,Booked after the service date
+B0109022,2025-11-12,Breakfast,I02,397,App,2025-12-12 06:59:17,Collected,2025-11-12 09:08:41,Booked after the service date
+B0110593,2025-11-14,Lunch,I07,84,Counter,2025-12-14 12:50:01,Collected,2025-11-14 12:50:01,Booked after the service date
+B0111553,2025-11-18,Lunch,I06,374,App,2025-12-16 16:50:46,Collected,2025-11-18 12:52:56,Booked after the service date
+B0112710,2025-11-20,Lunch,I11,695,App,2025-12-20 11:34:13,Collected,2025-11-20 12:42:49,Booked after the service date
+B0116135,2025-11-29,Lunch,I05,430,App,2025-12-27 12:49:30,Collected,2025-11-29 13:23:14,Booked after the service date
+B0116836,2025-12-02,Lunch,I09,711,App,2025-12-31 11:50:32,Collected,2025-12-02 13:01:13,Booked after the service date
+B0120109,2025-12-11,Breakfast,I02,742,App,2026-01-08 07:16:48,No-show,,Booked after the service date
+B0120282,2025-12-11,Lunch,I06,520,App,2026-01-08 13:50:37,Collected,2025-12-11 13:00:15,Booked after the service date
+B0123622,2025-12-19,Lunch,I05,530,App,2026-01-18 12:17:46,Collected,2025-12-19 13:22:29,Booked after the service date
+B0123868,2025-12-20,Lunch,I06,549,Counter,2026-01-19 12:39:08,Collected,2025-12-20 12:39:08,Booked after the service date
+B0124140,2025-12-22,Lunch,I08,681,App,2026-01-21 10:33:25,Collected,2025-12-22 12:22:14,Booked after the service date
+B0124182,2025-12-22,Lunch,I05,219,App,2026-01-21 11:43:35,Collected,2025-12-22 12:49:13,Booked after the service date
+B0124487,2025-12-23,Lunch,I05,540,App,2026-01-20 11:49:30,Collected,2025-12-23 13:32:30,Booked after the service date
+B0128337,2026-01-06,Lunch,I06,675,Counter,2026-02-05 13:06:20,Collected,2026-01-06 13:06:20,Booked after the service date
+B0128386,2026-01-06,Dinner,I16,488,App,2026-02-04 20:38:11,Collected,2026-01-06 19:14:00,Booked after the service date
+B0129024,2026-01-08,Breakfast,I04,751,App,2026-02-06 10:29:31,Sold out,,Booked after the service date
+B0129673,2026-01-09, Lunch ,I06,608,App,2026-02-07 10:59:56,Collected,2026-01-09 13:04:47,Booked after the service date
+B0131362,2026-01-15,Lunch,I07,527,App,2026-02-14 12:26:57,Collected,2026-01-15 13:05:12,Booked after the service date
+B0131902,2026-01-16,Dinner,I14,679,App,2026-02-13 22:43:42,Collected,2026-01-16 20:08:52,Booked after the service date
+B0132280,2026-01-19,Lunch,I07,154,App,2026-02-16 13:28:36,Collected,2026-01-19 13:32:06,Booked after the service date
+B0132534,2026-01-19,Lunch,I08,606,Counter,2026-02-18 13:37:38,Collected,2026-01-19 13:37:38,Booked after the service date
+B0132877,2026-01-20,Lunch,I05,587,App,2026-02-18 13:39:15,Sold out,,Booked after the service date
+B0133734,2026-01-21, Dinner ,I15,174,App,2026-02-19 18:14:52,Collected,2026-01-21 19:26:25,Booked after the service date
+B0135638,2026-01-28,Lunch,I06,637,App,2026-02-25 15:36:18,Collected,2026-01-28 13:19:14,Booked after the service date
+B0137671,2026-02-02,Lunch,I05,424,Counter,2026-03-04 12:01:21,Collected,2026-02-02 12:01:21,Booked after the service date
+B0139975,2026-02-06,Lunch,I06,202,Counter,2026-03-08 12:08:20,Collected,2026-02-06 12:08:20,Booked after the service date
+B0147726,2026-02-26,Breakfast,I02,273,App,2026-03-27 05:49:30,Collected,2026-02-26 09:37:28,Booked after the service date
+B0149458,2026-03-03,Lunch,I05,185,App,2026-04-02 10:53:30,Collected,2026-03-03 13:12:11,Booked after the service date
+B0151033,2026-03-09,Dinner,I14,331,Counter,2026-04-08 19:52:32,Collected,2026-03-09 19:52:32,Booked after the service date
+B0153161,2026-03-14,Breakfast,I04,517,App,2026-04-13 08:38:12,Collected,2026-03-14 09:12:15,Booked after the service date
+B0154109,2026-03-17,Lunch,I09,294,App,2026-04-15 15:21:24,Collected,2026-03-17 13:02:27,Booked after the service date
+B0155176,2026-03-21,Breakfast,I04,712,Counter,2026-04-20 08:30:47,Collected,2026-03-21 08:30:47,Booked after the service date
+B0156329,2026-03-24,Lunch,I06,635,Counter,2026-04-23 13:04:13,Collected,2026-03-24 13:04:13,Booked after the service date
+B0156883,2026-03-25,Lunch,I05,153,App,2026-04-24 12:26:57,Collected,2026-03-25 13:08:22,Booked after the service date
+B0159039,2026-03-31,Lunch,I05,211,App,2026-04-29 10:22:21,Collected,2026-03-31 12:49:41,Booked after the service date
+B0160952,2026-04-07,Breakfast,I03,569,App,2026-05-07 05:39:22,Cancelled,,Booked after the service date
+B0162750,2026-04-10,Lunch,I05,86,App,2026-05-10 11:48:23,Collected,2026-04-10 13:37:21,Booked after the service date
+B0163018,2026-04-11,Lunch,I06,119,Counter,2026-05-11 12:04:52,Collected,2026-04-11 12:04:52,Booked after the service date
+B0167779,2026-04-23,Lunch,I05,94,Counter,2026-05-23 13:05:04,Collected,2026-04-23 13:05:04,Booked after the service date
+B0172572,2026-05-08,Breakfast,I01,385,App,2026-06-07 07:02:50,Collected,2026-05-08 09:28:52,Booked after the service date
+B0177927,2026-05-23,Dinner,I14,15,Counter,2026-06-22 19:52:41,Collected,2026-05-23 19:52:41,Booked after the service date
+B0178528,2026-05-26,Lunch,I07,540,App,2026-06-25 10:55:40,Collected,2026-05-26 12:06:42,Booked after the service date
+B0181511,2026-06-04,Lunch,I11,264,Counter,2026-07-04 13:17:41,Sold out,,Booked after the service date
+B0185786,2026-06-16,Breakfast,I03,109,App,2026-07-16 06:44:24,Collected,2026-06-16 07:47:03,Booked after the service date
+B0190558,2026-06-26,Dinner,I15,619,App,2026-07-25 23:28:17,Collected,2026-06-26 19:54:16,Booked after the service date
+B0195408,2026-07-08,Lunch,I10,116,App,2026-08-07 11:12:06,Collected,2026-07-08 12:03:21,Booked after the service date
+B0196913,2026-07-13,Breakfast,I01,462,App,2026-08-11 07:52:08,Collected,2026-07-13 08:23:27,Booked after the service date
+B0197533,2026-07-14,Breakfast,I02,401,Counter,2026-08-13 08:41:54,Collected,2026-07-14 08:41:54,Booked after the service date
+B0197972,2026-07-14,Dinner,I14,416,App,2026-08-12 22:27:32,Collected,2026-07-14 19:37:40,Booked after the service date
+B0199300,2026-07-17,Breakfast,I03,18,App,2026-08-15 06:23:34,Collected,2026-07-17 09:23:16,Booked after the service date
+B0200022,2026-07-20,Breakfast,I02,226,App,2026-08-19 06:39:46,Collected,2026-07-20 08:24:50,Booked after the service date
+B0204071,2026-07-29,Lunch,I10,752,App,2026-08-26 09:19:18,No-show,,Booked after the service date
+B0204391,2026-07-29,Lunch,I05,490,Counter,2026-08-28 12:45:40,Collected,2026-07-29 12:45:40,Booked after the service date
+B0204673,2026-07-30,Breakfast,I03,418,Counter,2026-08-29 08:30:57,Collected,2026-07-30 08:30:57,Booked after the service date
+B0205567,2026-07-31,Dinner,I16,323,Counter,2026-08-30 19:39:35,Collected,2026-07-31 19:39:35,Booked after the service date
+B0211977,2026-08-17,Lunch,I08,746,App,2026-09-14 15:04:09,Collected,2026-08-17 14:07:10,Booked after the service date
+B0214504,2026-08-21,Lunch,I06,51,App,2026-09-20 12:28:39,No-show,,Booked after the service date
+B0217110,2026-08-27,Lunch,I06,493,Counter,2026-09-26 12:04:23,Collected,2026-08-27 12:04:23,Booked after the service date
+B0217985,2026-08-29,Dinner,I15,654,Counter,2026-09-28 19:55:35,Collected,2026-08-29 19:55:35,Booked after the service date
+B0219817,03/09/2026,Breakfast,I02,280,App,2026-10-03 07:57:39,Collected,2026-09-03 08:32:24,Booked after the service date
+B0220462,2026-09-04,Breakfast,I01,685,Counter,2026-10-04 08:41:58,Collected,2026-09-04 08:41:58,Booked after the service date
+B0227337,2026-09-21,Dinner,I14,108,App,2026-10-20 18:03:37,Collected,2026-09-21 19:45:47,Booked after the service date
+B0231609,2026-10-01,Breakfast,I01,148,Counter,2026-10-31 08:16:39,Collected,2026-10-01 08:16:39,Booked after the service date
+B0234230,2026-10-08,Lunch,I06,171,App,2026-11-07 12:28:18,Sold out,,Booked after the service date
+B0234530,2026-10-09,Breakfast,I04,174,Counter,2026-11-08 09:07:24,Sold out,,Booked after the service date
+B0239141,2026-10-22,Lunch,I06,21,App,2026-11-19 11:24:25,Collected,2026-10-22 12:29:30,Booked after the service date
+B0241496,2026-10-28,Breakfast,I03,385,App,2026-11-27 07:57:07,No-show,,Booked after the service date
+B0243944,2026-11-03,Breakfast,I04,607,App,2026-12-02 11:20:01,Collected,2026-11-03 08:14:25,Booked after the service date
+B0244502,2026-11-04,Breakfast,I04,426,App,2026-12-02 06:15:49,Collected,2026-11-04 08:59:50,Booked after the service date
+B0249466,2026-11-17,Lunch,I06,359,App,2026-12-16 14:26:00,Cancelled,,Booked after the service date
+B0249802,2026-11-17,Dinner,I16,678,Counter,2026-12-17 20:09:42,Sold out,,Booked after the service date
+B0250506,2026-11-18,Dinner,I15,663,App,2026-12-16 18:58:13,No-show,,Booked after the service date
+B0250820,2026-11-19,Lunch,I11,12,App,2026-12-17 12:57:06,Collected,2026-11-19 12:09:35,Booked after the service date
+B0251676,2026-11-20,Dinner,I15,206,Counter,2026-12-20 19:35:07,Collected,2026-11-20 19:35:07,Booked after the service date
+B0254096,2026-11-26,Lunch,I11,58,Counter,2026-12-26 12:15:14,Collected,2026-11-26 12:15:14,Booked after the service date
+B0256349,2026-12-02,Lunch,I05,652,App,2027-01-01 10:33:15,Collected,2026-12-02 12:31:36,Booked after the service date
+B0259718,2026-12-10,Lunch,I07,459,App,2027-01-07 15:58:05,Collected,2026-12-10 13:17:55,Booked after the service date
+B0263886,2026-12-21,Dinner,I16,128,App,2027-01-20 00:09:22,Sold out,,Booked after the service date
+B0264329,2026-12-22,Lunch,I06,337,Counter,2027-01-21 12:59:50,Collected,2026-12-22 12:59:50,Booked after the service date
+B0000011,2024-12-30,Breakfast,I04,106,App,2024-12-29 04:04:03,Collected,2024-12-30 08:03:23,Duplicate booking ID
+B0000021,2024-12-30,Breakfast,I02,282,App,2024-12-29 06:54:58,Collected,2024-12-30 08:35:37,Duplicate booking ID
+B0000128,2024-12-30,Lunch,I05,713,App,2024-12-28 15:44:59,Collected,2024-12-30 12:47:01,Duplicate booking ID
+B0000373,2024-12-30,Dinner,I14,28,App,2024-12-28 19:24:14,Collected,2024-12-30 19:48:22,Duplicate booking ID
+B0000550,2024-12-31,Lunch,I05,725,App,2024-12-30 10:15:52,Collected,2024-12-31 13:10:36,Duplicate booking ID
+B0000677,2024-12-31,Lunch,I06,25,Counter,2024-12-31 12:14:47,Collected,2024-12-31 12:14:47,Duplicate booking ID
+B0000699,2024-12-31,Lunch,I06,428,Counter,2024-12-31 12:54:22,Collected,2024-12-31 12:54:22,Duplicate booking ID
+B0000822,2025-01-02,Breakfast,I01,675,App,2025-01-01 09:00:41,Collected,2025-01-02 09:00:28,Duplicate booking ID
+B0001052,2025-01-02,Lunch,I06,371,App,2025-01-02 12:27:15,Collected,2025-01-02 13:37:56,Duplicate booking ID
+B0001281,2025-01-03,Lunch,I05,463,App,2025-01-02 11:00:23,No-show,,Duplicate booking ID
+B0001549,2025-01-04,Breakfast,I02,22,App,2025-01-02 09:43:54,Collected,2025-01-04 08:28:19,Duplicate booking ID
+B0001605,2025-01-04,Lunch,I05,132,App,2025-01-03 08:38:08,Collected,2025-01-04 12:19:40,Duplicate booking ID
+B0001933,2025-01-06,Lunch,I05,580,App,2025-01-05 16:22:56,Collected,2025-01-06 13:20:59,Duplicate booking ID
+B0002324,2025-01-07,Lunch,I09,162,App,2025-01-05 14:25:46,Collected,2025-01-07 13:35:41,Duplicate booking ID
+B0002370,2025-01-07,Lunch,I07,253,App,2025-01-06 11:15:52,Collected,2025-01-07 12:25:55,Duplicate booking ID
+B0002460,2025-01-07,Lunch,I05,255,App,2025-01-07 10:47:27,Collected,2025-01-07 12:48:38,Duplicate booking ID
+B0002722,2025-01-08,Breakfast,I02,67,App,2025-01-07 12:27:00,Collected,2025-01-08 09:07:52,Duplicate booking ID
+B0002980,2025-01-08,Lunch,I10,521,App,2025-01-08 11:23:40,Collected,2025-01-08 13:07:20,Duplicate booking ID
+B0003403,2025-01-09,Lunch,I05,385,App,2025-01-08 14:13:48,Collected,2025-01-09 12:29:18,Duplicate booking ID
+B0004753,2025-01-15,Lunch,I10,593,App,2025-01-14 17:02:16,Cancelled,,Duplicate booking ID
+B0004832,2025-01-15,Lunch,I05,13,Counter,2025-01-15 12:22:08,Collected,2025-01-15 12:22:08,Duplicate booking ID
+B0005098,2025-01-16,Lunch,I05,222,App,2025-01-15 11:05:40,Collected,2025-01-16 12:56:19,Duplicate booking ID
+B0005256,2025-01-16,Lunch,I05,441,App,2025-01-16 12:08:24,Collected,2025-01-16 12:48:47,Duplicate booking ID
+B0005306,2025-01-16,Lunch,I05,599,Counter,2025-01-16 12:56:11,Collected,2025-01-16 12:56:11,Duplicate booking ID
+B0005679,2025-01-17,Lunch,I06,40,App,2025-01-17 12:16:57,Collected,2025-01-17 13:06:17,Duplicate booking ID
+B0006024,2025-01-20,Breakfast,I04,616,App,2025-01-19 07:19:04,Collected,2025-01-20 09:18:26,Duplicate booking ID
+B0006411,2025-01-20,Dinner,I16,50,App,2025-01-20 17:01:41,Collected,2025-01-20 19:17:03,Duplicate booking ID
+B0006438,2025-01-20,Dinner,I16,325,Counter,2025-01-20 19:37:50,Collected,2025-01-20 19:37:50,Duplicate booking ID
+B0007098,2025-01-22,Lunch,I06,184,App,2025-01-20 16:19:09,No-show,,Duplicate booking ID
+B0007191,2025-01-22,Lunch,I07,692,App,2025-01-21 15:36:42,Collected,2025-01-22 12:26:01,Duplicate booking ID
+B0007940,2025-01-24,Breakfast,I03,714,App,2025-01-22 05:15:31,Collected,2025-01-24 08:24:29,Duplicate booking ID
+B0008272,2025-01-24,Lunch,I05,100,Counter,2025-01-24 13:10:02,Collected,2025-01-24 13:10:02,Duplicate booking ID
+B0008627,2025-01-27,Breakfast,I04,619,Counter,2025-01-27 08:19:03,Collected,2025-01-27 08:19:03,Duplicate booking ID
+B0008775,2025-01-27,Lunch,I06,286,App,2025-01-27 10:43:17,Collected,2025-01-27 13:04:04,Duplicate booking ID
+B0008833,2025-01-27,Lunch,I08,34,App,2025-01-27 12:25:49,Collected,2025-01-27 12:59:24,Duplicate booking ID
+B0009082,2025-01-28,Breakfast,I03,241,App,2025-01-28 08:52:50,Collected,2025-01-28 09:30:37,Duplicate booking ID
+B0009197,2025-01-28,Lunch,I06,225,App,2025-01-27 15:32:09,Collected,2025-01-28 13:25:44,Duplicate booking ID
+B0009320,2025-01-28,Lunch,I09,486,Counter,2025-01-28 12:26:12,Collected,2025-01-28 12:26:12,Duplicate booking ID
+B0009548,2025-01-29,BREAKFAST,I01,758,App,2025-01-29 07:05:56,Collected,2025-01-29 08:25:45,Duplicate booking ID
+B0009577,2025-01-29,Breakfast,I02,623,Counter,2025-01-29 07:47:28,Collected,2025-01-29 07:47:28,Duplicate booking ID
+B0009653,2025-01-29,Lunch,I10,278,App,2025-01-27 15:16:11,No-show,,Duplicate booking ID
+B0009657,2025-01-29,Lunch,I05,226,App,2025-01-27 16:07:38,Collected,2025-01-29 12:58:28,Duplicate booking ID
+B0010166,2025-01-30,Lunch,I06,156,App,2025-01-29 11:44:48,Collected,2025-01-30 13:18:49,Duplicate booking ID
+B0010236,30/01/2025,Lunch,I06,121,App,2025-01-29 16:36:21,Cancelled,,Duplicate booking ID
+B0010297,2025-01-30,Lunch,I05,691,App,2025-01-30 11:39:48,Collected,2025-01-30 13:56:58,Duplicate booking ID
+B0010401,2025-01-30,Lunch,I07,299,Counter,2025-01-30 13:46:48,Sold out,,Duplicate booking ID
+B0010642,2025-01-31,Lunch,I06,55,App,2025-01-30 12:50:31,Collected,2025-01-31 12:08:44,Duplicate booking ID
+B0010826,2025-01-31,Dinner,I16,60,App,2025-01-30 21:45:13,Collected,2025-01-31 19:22:16,Duplicate booking ID
+B0010898,2025-02-01,Breakfast,I04,507,Counter,2025-02-01 07:50:10,Collected,2025-02-01 07:50:10,Duplicate booking ID
+B0011186,2025-02-03,Lunch,I05,234,App,2025-02-02 09:30:27,Collected,2025-02-03 13:21:10,Duplicate booking ID
+B0011358,2025-02-03,Lunch,I06,637,Counter,2025-02-03 12:43:20,Collected,,Duplicate booking ID
+B0011377,2025-02-03,Lunch,I07,20,App,2025-02-03 12:57:35,Collected,2025-02-03 14:16:58,Duplicate booking ID
+B0011571,2025-02-04,Breakfast,I01,82,Counter,2025-02-04 07:38:41,Collected,2025-02-04 07:38:41,Duplicate booking ID
+B0011963,2025-02-04,Dinner,I15,45,App,2025-02-04 18:58:59,Collected,2025-02-04 20:11:27,Duplicate booking ID
+B0012487,2025-02-06,Breakfast,I03,9,App,2025-02-05 06:12:17,Collected,2025-02-06 08:26:54,Duplicate booking ID
+B0012515,2025-02-06,Breakfast,I02,274,App,2025-02-05 12:44:18,Collected,2025-02-06 09:29:36,Duplicate booking ID
+B0012571,2025-02-06,Breakfast,I04,676,Counter,2025-02-06 08:52:57,Collected,2025-02-06 08:52:57,Duplicate booking ID
+B0012610,2025-02-06,Lunch,I07,,App,2025-02-04 14:51:44,Collected,2025-02-06 13:00:45,Duplicate booking ID
+B0012779,2025-02-06,Lunch,I11,71,App,2025-02-06 11:49:00,Collected,2025-02-06 12:33:22,Duplicate booking ID
+B0012913,2025-02-06,Dinner,I16,632,App,2025-02-05 22:44:18,Collected,2025-02-06 19:48:51,Duplicate booking ID
+B0013109,2025-02-07,Lunch,I06,19,App,2025-02-06 10:38:03,Collected,2025-02-07 13:04:41,Duplicate booking ID
+B0013273,2025-02-07,Lunch,I05,749,Counter,2025-02-07 12:45:08,Collected,2025-02-07 12:45:08,Duplicate booking ID
+B0013279,2025-02-07,Lunch,I07,400,App,2025-02-07 12:47:44,Collected,2025-02-07 13:36:54,Duplicate booking ID
+B0014195,2025-02-11,Breakfast,I01,368,Counter,2025-02-11 09:15:29,Collected,2025-02-11 09:15:29,Duplicate booking ID
+B0014384,2025-02-11,Lunch,I05,216,App,2025-02-11 11:03:34,Collected,2025-02-11 13:13:23,Duplicate booking ID
+B0014757,2025-02-12,Lunch,I10,350,App,2025-02-10 12:04:51,Collected,2025-02-12 13:33:32,Duplicate booking ID
+B0014911,2025-02-12,Lunch,I05,249,App,2025-02-12 10:23:01,Collected,2025-02-12 12:00:00,Duplicate booking ID
+B0015160,2025-02-12,Dinner,I16,54,App,2025-02-11 18:46:24,Cancelled,,Duplicate booking ID
+B0015225,2025-02-13,Breakfast,I01,599,App,2025-02-11 05:37:08,Collected,2025-02-13 08:13:55,Duplicate booking ID
+B0015342,2025-02-13,Breakfast,I04,702,Counter,2025-02-13 08:29:26,Collected,2025-02-13 08:29:26,Duplicate booking ID
+B0015442,2025-02-13, Lunch ,I11,610,App,2025-02-12 11:34:07,Collected,2025-02-13 13:29:07,Duplicate booking ID
+B0015460,2025-02-13,Lunch,I07,116,App,2025-02-12 13:48:27,Collected,2025-02-13 13:28:06,Duplicate booking ID
+B0015549,2025-02-13,Lunch,I05,754,App,2025-02-13 11:33:08,No-show,,Duplicate booking ID
+B0015665,2025-02-13,Lunch,I06,229,Counter,2025-02-13 13:56:48,Collected,2025-02-13 13:56:48,Duplicate booking ID
+B0015981,2025-02-14,Lunch,I06,633,App,2025-02-14 10:06:24,Collected,2025-02-14 12:12:48,Duplicate booking ID
+B0015990,2025-02-14,Lunch,I05,716,App,2025-02-14 10:41:36,Collected,2025-02-14 12:11:52,Duplicate booking ID
+B0016147,2025-02-14,Dinner,I14,558,App,2025-02-13 18:07:16,Collected,2025-02-14 19:27:07,Duplicate booking ID
+B0016282,2025-02-15,Lunch,I07,649,App,2025-02-14 13:43:29,Collected,2025-02-15 13:11:43,Duplicate booking ID
+B0016480,2025-02-17, Lunch ,I06,337,App,2025-02-15 08:59:36,No-show,,Duplicate booking ID
+B0016584,2025-02-17,Lunch,I05,158,App,2025-02-16 16:50:15,Collected,2025-02-17 12:55:51,Duplicate booking ID
+B0017036,2025-02-18,Lunch,I06,645,App,2025-02-17 11:24:36,Collected,2025-02-18 13:21:36,Duplicate booking ID
+B0017290,2025-02-18,Lunch,I05,375,Counter,2025-02-18 14:09:12,Collected,2025-02-18 14:09:12,Duplicate booking ID
+B0017346,2025-02-18,Dinner,I16,759,App,2025-02-18 18:38:32,Cancelled,,Duplicate booking ID
+B0017631,2025-02-19,Lunch,I10,753,App,2025-02-18 16:33:34,No-show,,Duplicate booking ID
+B0017945,2025-02-19,Dinner,I16,191,Counter,2025-02-19 20:46:51,Collected,2025-02-19 20:46:51,Duplicate booking ID
+B0018516,2025-02-20,Lunch,I11,191,Counter,2025-02-20 13:22:42,Sold out,,Duplicate booking ID
+B0018947,2025-02-21,Lunch,I06,142,App,2025-02-21 12:23:36,Collected,2025-02-21 13:42:03,Duplicate booking ID
+B0019155,2025-02-22,Lunch,I07,623,App,2025-02-21 11:55:22,Collected,2025-02-22 13:31:54,Duplicate booking ID
+B0019235,2025-02-22,Lunch,I06,449,Counter,2025-02-22 12:32:14,Collected,2025-02-22 12:32:14,Duplicate booking ID
+B0019314,2025-02-24,Breakfast,I01,452,App,2025-02-23 06:41:00,Collected,2025-02-24 08:29:04,Duplicate booking ID
+B0019381,2025-02-24,Breakfast,I03,175,App,2025-02-24 08:23:57,No-show,,Duplicate booking ID
+B0019797,2025-02-25,Breakfast,I02,637,App,2025-02-24 09:36:38,Collected,2025-02-25 08:40:27,Duplicate booking ID
+B0019872,2025-02-25,Lunch,I07,5,App,2025-02-23 11:50:08,Collected,2025-02-25 13:26:37,Duplicate booking ID
+B0020052,2025-02-25,Lunch,I06,363,App,2025-02-25 12:13:24,Collected,2025-02-25 13:19:31,Duplicate booking ID
+B0020238,2025-02-26,Breakfast,I01,142,App,2025-02-25 10:33:30,Collected,2025-02-26 09:27:38,Duplicate booking ID
+B0021026,2025-02-27,Lunch,I05,27,App,2025-02-26 13:55:56,Collected,2025-02-27 12:59:17,Duplicate booking ID
+B0021461,2025-02-28,Lunch,I05,303,App,2025-02-26 12:35:01,Collected,2025-02-28 12:53:39,Duplicate booking ID
+B0021547,2025-02-28,Lunch,I05,430,App,2025-02-27 16:55:42,Collected,2025-02-28 13:06:05,Duplicate booking ID
+B0021862,2025-03-01,Lunch,I05,88,App,2025-02-28 13:56:12,Collected,2025-03-01 13:16:16,Duplicate booking ID
+B0022057,2025-03-03,Breakfast,I04,451,App,2025-03-03 07:41:42,Collected,2025-03-03 08:52:20,Duplicate booking ID
+B0022150,2025-03-03,Lunch,I08,20,App,2025-03-02 09:28:21,Collected,2025-03-03 12:45:41,Duplicate booking ID
+B0022176,2025-03-03,Lunch,I05,69,App,2025-03-02 11:06:23,Collected,2025-03-03 13:07:18,Duplicate booking ID
+B0022256,2025-03-03,Lunch,I07,324,App,2025-03-03 10:13:06,Collected,2025-03-03 12:40:53,Duplicate booking ID
+B0022337,2025-03-03,Lunch,I06,322,App,2025-03-03 12:19:57,Collected,2025-03-03 12:58:50,Duplicate booking ID
+B0022424,2025-03-03,Dinner,I16,593,App,2025-03-02 22:34:59,Collected,2025-03-03 19:35:40,Duplicate booking ID
+B0022516,2025-03-04,Breakfast,I01,231,App,2025-03-04 06:41:59,Sold out,,Duplicate booking ID
+B0022868,2025-03-04,Lunch,I07,745,Counter,2025-03-04 12:39:30,Collected,2025-03-04 12:39:30,Duplicate booking ID
+B0022931,2025-03-04,DINNER,I16,719,App,2025-03-02 19:58:23,Collected,2025-03-04 20:37:38,Duplicate booking ID
+B0023245,2025-03-05,Lunch,I05,365,App,2025-03-04 14:06:23,Collected,2025-03-05 13:06:40,Duplicate booking ID
+B0023738,2025-03-06,Lunch,I05,414,App,2025-03-05 11:33:16,Collected,2025-03-06 12:32:33,Duplicate booking ID
+B0024155,2025-03-07,Breakfast,I04,506,App,2025-03-07 07:35:03,Collected,2025-03-07 08:51:46,Duplicate booking ID
+B0024619,2025-03-08,Lunch,I05,,App,2025-03-08 09:59:42,Collected,2025-03-08 12:25:16,Duplicate booking ID
+B0024775,2025-03-10,Breakfast,I01,491,Counter,2025-03-10 07:54:25,Collected,2025-03-10 07:54:25,Duplicate booking ID
+B0024954,2025-03-10,Lunch,I06,325,App,2025-03-10 11:10:04,Collected,2025-03-10 12:48:10,Duplicate booking ID
+B0024955,2025-03-10,Lunch,I05,198,App,2025-03-10 11:10:47,Collected,2025-03-10 12:50:13,Duplicate booking ID
+B0025061,2025-03-10,Lunch,I08,373,Counter,2025-03-10 12:58:37,Collected,2025-03-10 12:58:37,Duplicate booking ID
+B0025204,2025-03-11,Breakfast,I02,713,App,2025-03-10 11:11:23,Collected,2025-03-11 09:10:15,Duplicate booking ID
+B0025683,2025-03-12,Breakfast,I01,10,App,2025-03-11 08:45:42,Collected,2025-03-12 09:01:59,Duplicate booking ID
+B0025898,2025-03-12,Lunch,I07,603,App,2025-03-11 16:36:17,Collected,2025-03-12 13:19:29,Duplicate booking ID
+B0026334,2025-03-13,Lunch,I11,78,App,2025-03-12 17:24:48,Collected,2025-03-13 13:30:49,Duplicate booking ID
+B0026743,2025-03-17,Lunch,I05,413,App,2025-03-15 14:49:12,Collected,2025-03-17 13:32:40,Duplicate booking ID
+B0027308,2025-03-18,Lunch,I07,63,App,2025-03-18 10:18:35,Collected,2025-03-18 12:15:19,Duplicate booking ID
+B0028363,2025-03-20,Lunch,I05,739,App,2025-03-20 12:01:41,Collected,2025-03-20 13:20:52,Duplicate booking ID
+B0028468,2025-03-20,Dinner,I15,493,App,2025-03-18 21:18:40,Collected,2025-03-20 19:12:05,Duplicate booking ID
+B0028510,2025-03-20,Dinner,I16,570,App,2025-03-20 18:32:04,Collected,2025-03-20 19:13:47,Duplicate booking ID
+B0028898,2025-03-21,Dinner,I16,184,App,2025-03-20 17:28:31,Collected,2025-03-21 19:46:39,Duplicate booking ID
+B0028997,2025-03-22,Lunch,I06,387,App,2025-03-21 09:09:53,Collected,2025-03-22 12:40:50,Duplicate booking ID
+B0029078,2025-03-22,Dinner,I16,507,App,2025-03-20 16:26:40,Collected,2025-03-22 19:27:12,Duplicate booking ID
+B0029152,2025-03-24,Breakfast,I02,37,App,2025-03-23 10:38:46,No-show,,Duplicate booking ID
+B0029165,2025-03-24,Breakfast,I01,180,App,2025-03-24 06:09:55,Collected,2025-03-24 07:54:24,Duplicate booking ID
+B0029478,2025-03-24,Lunch,I05,516,Counter,2025-03-24 14:18:04,Collected,2025-03-24 14:18:04,Duplicate booking ID
+B0029730,2025-03-25,Lunch,I09,147,App,2025-03-24 09:56:06,Collected,2025-03-25 12:16:02,Duplicate booking ID
+B0029838,2025-03-25,Lunch,I05,324,App,2025-03-25 11:12:17,Collected,2025-03-25 13:15:06,Duplicate booking ID
+B0030015,2025-03-25,Dinner,I14,456,App,2025-03-25 17:48:47,Cancelled,,Duplicate booking ID
+B0030067,2025-03-26,Breakfast,I02,154,App,2025-03-25 07:39:29,Collected,2025-03-26 08:39:21,Duplicate booking ID
+B0030111,2025-03-26,Breakfast,I03,212,App,2025-03-26 07:27:38,Collected,2025-03-26 08:03:08,Duplicate booking ID
+B0030443,2025-03-26,Lunch,I10,752,App,2025-03-26 12:25:37,Sold out,,Duplicate booking ID
+B0030701,2025-03-27,Lunch,I05,90,App,2025-03-25 09:03:36,Collected,2025-03-27 12:50:16,Duplicate booking ID
+B0030733,2025-03-27,Lunch,I05,712,App,2025-03-25 16:59:01,Collected,2025-03-27 13:06:12,Duplicate booking ID
+B0031006,2025-03-27,Lunch,I05,221,Counter,2025-03-27 13:32:08,Collected,2025-03-27 13:32:08,Duplicate booking ID
+B0031334,2025-03-28,Lunch,I06,643,App,2025-03-28 10:56:27,Collected,2025-03-28 13:13:47,Duplicate booking ID
+B0031422,2025-03-28,Lunch,I12,366,Counter,2025-03-28 12:46:45,Collected,2025-03-28 12:46:45,Duplicate booking ID
+B0031988,2025-04-01,DINNER,I14,398,App,2025-03-30 17:52:55,Collected,2025-04-01 19:51:12,Duplicate booking ID
+B0032813,2025-04-03,Lunch,I11,699,App,2025-04-03 11:28:09,Collected,2025-04-03 13:22:19,Duplicate booking ID
+B0033085,2025-04-04,Breakfast,I01,319,App,2025-04-04 07:11:02,Collected,2025-04-04 08:22:03,Duplicate booking ID
+B0033087,2025-04-04,Breakfast,I03,586,App,2025-04-04 07:19:26,Collected,2025-04-04 07:59:34,Duplicate booking ID
+B0033230,2025-04-04,Lunch,I05,50,App,2025-04-04 10:20:25,Collected,2025-04-04 12:32:33,Duplicate booking ID
+B0033295,2025-04-04,Lunch,I12,174,App,2025-04-04 12:05:30,Collected,2025-04-04 12:46:34,Duplicate booking ID
+B0033301,2025-04-04,Lunch,I05,625,App,2025-04-04 12:15:14,Collected,2025-04-04 13:21:57,Duplicate booking ID
+B0034303,2025-04-08,Lunch,I09,649,App,2025-04-08 11:00:23,Collected,2025-04-08 12:15:46,Duplicate booking ID
+B0034488,2025-04-08,Dinner,I15,620,Counter,2025-04-08 20:34:40,Sold out,,Duplicate booking ID
+B0035143,2025-04-10,Lunch,I06,191,App,2025-04-09 11:09:38,Collected,2025-04-10 13:16:15,Duplicate booking ID
+B0035879,2025-04-12,Lunch,I13,545,App,2025-04-11 15:23:36,Collected,2025-04-12 12:54:45,Duplicate booking ID
+B0036271,2025-04-14,Lunch,I07,261,Counter,2025-04-14 13:17:35,Collected,2025-04-14 13:17:35,Duplicate booking ID
+B0036732,2025-04-15,Lunch,I06,238,Counter,2025-04-15 12:21:18,Collected,2025-04-15 12:21:18,Duplicate booking ID
+B0036909,2025-04-16,Breakfast,I01,390,App,2025-04-14 11:10:55,Collected,2025-04-16 09:42:04,Duplicate booking ID
+B0037050,2025-04-16,Lunch,I06,73,App,2025-04-15 08:59:49,Collected,2025-04-16 12:28:39,Duplicate booking ID
+B0037433,17/04/2025,Breakfast,I01,575,App,2025-04-17 07:34:23,Collected,2025-04-17 09:25:45,Duplicate booking ID
+B0037859,2025-04-21,Breakfast,I01,407,App,2025-04-20 11:12:12,Collected,2025-04-21 08:25:23,Duplicate booking ID
+B0037877,2025-04-21,Breakfast,I02,28,App,2025-04-21 06:55:29,Collected,2025-04-21 08:37:24,Duplicate booking ID
+B0038082,2025-04-21,Lunch,I05,304,App,2025-04-21 11:35:47,Collected,2025-04-21 13:36:49,Duplicate booking ID
+B0038528,2025-04-22,Lunch,I05,723,App,2025-04-22 11:48:59,Collected,2025-04-22 12:59:43,Duplicate booking ID
+B0038544,2025-04-22,Lunch,I05,207,App,2025-04-22 12:09:05,Collected,2025-04-22 13:35:48,Duplicate booking ID
+B0038604,2025-04-22,Lunch,I05,660,Counter,2025-04-22 13:40:43,Collected,2025-04-22 13:40:43,Duplicate booking ID
+B0038713,2025-04-23,Breakfast,I03,200,App,2025-04-22 09:36:37,No-show,,Duplicate booking ID
+B0038727,2025-04-23,Breakfast,I04,355,App,2025-04-22 13:01:24,Sold out,,Duplicate booking ID
+B0039176,2025-04-24,Breakfast,I04,34,App,2025-04-23 09:36:19,No-show,,Duplicate booking ID
+B0039292,2025-04-24,Lunch,I06,457,App,2025-04-22 16:21:50,No-show,,Duplicate booking ID
+B0040108,2025-04-26,Lunch,I05,82,Counter,2025-04-26 13:10:41,Collected,2025-04-26 13:10:41,Duplicate booking ID
+B0040472,2025-04-28,Lunch,I08,450,Counter,2025-04-28 12:43:05,Collected,2025-04-28 12:43:05,Duplicate booking ID
+B0040544,2025-04-28,Dinner,I16,476,App,2025-04-27 18:32:48,Collected,2025-04-28 19:17:45,Duplicate booking ID
+B0040693,2025-04-29,Breakfast,I02,716,Counter,2025-04-29 08:37:09,Collected,2025-04-29 08:37:09,Duplicate booking ID
+B0040777,2025-04-29,Lunch,I07,350,App,2025-04-28 11:02:39,Collected,2025-04-29 12:56:10,Duplicate booking ID
+B0041281,2025-04-30,Lunch,I06,352,App,2025-04-30 10:32:06,Collected,2025-04-30 12:30:20,Duplicate booking ID
+B0041349,2025-04-30,Lunch,I10,127,Counter,2025-04-30 12:39:32,Collected,2025-04-30 12:39:32,Duplicate booking ID
+B0041525,2025-05-02,Lunch,I12,33,App,2025-05-01 10:52:57,Collected,2025-05-02 13:12:11,Duplicate booking ID
+B0041886,2025-05-05,Breakfast,I04,732,App,2025-05-04 10:22:04,Collected,2025-05-05 08:37:13,Duplicate booking ID
+B0042022,2025-05-05,Lunch,I05,249,App,2025-05-04 12:21:16,Collected,2025-05-05 12:24:31,Duplicate booking ID
+B0042264,2025-05-05,Dinner,I16,418,App,2025-05-05 18:38:56,No-show,,Duplicate booking ID
+B0042597,2025-05-06,Lunch,I07,401,App,2025-05-06 12:22:10,Collected,2025-05-06 13:29:42,Duplicate booking ID
+B0042803,2025-05-07,Breakfast,I02,83,App,2025-05-07 07:29:46,Sold out,,Duplicate booking ID
+B0043405,2025-05-08,Lunch,I06,121,App,2025-05-06 16:20:46,Collected,2025-05-08 12:56:45,Duplicate booking ID
+B0043458,2025-05-08,Lunch,I06,669,App,2025-05-07 13:00:36,Collected,2025-05-08 13:04:50,Duplicate booking ID
+B0043818,2025-05-09,Breakfast,I02,226,App,2025-05-09 08:01:25,Collected,2025-05-09 08:34:23,Duplicate booking ID
+B0043997,2025-05-09,Lunch,I06,521,App,2025-05-09 11:34:00,Collected,2025-05-09 13:12:56,Duplicate booking ID
+B0044211,2025-05-10,Lunch,I05,659,App,2025-05-09 10:50:04,Collected,2025-05-10 13:32:20,Duplicate booking ID
+B0044362,2025-05-12,Breakfast,I01,169,App,2025-05-12 06:24:42,Collected,2025-05-12 08:43:04,Duplicate booking ID
+B0044423,12/05/2025,Lunch,I05,443,App,2025-05-10 14:51:46,Collected,2025-05-12 12:54:52,Duplicate booking ID
+B0044466,2025-05-12,Lunch,I08,503,App,2025-05-11 12:44:13,Collected,2025-05-12 12:45:03,Duplicate booking ID
+B0045310,2025-05-14,Lunch,I05,88,App,2025-05-13 12:07:10,Collected,2025-05-14 13:19:48,Duplicate booking ID
+B0045363,2025-05-14,Lunch,I06,669,App,2025-05-13 16:37:20,Collected,2025-05-14 13:04:19,Duplicate booking ID
+B0045602,2025-05-15,Breakfast,I02,663,App,2025-05-14 12:07:05,Collected,2025-05-15 08:40:25,Duplicate booking ID
+B0045918,2025-05-15,Dinner,I14,64,App,2025-05-15 00:18:25,Collected,2025-05-15 20:35:55,Duplicate booking ID
+B0046103,2025-05-16,Lunch,I12,313,App,2025-05-15 11:56:09,Collected,2025-05-16 13:23:59,Duplicate booking ID
+B0047005,2025-05-20,Lunch,I07,445,App,2025-05-19 14:21:01,Collected,2025-05-20 12:40:06,Duplicate booking ID
+B0047314,2025-05-21,Breakfast,I01,166,App,2025-05-21 07:30:43,Collected,2025-05-21 08:40:38,Duplicate booking ID
+B0047386,2025-05-21,Lunch,I05,358,App,2025-05-20 09:02:04,Collected,2025-05-21 12:50:22,Duplicate booking ID
+B0047594,2025-05-21,Lunch,I06,493,App,2025-05-21 13:08:59,Collected,2025-05-21 13:46:20,Duplicate booking ID
+B0048074,2025-05-22, Dinner ,I14,112,App,2025-05-21 17:37:04,No-show,,Duplicate booking ID
+B0048254,2025-05-23,Lunch,I07,234,App,2025-05-22 10:59:55,Collected,2025-05-23 13:11:36,Duplicate booking ID
+B0048421,2025-05-23,Dinner,I16,312,App,2025-05-21 22:53:01,Collected,2025-05-23 19:50:05,Duplicate booking ID
+B0049240,2025-05-27,Lunch,I05,237,App,2025-05-27 10:50:04,Collected,2025-05-27 12:59:17,Duplicate booking ID
+B0049433,2025-05-27,Dinner,I16,685,Counter,2025-05-27 19:47:51,Collected,2025-05-27 19:47:51,Duplicate booking ID
+B0049874,2025-05-28,Dinner,I16,688,App,2025-05-27 20:35:46,Collected,2025-05-28 19:13:40,Duplicate booking ID
+B0049885,2025-05-28,Dinner,I16,662,App,2025-05-28 00:37:40,Collected,2025-05-28 20:49:07,Duplicate booking ID
+B0050087,2025-05-29,Lunch,I11,542,App,2025-05-27 14:19:49,Collected,2025-05-29 12:45:13,Duplicate booking ID
+B0050113,2025-05-29,Lunch,I05,662,App,2025-05-28 10:50:50,Sold out,,Duplicate booking ID
+B0050238,2025-05-29,Lunch,I07,241,App,2025-05-29 11:31:16,Collected,2025-05-29 13:47:28,Duplicate booking ID
+B0050263,2025-05-29,Lunch,I05,334,App,2025-05-29 12:05:09,Collected,2025-05-29 12:56:09,Duplicate booking ID
+B0050379,2025-05-29,Dinner,I15,239,App,2025-05-28 23:57:04,Collected,2025-05-29 20:15:35,Duplicate booking ID
+B0050861,2025-05-31,Lunch,I05,229,App,2025-05-30 13:57:38,No-show,,Duplicate booking ID
+B0050982,2025-06-02,Breakfast,I01,496,App,2025-06-02 06:33:26,Collected,2025-06-02 08:45:32,Duplicate booking ID
+B0051052,2025-06-02,Lunch,I08,494,App,2025-05-31 12:59:44,Collected,2025-06-02 12:48:09,Duplicate booking ID
+B0051561,2025-06-03,Lunch,I05,260,App,2025-06-02 10:27:52,Collected,2025-06-03 13:06:34,Duplicate booking ID
+B0051578,2025-06-03,Lunch,I05,307,App,2025-06-02 12:41:37,Collected,2025-06-03 13:22:12,Duplicate booking ID
+B0051822,2025-06-03,Dinner,I14,241,App,2025-06-03 17:20:22,Collected,2025-06-03 19:30:42,Duplicate booking ID
+B0051867,2025-06-03,Dinner,I14,382,Counter,2025-06-03 19:48:52,Collected,2025-06-03 19:48:52,Duplicate booking ID
+B0051893,2025-06-04,Breakfast,I04,179,App,2025-06-03 05:37:47,Collected,2025-06-04 08:32:43,Duplicate booking ID
+B0052400,2025-06-04,Dinner,I14,685,Counter,2025-06-04 20:31:53,Collected,2025-06-04 20:31:53,Duplicate booking ID
+B0052468,2025-06-05,Breakfast,I01,532,App,2025-06-05 07:55:14,Collected,2025-06-05 08:34:13,Duplicate booking ID
+B0052824,2025-06-05,Dinner,I14,610,App,2025-06-05 17:34:05,Collected,2025-06-05 19:40:09,Duplicate booking ID
+B0053054,2025-06-06,Lunch,I07,214,App,2025-06-05 16:39:09,Collected,2025-06-06 12:44:55,Duplicate booking ID
+B0053537,2025-06-09,Breakfast,I04,219,Counter,2025-06-09 08:13:53,Collected,2025-06-09 08:13:53,Duplicate booking ID
+B0053801,2025-06-09,Lunch,I06,327,Counter,2025-06-09 13:02:43,Collected,2025-06-09 13:02:43,Duplicate booking ID
+B0054513,2025-06-11,Lunch,I06,19,App,2025-06-09 13:59:56,Collected,2025-06-11 12:08:45,Duplicate booking ID
+B0054680,2025-06-11,Lunch,I07,725,App,2025-06-11 11:41:19,Collected,2025-06-11 13:16:42,Duplicate booking ID
+B0054903,2025-06-12,Breakfast,I02,575,App,2025-06-11 10:17:33,Collected,2025-06-12 08:47:48,Duplicate booking ID
+B0055655,2025-06-13,Breakfast,I03,23,Counter,2025-06-13 08:21:04,Collected,2025-06-13 08:21:04,Duplicate booking ID
+B0055758,2025-06-13,Lunch,I06,655,App,2025-06-12 14:16:58,Cancelled,,Duplicate booking ID
+B0055814,2025-06-13,Lunch,I05,716,App,2025-06-13 11:20:27,Collected,2025-06-13 12:49:22,Duplicate booking ID
+B0056417,2025-06-16,Lunch,I05,717,App,2025-06-16 11:48:14,Collected,2025-06-16 13:23:11,Duplicate booking ID
+B0056521,2025-06-16,Lunch,I05,365,Counter,2025-06-16 13:17:40,Collected,2025-06-16 13:17:40,Duplicate booking ID
+B0057139,2025-06-18,Breakfast,I04,682,App,2025-06-17 06:22:50,Collected,2025-06-18 08:07:37,Duplicate booking ID
+B0057573,2025-06-18,DINNER,I16,245,App,2025-06-17 21:43:10,No-show,,Duplicate booking ID
+B0058042,2025-06-19,Dinner,I14,106,Counter,2025-06-19 19:57:24,Collected,2025-06-19 19:57:24,Duplicate booking ID
+B0058332,2025-06-20,Lunch,I05,90,App,2025-06-20 11:37:44,Collected,2025-06-20 12:57:48,Duplicate booking ID
+B0058508,2025-06-21,Breakfast,I03,532,App,2025-06-20 05:29:28,Collected,2025-06-21 08:16:41,Duplicate booking ID
+B0058515,2025-06-21,Breakfast,I02,168,App,2025-06-20 07:23:59,Collected,2025-06-21 08:59:40,Duplicate booking ID
+B0059324,2025-06-24,Lunch,I09,716,App,2025-06-23 13:26:15,Collected,2025-06-24 12:51:47,Duplicate booking ID
+B0059772,2025-06-25,Lunch,I10,422,App,2025-06-24 10:13:21,Collected,2025-06-25 12:30:29,Duplicate booking ID
+B0059803,2025-06-25,Lunch,I10,435,App,2025-06-24 13:15:09,Collected,2025-06-25 13:30:03,Duplicate booking ID
+B0059899,2025-06-25,Lunch,I10,63,App,2025-06-25 10:59:45,Collected,2025-06-25 12:45:20,Duplicate booking ID
+B0060156,2025-06-25,Dinner,I15,536,Counter,2025-06-25 20:07:28,Collected,2025-06-25 20:07:28,Duplicate booking ID
+B0060306,2025-06-26,Lunch,I06,421,App,2025-06-24 11:38:56,Collected,2025-06-26 13:44:29,Duplicate booking ID
+B0060461,26/06/2025,Lunch,I05,66,App,2025-06-26 10:59:40,Collected,2025-06-26 12:46:08,Duplicate booking ID
+B0060536,2025-06-26,Lunch,I11,343,App,2025-06-26 12:21:15,Cancelled,,Duplicate booking ID
+B0060548,2025-06-26,Lunch,I06,156,App,2025-06-26 12:31:01,Collected,2025-06-26 13:03:55,Duplicate booking ID
+B0060574,2025-06-26,Lunch,I07,150,Counter,2025-06-26 12:45:52,Collected,2025-06-26 12:45:52,Duplicate booking ID
+B0061470,2025-06-30,Lunch,I08,710,App,2025-06-29 15:49:47,Collected,2025-06-30 13:40:29,Duplicate booking ID
+B0061656,2025-06-30,Dinner,I15,575,App,2025-06-30 18:59:27,Collected,2025-06-30 19:43:58,Duplicate booking ID
+B0061972,2025-07-01,Lunch,I06,326,App,2025-07-01 11:11:41,Collected,2025-07-01 12:58:15,Duplicate booking ID
+B0062014,2025-07-01,Lunch,I06,118,App,2025-07-01 12:02:55,Collected,2025-07-01 13:26:33,Duplicate booking ID
+B0062603,2025-07-02,Lunch,I10,381,Counter,2025-07-02 13:33:09,Collected,2025-07-02 13:33:09,Duplicate booking ID
+B0062761,2025-07-03,Breakfast,I04,277,App,2025-07-03 07:07:15,Collected,2025-07-03 08:47:37,Duplicate booking ID
+B0063509,2025-07-04,Lunch,I05,749,Counter,2025-07-04 12:21:04,Collected,2025-07-04 12:21:04,Duplicate booking ID
+B0063633,2025-07-05,Breakfast,I01,553,App,2025-07-03 05:13:36,Collected,2025-07-05 08:15:04,Duplicate booking ID
+B0063720,2025-07-05,Lunch,I06,478,App,2025-07-04 14:44:43,Collected,2025-07-05 12:45:18,Duplicate booking ID
+B0063846,2025-07-07,Breakfast,I01,690,App,2025-07-05 07:06:55,No-show,,Duplicate booking ID
+B0064190,2025-07-07,Lunch,I06,382,Counter,2025-07-07 12:40:13,Collected,2025-07-07 12:40:13,Duplicate booking ID
+B0064449,2025-07-08,Lunch,I06,728,App,2025-07-06 12:24:09,Collected,2025-07-08 13:24:09,Duplicate booking ID
+B0064945,2025-07-09,Breakfast,I03,72,App,2025-07-09 08:10:01,Collected,2025-07-09 08:49:52,Duplicate booking ID
+B0064957,2025-07-09,Breakfast,I04,417,Counter,2025-07-09 08:30:44,Collected,2025-07-09 08:30:44,Duplicate booking ID
+B0065253,2025-07-09,Lunch,I07,585,App,2025-07-09 12:15:08,Collected,2025-07-09 12:46:56,Duplicate booking ID
+B0065741,2025-07-10,Lunch,I11,2,App,2025-07-10 10:58:20,Collected,2025-07-10 12:28:47,Duplicate booking ID
+B0065753,2025-07-10,Lunch,I07,592,App,2025-07-10 11:11:35,Collected,2025-07-10 12:53:26,Duplicate booking ID
+B0066116,2025-07-11,Lunch,I99,664,App,2025-07-09 14:30:56,Collected,2025-07-11 12:14:17,Duplicate booking ID
+B0066282,2025-07-11,Lunch,I07,755,App,2025-07-11 12:15:39,Collected,2025-07-11 13:42:28,Duplicate booking ID
+B0066300,2025-07-11,Lunch,I05,593,App,2025-07-11 12:42:29,No-show,,Duplicate booking ID
+B0066452,2025-07-12,Lunch,I05,505,App,2025-07-10 13:53:25,Collected,2025-07-12 12:55:10,Duplicate booking ID
+B0066707,2025-07-14,Lunch,I05,323,App,2025-07-12 15:32:00,Collected,2025-07-14 14:05:53,Duplicate booking ID
+B0067213,2025-07-15,Lunch,I05,205,App,2025-07-14 12:54:22,Collected,2025-07-15 12:52:55,Duplicate booking ID
+B0067549,2025-07-16,Breakfast,I04,734,App,2025-07-16 06:41:47,No-show,,Duplicate booking ID
+B0067739,2025-07-16,LUNCH,I10,714,App,2025-07-15 15:34:11,Collected,2025-07-16 13:16:21,Duplicate booking ID
+B0068059,2025-07-17,Breakfast,I02,375,App,2025-07-16 08:12:12,Collected,2025-07-17 08:11:26,Duplicate booking ID
+B0068075,2025-07-17,Breakfast,I01,687,App,2025-07-16 12:40:28,Collected,2025-07-17 09:14:59,Duplicate booking ID
+B0068231,2025-07-17,Lunch,I05,586,App,2025-07-16 13:14:57,Collected,2025-07-17 12:29:54,Duplicate booking ID
+B0068490,2025-07-17,Dinner,I16,604,App,2025-07-16 19:27:43,Collected,2025-07-17 20:03:28,Duplicate booking ID
+B0069035,2025-07-19,Lunch,I13,294,App,2025-07-18 12:31:08,Collected,2025-07-19 13:02:06,Duplicate booking ID
+B0069284,2025-07-21,Lunch,I05,177,App,2025-07-20 11:25:30,Collected,2025-07-21 13:09:50,Duplicate booking ID
+B0069374,2025-07-21,Lunch,I08,225,App,2025-07-21 11:21:11,Cancelled,,Duplicate booking ID
+B0069542,2025-07-21,Dinner,I14,622,App,2025-07-21 18:25:33,Collected,2025-07-21 19:33:53,Duplicate booking ID
+B0069828,2025-07-22,Lunch,I06,159,App,2025-07-22 10:13:38,Collected,2025-07-22 12:00:00,Duplicate booking ID
+B0069879,2025-07-22,Lunch,I05,10,App,2025-07-22 11:17:40,No-show,,Duplicate booking ID
+B0069908,2025-07-22,Lunch,I05,337,App,2025-07-22 11:48:39,Collected,2025-07-22 12:40:54,Duplicate booking ID
+B0070099,2025-07-22,Dinner,I14,606,Counter,2025-07-22 19:34:28,Collected,2025-07-22 19:34:28,Duplicate booking ID
+B0070568,2025-07-24,Lunch,I11,168,App,2025-07-22 15:54:17,Collected,2025-07-24 12:00:00,Duplicate booking ID
+B0070916,2025-07-24,Dinner,I14,567,Counter,2025-07-24 19:40:43,Collected,2025-07-24 19:40:43,Duplicate booking ID
+B0071212,2025-07-25,Lunch,I05,605,App,2025-07-25 11:12:44,Collected,2025-07-25 12:44:57,Duplicate booking ID
+B0071586,2025-07-28,Breakfast,I04,316,App,2025-07-26 04:57:37,Collected,2025-07-28 08:42:40,Duplicate booking ID
+B0071749,2025-07-28,Lunch,I08,725,App,2025-07-27 09:42:56,Collected,2025-07-28 12:06:14,Duplicate booking ID
+B0071766,2025-07-28,Lunch,I06,67,App,2025-07-27 11:24:32,No-show,,Duplicate booking ID
+B0072326,2025-07-29,Lunch,I09,14,App,2025-07-28 13:44:32,Collected,2025-07-29 12:35:22,Duplicate booking ID
+B0072537,2025-07-29,Lunch,I05,428,Counter,2025-07-29 12:50:49,Collected,2025-07-29 12:50:49,Duplicate booking ID
+B0072872,2025-07-30,Lunch,I05,436,App,2025-07-29 11:59:39,No-show,,Duplicate booking ID
+B0073123,2025-07-30,Lunch,I05,628,Counter,2025-07-30 13:25:47,Sold out,,Duplicate booking ID
+B0073379,2025-07-31,Lunch,I11,116,App,2025-07-30 10:09:57,Collected,2025-07-31 12:44:53,Duplicate booking ID
+B0073775,2025-08-01,Breakfast,I03,79,Counter,2025-08-01 07:51:00,Collected,2025-08-01 07:51:00,Duplicate booking ID
+B0074041,2025-08-01,Lunch,I06,703,Counter,2025-08-01 12:44:39,Collected,2025-08-01 12:44:39,Duplicate booking ID
+B0074047,2025-08-01,Lunch,I12,55,App,2025-08-01 12:47:49,Collected,2025-08-01 13:47:59,Duplicate booking ID
+B0074051,2025-08-01,Lunch,I05,553,Counter,2025-08-01 12:53:10,Collected,2025-08-01 12:53:10,Duplicate booking ID
+B0074140,2025-08-01,Dinner,I14,158,Counter,2025-08-01 20:00:07,Collected,2025-08-01 20:00:07,Duplicate booking ID
+B0074741,2025-08-04,Dinner,I14,502,App,2025-08-04 17:06:10,Collected,2025-08-04 19:17:19,Duplicate booking ID
+B0074833,2025-08-05,Breakfast,I02,177,App,2025-08-04 11:27:08,Collected,2025-08-05 08:32:55,Duplicate booking ID
+B0074839,05/08/2025,Breakfast,I01,577,App,2025-08-04 13:46:42,Cancelled,,Duplicate booking ID
+B0075053,2025-08-05,Lunch,I09,282,App,2025-08-05 10:10:00,Collected,2025-08-05 12:34:16,Duplicate booking ID
+B0075063,2025-08-05,Lunch,I06,494,App,2025-08-05 10:36:31,Collected,2025-08-05 12:54:52,Duplicate booking ID
+B0075067,2025-08-05,Lunch,I09,305,App,2025-08-05 10:46:05,Collected,2025-08-05 12:43:54,Duplicate booking ID
+B0075599,2025-08-06,Lunch,I05,61,App,2025-08-05 15:17:15,No-show,,Duplicate booking ID
+B0075695,2025-08-06,Lunch,I07,386,App,2025-08-06 11:46:24,No-show,,Duplicate booking ID
+B0076010,2025-08-07,Breakfast,I04,3,Counter,2025-08-07 08:52:03,Collected,2025-08-07 08:52:03,Duplicate booking ID
+B0076143,2025-08-07,Lunch,I05,599,App,2025-08-06 15:17:09,Collected,2025-08-07 12:56:27,Duplicate booking ID
+B0076504,2025-08-08,BREAKFAST,I01,198,Counter,2025-08-08 08:05:27,Collected,2025-08-08 08:05:27,Duplicate booking ID
+B0076651,2025-08-08,Lunch,I05,602,App,2025-08-08 11:14:01,No-show,,Duplicate booking ID
+B0076742,2025-08-08,Lunch,I06,472,Counter,2025-08-08 13:24:02,Collected,2025-08-08 13:24:02,Duplicate booking ID
+B0076776,2025-08-08,Dinner,I16,393,App,2025-08-07 17:59:18,Collected,2025-08-08 20:13:20,Duplicate booking ID
+B0077584,2025-08-12,Breakfast,I02,653,Counter,2025-08-12 08:37:12,Collected,2025-08-12 08:37:12,Duplicate booking ID
+B0078368,2025-08-13,Lunch,I10,305,App,2025-08-13 12:16:24,Cancelled,,Duplicate booking ID
+B0078645,2025-08-14,Lunch,I07,87,App,2025-08-12 11:25:42,Collected,2025-08-14 12:43:26,Duplicate booking ID
+B0078665,2025-08-14,Lunch,I11,607,App,2025-08-13 09:26:40,Collected,2025-08-14 12:33:38,Duplicate booking ID
+B0078688,2025-08-14,Lunch,I06,254,App,2025-08-13 12:17:45,Collected,2025-08-14 12:15:19,Duplicate booking ID
+B0079197,2025-08-18,Lunch,I05,436,App,2025-08-16 14:29:31,Collected,2025-08-18 12:04:13,Duplicate booking ID
+B0079215,2025-08-18,Lunch,I05,562,App,2025-08-17 09:37:20,No-show,,Duplicate booking ID
+B0079236,2025-08-18,Lunch,I05,458,App,2025-08-17 12:25:41,Collected,2025-08-18 13:20:55,Duplicate booking ID
+B0079274,2025-08-18,Lunch,I06,190,App,2025-08-17 15:17:58,Cancelled,,Duplicate booking ID
+B0079796,2025-08-19,Lunch,I05,757,App,2025-08-18 12:27:57,Collected,2025-08-19 12:27:37,Duplicate booking ID
+B0079917,2025-08-19,Lunch,I06,356,App,2025-08-19 11:53:45,Collected,2025-08-19 12:28:09,Duplicate booking ID
+B0080115,2025-08-19,Dinner,I14,657,Counter,2025-08-19 19:34:42,Collected,2025-08-19 19:34:42,Duplicate booking ID
+B0080363,2025-08-20,Lunch,I05,368,App,2025-08-19 14:40:34,Collected,2025-08-20 13:17:27,Duplicate booking ID
+B0080595,2025-08-20,Dinner,I15,23,App,2025-08-18 21:58:27,Collected,2025-08-20 19:40:34,Duplicate booking ID
+B0080623,2025-08-20,Dinner,I14,654,App,2025-08-20 17:32:49,Collected,2025-08-20 19:57:38,Duplicate booking ID
+B0081004,2025-08-21,Lunch,I11,304,App,2025-08-21 11:38:33,Sold out,,Duplicate booking ID
+B0081815,2025-08-23,Lunch,I06,514,App,2025-08-23 12:56:08,Collected,2025-08-23 13:33:55,Duplicate booking ID
+B0081846,2025-08-23,Dinner,I16,358,App,2025-08-23 18:44:48,Collected,2025-08-23 19:47:49,Duplicate booking ID
+B0081886,2025-08-25,Breakfast,I01,216,App,2025-08-24 08:15:39,Sold out,,Duplicate booking ID
+B0081897,2025-08-25,Breakfast,I04,373,App,2025-08-24 10:50:14,Collected,2025-08-25 09:12:17,Duplicate booking ID
+B0082093,2025-08-25,Lunch,I05,422,App,2025-08-24 17:40:28,Collected,2025-08-25 13:49:45,Duplicate booking ID
+B0082235,2025-08-25,Lunch,I06,135,Counter,2025-08-25 12:56:52,Collected,2025-08-25 12:56:52,Duplicate booking ID
+B0082264,2025-08-25,Lunch,I05,419,Counter,2025-08-25 13:42:36,Collected,2025-08-25 13:42:36,Duplicate booking ID
+B0082353,2025-08-25,Dinner,I14,127,Counter,2025-08-25 20:52:18,Sold out,,Duplicate booking ID
+B0082404,2025-08-26,Breakfast,I01,418,App,2025-08-26 06:44:29,Collected,2025-08-26 09:13:03,Duplicate booking ID
+B0082628,2025-08-26,Lunch,I05,528,App,2025-08-26 12:14:05,No-show,,Duplicate booking ID
+B0082996,2025-08-28,Lunch,I06,559,App,2025-08-28 11:12:52,Collected,2025-08-28 12:53:03,Duplicate booking ID
+B0083808,2025-09-01,Breakfast,I02,652,App,2025-08-31 11:57:48,Cancelled,,Duplicate booking ID
+B0084073,2025-09-01,Lunch,I06,488,App,2025-09-01 10:42:03,Collected,2025-09-01 12:23:38,Duplicate booking ID
+B0084104,2025-09-01,Lunch,I06,165,App,2025-09-01 11:14:42,Collected,2025-09-01 13:05:14,Duplicate booking ID
+B0084124,2025-09-01,Lunch,I08,312,App,2025-09-01 11:33:11,Collected,2025-09-01 13:09:35,Duplicate booking ID
+B0084813,2025-09-02,Dinner,I14,668,App,2025-09-01 23:20:31,Sold out,,Duplicate booking ID
+B0085077,2025-09-03,Lunch,I10,539,App,2025-09-02 11:03:32,Collected,2025-09-03 13:03:20,Duplicate booking ID
+B0085159,2025-09-03,Lunch,I06,658,App,2025-09-03 10:07:05,Collected,2025-09-03 12:15:28,Duplicate booking ID
+B0085450,2025-09-03,Dinner,I14,3,Counter,2025-09-03 20:13:17,Collected,2025-09-03 20:13:17,Duplicate booking ID
+B0086446,2025-09-06,Lunch,I13,383,App,2025-09-05 15:42:24,Collected,2025-09-06 12:56:10,Duplicate booking ID
+B0086672,2025-09-08,Lunch,I06,205,App,2025-09-06 15:22:00,No-show,,Duplicate booking ID
+B0086688,2025-09-08,Lunch,I08,309,App,2025-09-07 10:13:48,No-show,,Duplicate booking ID
+B0087575,2025-09-10,Breakfast,I02,686,App,2025-09-09 10:12:05,Collected,2025-09-10 09:18:57,Duplicate booking ID
+B0087716,2025-09-10,Lunch,I07,658,App,2025-09-09 09:58:50,Collected,2025-09-10 13:11:35,Duplicate booking ID
+B0088709,2025-09-11,Dinner,I15,444,Counter,2025-09-11 19:40:20,Collected,2025-09-11 19:40:20,Duplicate booking ID
+B0088914,2025-09-12,Lunch,I05,276,App,2025-09-11 16:04:04,Collected,2025-09-12 12:37:19,Duplicate booking ID
+B0088958,2025-09-12,Lunch,I12,338,App,2025-09-12 11:08:46,Collected,,Duplicate booking ID
+B0089244,2025-09-13,Lunch,I06,577,App,2025-09-13 11:24:57,Collected,2025-09-13 12:00:00,Duplicate booking ID
+B0089650,2025-09-15,Lunch,I05,227,Counter,2025-09-15 13:03:25,Collected,2025-09-15 13:03:25,Duplicate booking ID
+B0089797,2025-09-16,Breakfast,I02,598,App,2025-10-16 06:30:12,Collected,2025-09-16 07:51:36,Duplicate booking ID
+B0090004,2025-09-16,Lunch,I06,298,App,2025-09-16 10:50:24,Collected,2025-09-16 12:56:44,Duplicate booking ID
+B0090255,2025-09-17,Breakfast,I02,14,App,2025-09-16 05:29:38,Collected,2025-09-17 08:40:04,Duplicate booking ID
+B0090729,2025-09-17,Lunch,I10,437,Counter,2025-09-17 13:18:43,Collected,2025-09-17 13:18:43,Duplicate booking ID
+B0090883,2025-09-18,Breakfast,I03,209,App,2025-09-17 09:24:55,Collected,2025-09-18 09:26:37,Duplicate booking ID
+B0091232,2025-09-18,Lunch,I11,404,App,2025-09-18 11:12:46,Collected,2025-09-18 12:35:25,Duplicate booking ID
+B0091902,2025-09-19,Lunch,I06,162,App,2025-09-19 12:41:08,No-show,,Duplicate booking ID
+B0092129,2025-09-20,Lunch,I05,278,App,2025-09-19 16:54:02,Collected,2025-09-20 13:12:12,Duplicate booking ID
+B0092474,2025-09-22,Lunch,I05,436,App,2025-09-22 10:33:29,Collected,2025-09-22 13:03:12,Duplicate booking ID
+B0092723,2025-09-23,Breakfast,I01,137,App,2025-09-22 07:59:35,Sold out,,Duplicate booking ID
+B0092803,2025-09-23,Breakfast,I01,290,Counter,2025-09-23 08:44:15,Collected,2025-09-23 08:44:15,Duplicate booking ID
+B0093245,2025-09-24,Breakfast,I01,21,App,2025-09-23 09:49:53,Collected,2025-09-24 08:00:55,Duplicate booking ID
+B0093299,2025-09-24,Breakfast,I03,567,Counter,2025-10-24 08:09:26,Collected,2025-09-24 08:09:26,Duplicate booking ID
+B0093480,2025-09-24,Lunch,I06,554,App,2025-09-24 10:00:05,Collected,2025-09-24 12:00:00,Duplicate booking ID
+B0093712,2025-09-24,Dinner,I15,354,App,2025-09-23 21:32:07,Collected,2025-09-24 19:48:03,Duplicate booking ID
+B0093947,2025-09-25,Lunch,I05,34,App,2025-09-23 15:34:42,Collected,2025-09-25 12:39:27,Duplicate booking ID
+B0094351,2025-09-25,Dinner,I16,60,Counter,2025-09-25 19:36:35,Collected,2025-09-25 19:36:35,Duplicate booking ID
+B0094789,2025-09-27,Breakfast,I01,751,Counter,2025-09-27 08:22:33,Collected,2025-09-27 08:22:33,Duplicate booking ID
+B0095120,2025-09-29,Lunch,I05,562,App,2025-09-28 10:33:56,Collected,2025-09-29 13:10:46,Duplicate booking ID
+B0096311,2025-10-04,Lunch,I05,94,App,2025-10-04 11:38:36,Collected,2025-10-04 12:30:39,Duplicate booking ID
+B0097329,2025-10-07,Dinner,I14,146,Counter,2025-10-07 20:03:27,Collected,2025-10-07 20:03:27,Duplicate booking ID
+B0097729,2025-10-08,Lunch,I06,683,Counter,2025-10-08 12:04:36,Collected,2025-10-08 12:04:36,Duplicate booking ID
+B0097807,2025-10-08,Lunch,I10,103,Counter,2025-10-08 13:13:13,Collected,2025-10-08 13:13:13,Duplicate booking ID
+B0097858,2025-10-08,Dinner,I16,260,App,2025-10-07 20:06:36,Collected,2025-10-08 19:23:35,Duplicate booking ID
+B0097940,2025-10-09,Breakfast,I02,403,App,2025-10-07 10:42:33,Collected,2025-10-09 08:54:45,Duplicate booking ID
+B0098119,2025-10-09,Lunch,I05,350,App,2025-10-08 08:53:35,Cancelled,,Duplicate booking ID
+B0098121,2025-10-09,Lunch,I05,154,App,2025-10-08 09:16:10,Collected,2025-10-09 13:10:43,Duplicate booking ID
+B0098264,2025-10-09,Lunch,I11,730,App,2025-10-09 11:33:21,Collected,2025-10-09 12:48:37,Duplicate booking ID
+B0098265,2025-10-09,Lunch,I11,356,App,2025-10-09 11:34:13,Collected,2025-10-09 13:15:39,Duplicate booking ID
+B0098310,2025-10-09,Lunch,I07,453,App,2025-10-09 12:24:33,Collected,2025-10-09 13:26:56,Duplicate booking ID
+B0098786,2025-10-10,Lunch,I05,128,App,2025-10-10 12:31:00,Sold out,,Duplicate booking ID
+B0098806,2025-10-10,Lunch,I05,393,Counter,2025-10-10 12:52:49,Collected,2025-10-10 12:52:49,Duplicate booking ID
+B0099221,2025-10-13,Lunch,I08,424,App,2025-10-11 16:49:39,No-show,,Duplicate booking ID
+B0099730,2025-10-14,Lunch,I05,512,App,2025-10-13 13:22:00,Collected,2025-10-14 12:59:11,Duplicate booking ID
+B0100196,2025-10-15,Lunch,I10,462,App,2025-10-14 13:19:54,Collected,2025-10-15 12:12:09,Duplicate booking ID
+B0100315,2025-10-15,Lunch,I07,119,App,2025-10-15 11:33:08,Collected,2025-10-15 12:56:51,Duplicate booking ID
+B0100380,2025-10-15,Lunch,I05,333,Counter,2025-10-15 12:42:15,Collected,2025-10-15 12:42:15,Duplicate booking ID
+B0100474,2025-10-15,Dinner,I15,625,App,2025-10-15 00:00:38,Collected,2025-10-15 20:12:51,Duplicate booking ID
+B0100614,2025-10-16,Breakfast,I03,670,Counter,2025-10-16 07:49:43,Collected,2025-10-16 07:49:43,Duplicate booking ID
+B0101086,2025-10-17,Breakfast,I02,396,App,2025-10-16 04:35:55,Collected,2025-10-17 07:37:05,Duplicate booking ID
+B0101126,2025-10-17,Breakfast,I01,286,App,2025-10-16 11:31:49,Collected,2025-10-17 08:28:38,Duplicate booking ID
+B0101307,2025-10-17,Lunch,I06,362,App,2025-10-16 15:59:29,Sold out,,Duplicate booking ID
+B0101399,17/10/2025,Lunch,I05,256,App,2025-10-17 12:08:34,Collected,2025-10-17 13:25:44,Duplicate booking ID
+B0101578,2025-10-18,Breakfast,I03,746,App,2025-10-18 07:59:46,Sold out,,Duplicate booking ID
+B0101594,2025-10-18,Lunch,I13,19,App,2025-10-16 12:07:19,Collected,2025-10-18 13:03:55,Duplicate booking ID
+B0101830,2025-10-21,Lunch,I05,722,App,2025-10-19 13:45:06,Collected,2025-10-21 12:50:47,Duplicate booking ID
+B0102209,2025-10-23,Lunch,I07,43,App,2025-10-21 15:22:30,Collected,2025-10-23 12:51:31,Duplicate booking ID
+B0102384,2025-10-23,Lunch,I11,292,Counter,2025-10-23 13:01:14,Collected,2025-10-23 13:01:14,Duplicate booking ID
+B0103119,2025-10-27,Breakfast,I01,733,Counter,2025-10-27 09:38:37,Collected,2025-10-27 09:38:37,Duplicate booking ID
+B0103332,2025-10-27,Lunch,I07,396,App,2025-10-27 12:06:50,Sold out,,Duplicate booking ID
+B0103392,2025-10-27,Lunch,I07,559,Counter,2025-10-27 12:59:09,Collected,2025-10-27 12:59:09,Duplicate booking ID
+B0103472,2025-10-27,Dinner,I15,268,App,2025-10-27 17:17:42,No-show,,Duplicate booking ID
+B0104181,2025-10-29,Lunch,I10,483,App,2025-10-27 14:53:07,Collected,2025-10-29 12:38:04,Duplicate booking ID
+B0104191,2025-10-29,Lunch,I10,467,App,2025-10-27 15:53:46,Collected,2025-10-29 13:03:56,Duplicate booking ID
+B0104469,2025-10-29,Dinner,I14,245,App,2025-10-29 18:40:53,Collected,2025-10-29 19:42:22,Duplicate booking ID
+B0104744,2025-10-30,Lunch,I06,503,App,2025-10-29 15:22:07,Collected,2025-10-30 12:43:35,Duplicate booking ID
+B0105235,2025-10-31,Lunch,I12,530,Counter,2025-10-31 12:45:44,Collected,2025-10-31 12:45:44,Duplicate booking ID
+B0105301,2025-10-31,Dinner,I14,629,App,2025-10-31 17:11:34,Collected,2025-10-31 19:00:00,Duplicate booking ID
+B0105302,2025-10-31,Dinner,I14,205,App,2025-10-31 17:14:31,Collected,2025-10-31 19:00:00,Duplicate booking ID
+B0105565,2025-11-03,Lunch,I06,143,App,2025-11-03 10:10:55,Collected,2025-11-03 12:19:01,Duplicate booking ID
+B0105691,2025-11-03,Lunch,I06,652,Counter,2025-11-03 13:18:51,Collected,2025-11-03 13:18:51,Duplicate booking ID
+B0105982,2025-11-04,Lunch,I06,696,App,2025-11-03 10:19:17,Collected,2025-11-04 12:58:28,Duplicate booking ID
+B0106035,2025-11-04,Lunch,I05,445,App,2025-11-03 15:21:47,Collected,2025-11-04 13:26:16,Duplicate booking ID
+B0106718,2025-11-05,Lunch,I10,80,App,2025-11-05 12:02:23,Collected,2025-11-05 12:56:16,Duplicate booking ID
+B0106749,2025-11-05,Lunch,I05,450,Counter,2025-11-05 12:30:32,Collected,2025-11-05 12:30:32,Duplicate booking ID
+B0106836,2025-11-05,Dinner,I14,339,App,2025-11-04 21:35:53,Collected,2025-11-05 19:52:51,Duplicate booking ID
+B0106984,2025-11-06,Breakfast,I01,677,App,2025-11-06 07:54:36,Collected,2025-11-06 09:36:15,Duplicate booking ID
+B0107151,2025-11-06,Lunch,I06,43,App,2025-11-05 15:46:21,No-show,,Duplicate booking ID
+B0107864,2025-11-08,Breakfast,I04,7,App,2025-11-06 05:14:53,Collected,2025-11-08 08:38:57,Duplicate booking ID
+B0107960,2025-11-08,Lunch,I05,424,App,2025-11-08 11:47:14,Collected,2025-11-08 13:09:37,Duplicate booking ID
+B0108126,2025-11-10,Lunch,I05,584,App,2025-11-08 11:55:09,No-show,,Duplicate booking ID
+B0108147,2025-11-10,Lunch,I08,58,App,2025-11-09 09:06:22,Cancelled,,Duplicate booking ID
+B0108578,2025-11-11,Lunch,I07,466,App,2025-11-09 11:38:16,Collected,2025-11-11 13:09:01,Duplicate booking ID
+B0108764,2025-11-11,Lunch,I09,130,App,2025-11-11 11:43:04,Collected,2025-11-11 12:57:45,Duplicate booking ID
+B0108826,2025-11-11,Lunch,I05,481,Counter,2025-11-11 12:49:00,Collected,2025-11-11 12:49:00,Duplicate booking ID
+B0108849,2025-11-11,Lunch,I06,260,Counter,2025-11-11 13:20:47,Collected,2025-11-11 13:20:47,Duplicate booking ID
+B0109259,2025-11-12,Lunch,I06,528,App,2025-11-12 10:49:17,Collected,2025-11-12 12:44:20,Duplicate booking ID
+B0110018,2025-11-13,Lunch,I07,365,Counter,2025-11-13 12:35:02,Collected,2025-11-13 12:35:02,Duplicate booking ID
+B0110045,2025-11-13,Lunch,I05,237,Counter,2025-11-13 12:54:47,Collected,2025-11-13 12:54:47,Duplicate booking ID
+B0110264,2025-11-14,Breakfast,I02,583,App,2025-11-13 06:07:01,Collected,2025-11-14 08:32:03,Duplicate booking ID
+B0110665,2025-11-14,Dinner,I16,752,App,2025-11-14 16:43:34,Collected,2025-11-14 19:00:00,Duplicate booking ID
+B0111286,2025-11-17,Lunch,I07,664,Counter,2025-11-17 13:22:28,Sold out,,Duplicate booking ID
+B0112143,2025-11-19,Lunch,I05,4,App,2025-11-18 14:38:14,Collected,2025-11-19 13:15:03,Duplicate booking ID
+B0112209,2025-11-19,Lunch,I10,303,App,2025-11-19 11:17:32,Collected,2025-11-19 13:32:03,Duplicate booking ID
+B0112247,2025-11-19,Lunch,I05,760,App,2025-11-19 12:05:57,Collected,2025-11-19 13:34:11,Duplicate booking ID
+B0112305,2025-11-19,Lunch,I05,371,Counter,2025-11-19 13:12:12,Collected,2025-11-19 13:12:12,Duplicate booking ID
+B0112314,2025-11-19,Lunch,I05,489,Counter,2025-11-19 13:29:26,Collected,2025-11-19 13:29:26,Duplicate booking ID
+B0112423,2025-11-20,Breakfast,I01,100,App,2025-11-18 10:01:11,Collected,2025-11-20 09:13:14,Duplicate booking ID
+B0112430,2025-11-20,Breakfast,I03,465,App,2025-11-19 05:03:44,Collected,2025-11-20 08:22:29,Duplicate booking ID
+B0112539,2025-11-20,Lunch,I11,166,App,2025-11-18 10:34:40,No-show,,Duplicate booking ID
+B0113045,2025-11-21,Lunch,I06,294,App,2025-11-19 14:34:04,Collected,2025-11-21 13:19:39,Duplicate booking ID
+B0113184,2025-11-21,Lunch,I06,40,App,2025-11-21 11:49:25,Collected,2025-11-21 12:42:08,Duplicate booking ID
+B0113244,2025-11-21,Lunch,I12,327,Counter,2025-11-21 13:17:19,Collected,2025-11-21 13:17:19,Duplicate booking ID
+B0113303,2025-11-21,Dinner,I14,572,App,2025-11-21 18:07:02,Collected,2025-11-21 20:15:10,Duplicate booking ID
+B0113376,2025-11-22,Lunch,I05,588,App,2025-11-21 11:51:45,Collected,2025-11-22 13:17:47,Duplicate booking ID
+B0113549,2025-11-24,Breakfast,I01,204,App,2025-11-24 08:05:33,Collected,2025-11-24 09:20:01,Duplicate booking ID
+B0113774,2025-11-24,Lunch,I05,633,App,2025-11-24 11:32:24,Collected,2025-11-24 13:36:03,Duplicate booking ID
+B0114101,2025-11-25,Breakfast,I04,649,Counter,2025-11-25 08:41:12,Collected,2025-11-25 08:41:12,Duplicate booking ID
+B0114262,2025-11-25,Lunch,I07,562,App,2025-11-25 10:19:13,Collected,2025-11-25 12:46:57,Duplicate booking ID
+B0114919,2025-11-26,Lunch,I05,517,App,2025-11-26 12:09:21,Collected,2025-11-26 12:46:08,Duplicate booking ID
+B0115136,2025-11-27,Breakfast,I03,253,App,2025-11-26 05:19:51,No-show,,Duplicate booking ID
+B0115264,2025-11-27,Lunch,I05,604,App,2025-11-25 10:09:58,Collected,2025-11-27 12:52:58,Duplicate booking ID
+B0115459,2025-11-27,Lunch,I11,232,App,2025-11-27 12:11:08,Collected,2025-11-27 13:13:25,Duplicate booking ID
+B0115776,2025-11-28,Lunch,I12,586,App,2025-11-27 09:17:31,Collected,2025-11-28 12:42:45,Duplicate booking ID
+B0115935,2025-11-28,Lunch,I06,427,App,2025-11-28 12:22:47,Collected,2025-11-28 13:07:13,Duplicate booking ID
+B0116087,2025-11-29,Breakfast,I03,521,App,2025-11-28 06:45:09,Sold out,,Duplicate booking ID
+B0116260,2025-11-29,Dinner,I16,66,Counter,2025-11-29 20:05:03,Sold out,,Duplicate booking ID
+B0116498,2025-12-01,Lunch,I05,177,App,2025-12-01 11:01:12,No-show,,Duplicate booking ID
+B0117338,2025-12-03,Lunch,I05,79,App,2025-12-02 15:10:11,Collected,2025-12-03 12:42:51,Duplicate booking ID
+B0117413,2025-12-03,Lunch,I07,574,App,2025-12-03 11:25:46,Collected,2025-12-03 13:06:20,Duplicate booking ID
+B0117633,2025-12-04,Breakfast,I04,159,App,2025-12-03 05:07:55,Collected,2025-12-04 08:16:18,Duplicate booking ID
+B0117737,2025-12-04,Breakfast,I02,552,Counter,2025-12-04 09:17:08,Collected,2025-12-04 09:17:08,Duplicate booking ID
+B0117741,2025-12-04,Lunch,I11,1,App,2025-12-02 09:12:49,Cancelled,,Duplicate booking ID
+B0118203,2025-12-05,Lunch,I05,533,App,2025-12-03 14:15:11,Collected,2025-12-05 13:13:44,Duplicate booking ID
+B0118606,2025-12-06,Lunch,I06,541,App,2025-12-06 11:45:25,Collected,2025-12-06 12:18:25,Duplicate booking ID
+B0119048,2025-12-08,Dinner,I16,29,App,2025-12-07 16:26:39,Collected,2025-12-08 19:28:40,Duplicate booking ID
+B0119123,2025-12-09,BREAKFAST,I03,384,App,2025-12-07 07:50:00,Collected,2025-12-09 07:59:04,Duplicate booking ID
+B0119128,2025-12-09,Breakfast,I01,563,App,2025-12-07 09:09:30,Cancelled,,Duplicate booking ID
+B0119192,2025-12-09,Breakfast,I04,728,App,2025-12-09 08:02:50,Collected,2025-12-09 09:17:18,Duplicate booking ID
+B0119303,2025-12-09,Lunch,I06,602,App,2025-12-08 14:01:01,No-show,,Duplicate booking ID
+B0119517,2025-12-09,Lunch,I05,656,Counter,2025-12-09 13:44:33,Collected,2025-12-09 13:44:33,Duplicate booking ID
+B0119973,2025-12-10,Lunch,I05,192,Counter,2025-12-10 12:38:27,Collected,2025-12-10 12:38:27,Duplicate booking ID
+B0120139,2025-12-11,Breakfast,I01,178,App,2025-12-10 09:14:39,Collected,2025-12-11 08:50:48,Duplicate booking ID
+B0120532,2025-12-11,Lunch,I05,688,App,2025-12-11 11:47:51,Sold out,,Duplicate booking ID
+B0120761,2025-12-11,Dinner,I15,44,Counter,2025-12-11 19:56:39,Sold out,,Duplicate booking ID
+B0120838,2025-12-12,Breakfast,I01,360,App,2025-12-12 06:51:46,No-show,,Duplicate booking ID
+B0120955,2025-12-12,Lunch,I12,350,App,2025-12-11 13:43:59,Collected,2025-12-12 13:25:11,Duplicate booking ID
+B0121173,2025-12-12,Dinner,I14,100,Counter,2025-12-12 19:31:05,Collected,2025-12-12 19:31:05,Duplicate booking ID
+B0121224,13/12/2025,Lunch,I13,226,App,2025-12-11 15:34:51,Collected,2025-12-13 13:19:04,Duplicate booking ID
+B0121246,2025-12-13,Lunch,I05,350,App,2025-12-12 14:15:36,Collected,2025-12-13 13:09:16,Duplicate booking ID
+B0121327,2025-12-13,Dinner,I14,689,App,2025-12-12 20:20:09,Collected,2025-12-13 19:45:32,Duplicate booking ID
+B0121393,2025-12-15,Breakfast,I03,144,App,2025-12-15 06:28:29,Collected,2025-12-15 08:24:04,Duplicate booking ID
+B0122093,2025-12-16,Lunch,I07,310,App,2025-12-16 11:36:52,Sold out,,Duplicate booking ID
+B0122179,2025-12-16,Lunch,I05,687,Counter,2025-12-16 12:59:14,Collected,2025-12-16 12:59:14,Duplicate booking ID
+B0122484,2025-12-17,Lunch,I05,515,App,2025-12-16 10:04:17,Collected,2025-12-17 12:46:26,Duplicate booking ID
+B0122516,2025-12-17,Lunch,I10,44,App,2025-12-16 12:54:08,Collected,2025-12-17 13:36:30,Duplicate booking ID
+B0122646,2025-12-17,Lunch,I06,748,App,2025-12-17 12:06:59,Collected,2025-12-17 13:15:35,Duplicate booking ID
+B0122814,2025-12-18,Breakfast,I02,465,App,2025-12-16 05:47:32,Collected,2025-12-18 09:03:50,Duplicate booking ID
+B0122864,2025-12-18,Breakfast,I02,514,App,2025-12-18 06:29:00,Collected,2025-12-18 08:38:46,Duplicate booking ID
+B0122897,2025-12-18,Breakfast,I01,196,App,2025-12-18 07:51:51,Collected,2025-12-18 08:58:20,Duplicate booking ID
+B0122985,2025-12-18,Lunch,I07,391,App,2025-12-17 10:55:45,Collected,2025-12-18 12:33:10,Duplicate booking ID
+B0123804,2025-12-20,Lunch,I05,651,App,2025-12-19 09:36:23,Collected,2025-12-20 13:19:05,Duplicate booking ID
+B0124231,2025-12-22,Lunch,I05,751,App,2025-12-22 12:57:48,Collected,2025-12-22 13:30:24,Duplicate booking ID
+B0124448,2025-12-23,Breakfast,I04,429,App,2025-12-23 08:36:35,Collected,2025-12-23 09:59:00,Duplicate booking ID
+B0124607,2025-12-23,Lunch,I05,614,App,2025-12-23 10:53:46,Collected,2025-12-23 12:57:11,Duplicate booking ID
+B0124644,2025-12-23,Lunch,I05,2,App,2025-12-23 11:33:42,Collected,2025-12-23 13:08:40,Duplicate booking ID
+B0124781,2025-12-23,Dinner,I16,664,App,2025-12-22 22:51:14,No-show,,Duplicate booking ID
+B0124794,2025-12-23,Dinner,I15,173,App,2025-12-23 17:48:47,Collected,2025-12-23 19:00:00,Duplicate booking ID
+B0124844,2025-12-23,Dinner,I16,139,Counter,2025-12-23 20:16:30,Collected,2025-12-23 20:16:30,Duplicate booking ID
+B0124976,2025-12-24,Lunch,I10,611,App,2025-12-23 11:28:38,Cancelled,,Duplicate booking ID
+B0125027,2025-12-24,Lunch,I10,129,App,2025-12-24 10:16:04,Collected,2025-12-24 12:36:17,Duplicate booking ID
+B0125132,2025-12-24,Lunch,I05,255,Counter,2025-12-24 12:53:17,Collected,2025-12-24 12:53:17,Duplicate booking ID
+B0125176,2025-12-24,Lunch,I10,150,Counter,2025-12-24 14:04:25,Collected,2025-12-24 14:04:25,Duplicate booking ID
+B0125918,2025-12-29,Lunch,I05,134,App,2025-12-29 11:42:40,Collected,2025-12-29 13:39:55,Duplicate booking ID
+B0126121,2025-12-30,Breakfast,I03,526,App,2025-12-30 06:12:25,Collected,2025-12-30 08:34:13,Duplicate booking ID
+B0126191,2025-12-30,Lunch,I07,617,App,2025-12-28 12:35:18,Cancelled,,Duplicate booking ID
+B0127224,2026-01-02,Lunch,I05,299,Counter,2026-01-02 14:01:35,Sold out,,Duplicate booking ID
+B0127303,2026-01-03,Breakfast,I04,676,App,2026-01-03 06:59:40,Collected,2026-01-03 08:42:19,Duplicate booking ID
+B0127455,2026-01-05,Breakfast,I01,35,App,2026-01-03 06:26:37,Collected,2026-01-05 08:29:28,Duplicate booking ID
+B0127876,2026-01-05,Dinner,I16,174,App,2026-01-04 21:14:03,Collected,2026-01-05 19:50:34,Duplicate booking ID
+B0128113,2026-01-06,Lunch,I05,600,App,2026-01-05 10:34:14,Collected,2026-01-06 12:28:20,Duplicate booking ID
+B0128157,2026-01-06,Lunch,I05,612,App,2026-01-05 13:44:43,Collected,2026-01-06 12:47:28,Duplicate booking ID
+B0128239,2026-01-06, Lunch ,I05,236,App,2026-01-06 11:11:28,Collected,2026-01-06 12:26:31,Duplicate booking ID
+B0128342,2026-01-06,Lunch,I06,590,Counter,2026-01-06 13:08:14,Collected,2026-01-06 13:08:14,Duplicate booking ID
+B0128363,2026-01-06,Lunch,I05,685,Counter,2026-01-06 13:41:23,Collected,2026-01-06 13:41:23,Duplicate booking ID
+B0128503,2026-01-07,Breakfast,I02,612,App,2026-01-07 06:08:55,Cancelled,,Duplicate booking ID
+B0128867,2026-01-07,Lunch,I10,756,Counter,2026-01-07 12:56:41,Collected,2026-01-07 12:56:41,Duplicate booking ID
+B0128894,2026-01-07,Lunch,I10,37,Counter,2026-01-07 13:22:45,Sold out,,Duplicate booking ID
+B0129156,2026-01-08,LUNCH,I05,127,App,2026-01-07 11:46:46,Sold out,,Duplicate booking ID
+B0129494,2026-01-08,Dinner,I14,77,App,2026-01-08 19:27:50,Collected,2026-01-08 20:59:00,Duplicate booking ID
+B0129516,2026-01-09,Breakfast,I02,660,App,2026-01-07 12:26:29,Collected,2026-01-09 08:40:44,Duplicate booking ID
+B0129530,2026-01-09,Breakfast,I01,484,App,2026-01-08 07:39:07,Collected,2026-01-09 08:57:00,Duplicate booking ID
+B0129554,2026-01-09,Breakfast,I02,443,App,2026-01-09 05:39:30,Collected,2026-01-09 08:09:14,Duplicate booking ID
+B0129834,2026-01-09,Lunch,I05,98,Counter,2026-01-09 12:38:22,Collected,2026-01-09 12:38:22,Duplicate booking ID
+B0129899,2026-01-09,Dinner,I14,646,App,2026-01-08 18:37:58,Collected,2026-01-09 19:54:58,Duplicate booking ID
+B0131046,2026-01-13,Dinner,I14,396,App,2026-01-13 18:47:05,Collected,2026-01-13 19:42:42,Duplicate booking ID
+B0131105,2026-01-15,Breakfast,I02,315,App,2026-01-14 09:54:41,Collected,2026-01-15 07:30:00,Duplicate booking ID
+B0131745,2026-01-16,Lunch,I05,733,App,2026-01-16 10:55:29,Collected,2026-01-16 12:49:05,Duplicate booking ID
+B0131801,2026-01-16,Lunch,I12,436,App,2026-01-16 12:05:42,Collected,2026-01-16 13:18:31,Duplicate booking ID
+B0131822,2026-01-16,Lunch,I07,412,Counter,2026-01-16 12:29:29,Collected,2026-01-16 12:29:29,Duplicate booking ID
+B0131867,2026-01-16,Lunch,I05,689,App,2026-01-16 13:11:37,Sold out,,Duplicate booking ID
+B0132008,2026-01-17, Lunch ,I07,713,App,2026-01-15 13:53:08,No-show,,Duplicate booking ID
+B0132325,2026-01-19, Lunch ,I07,698,App,2026-01-18 11:07:02,Collected,2026-01-19 13:19:43,Duplicate booking ID
+B0132594,2026-01-19,Dinner,I14,754,App,2026-01-19 17:54:31,Collected,2026-01-19 19:43:03,Duplicate booking ID
+B0132691,2026-01-20,Breakfast,I03,734,App,2026-01-20 06:16:46,Collected,2026-01-20 08:11:48,Duplicate booking ID
+B0132800,2026-01-20,Lunch,I06,280,App,2026-01-18 14:35:23,Collected,2026-01-20 12:42:34,Duplicate booking ID
+B0133189,2026-01-21,Breakfast,I01,519,App,2026-01-19 07:07:32,No-show,,Duplicate booking ID
+B0133432,2026-01-21,Lunch,I10,430,App,2026-01-20 12:05:36,Cancelled,,Duplicate booking ID
+B0133548,2026-01-21,Lunch,I06,164,App,2026-01-21 11:10:19,Collected,2026-01-21 12:56:25,Duplicate booking ID
+B0133853,2026-01-22,Breakfast,I03,112,App,2026-01-21 09:57:29,Sold out,,Duplicate booking ID
+B0134171,2026-01-22,Lunch,I11,623,App,2026-01-22 11:34:16,Collected,2026-01-22 12:38:52,Duplicate booking ID
+B0134291,2026-01-22,Lunch,I05,491,Counter,2026-01-22 13:53:19,Sold out,,Duplicate booking ID
+B0134823,2026-01-23,Dinner,I16,423,App,2026-01-23 18:16:42,Collected,2026-01-23 19:41:59,Duplicate booking ID
+B0134830,2026-01-23,Dinner,I16,53,App,2026-01-23 18:50:10,Collected,2026-01-23 19:48:26,Duplicate booking ID
+B0134856,2026-01-24,Breakfast,I04,756,App,2026-01-23 05:44:03,Collected,2026-01-24 09:12:30,Duplicate booking ID
+B0135101,2026-01-27,Breakfast,I03,227,Counter,2026-01-27 08:23:16,Collected,2026-01-27 08:23:16,Duplicate booking ID
+B0135411,2026-01-27,Dinner,I16,9,App,2026-01-26 18:14:04,Collected,2026-01-27 20:24:36,Duplicate booking ID
+B0135467,2026-01-28,Breakfast,I03,527,App,2026-01-26 07:36:26,Collected,2026-01-28 09:07:57,Duplicate booking ID
+B0135668,2026-01-28,Lunch,I07,258,App,2026-01-27 10:31:49,Sold out,,Duplicate booking ID
+B0136146,2026-01-29,Breakfast,I03,129,App,2026-01-29 06:53:48,No-show,,Duplicate booking ID
+B0136254,2026-01-29,Lunch,I11,268,App,2026-01-27 15:07:15,Collected,2026-01-29 13:12:37,Duplicate booking ID
+B0136463,2026-01-29,Lunch,I06,530,App,2026-01-29 12:07:56,Collected,2026-01-29 13:25:59,Duplicate booking ID
+B0136607,2026-01-29,Dinner,I14,229,App,2026-01-28 20:20:02,Collected,2026-01-29 19:30:35,Duplicate booking ID
+B0137182,2026-01-31,Breakfast,I03,487,App,2026-01-31 05:54:30,Collected,2026-01-31 08:17:26,Duplicate booking ID
+B0137202,2026-01-31,Breakfast,I03,552,Counter,2026-01-31 08:32:35,Collected,2026-01-31 08:32:35,Duplicate booking ID
+B0138768,2026-02-04,Lunch,I10,77,App,2026-02-03 14:29:29,Collected,2026-02-04 12:28:00,Duplicate booking ID
+B0138831,2026-02-04,Lunch,I06,625,App,2026-02-04 10:36:55,Collected,2026-02-04 13:03:03,Duplicate booking ID
+B0138898,2026-02-04,Lunch,I10,110,App,2026-02-04 11:37:38,Collected,2026-02-04 13:11:35,Duplicate booking ID
+B0139571,2026-02-05,Lunch,I07,149,Counter,2026-02-05 13:39:23,Collected,2026-02-05 13:39:23,Duplicate booking ID
+B0139795,2026-02-06,Lunch,I06,367,App,2026-02-04 14:30:29,Collected,2026-02-06 13:10:24,Duplicate booking ID
+B0140259,2026-02-07,Lunch,I05,549,Counter,2026-02-07 13:38:52,Collected,2026-02-07 13:38:52,Duplicate booking ID
+B0140378,2026-02-09,Breakfast,I04,343,App,2026-02-09 07:57:26,Collected,2026-02-09 08:39:03,Duplicate booking ID
+B0140882,2026-02-10,Breakfast,I01,41,App,2026-02-09 10:02:19,Collected,2026-02-10 08:49:01,Duplicate booking ID
+B0141338,2026-02-10,Dinner,I14,266,App,2026-02-09 15:57:02,Collected,2026-02-10 19:00:00,Duplicate booking ID
+B0141666,2026-02-11,Lunch,I07,179,App,2026-02-10 13:28:42,Collected,2026-02-11 13:28:20,Duplicate booking ID
+B0142017,2026-02-11,Dinner,I14,609,App,2026-02-11 19:00:25,No-show,,Duplicate booking ID
+B0142287,2026-02-12,Lunch,I07,687,App,2026-02-11 16:11:31,Collected,2026-02-12 13:25:37,Duplicate booking ID
+B0142450,2026-02-12,Lunch,I06,564,Counter,2026-02-12 12:36:40,Collected,2026-02-12 12:36:40,Duplicate booking ID
+B0142515,2026-02-12,Dinner,I14,613,App,2026-02-10 17:22:29,Collected,2026-02-12 19:42:54,Duplicate booking ID
+B0142923,2026-02-13,Lunch,I05,160,Counter,2026-02-13 12:44:52,Collected,2026-02-13 12:44:52,Duplicate booking ID
+B0143027,2026-02-13,Dinner,I16,555,Counter,2026-02-13 20:20:40,Collected,2026-02-13 20:20:40,Duplicate booking ID
+B0143108,2026-02-14,Lunch,I06,344,App,2026-02-13 10:06:35,Collected,2026-02-14 12:37:50,Duplicate booking ID
+B0143681,2026-02-17,Breakfast,I02,260,App,2026-02-15 05:25:43,Collected,2026-02-17 08:25:46,Duplicate booking ID
+B0143914,2026-02-17,Lunch,I07,227,App,2026-02-16 12:47:00,Collected,2026-02-17 12:52:58,Duplicate booking ID
+B0144101,2026-02-17,Lunch,I07,458,Counter,2026-02-17 12:25:22,Collected,2026-02-17 12:25:22,Duplicate booking ID
+B0144145,2026-02-17,Lunch,I05,206,App,2026-02-17 13:01:49,Cancelled,,Duplicate booking ID
+B0144398,2026-02-18,Lunch,I07,162,App,2026-02-16 11:14:13,Collected,2026-02-18 12:00:00,Duplicate booking ID
+B0144934,2026-02-19, Lunch ,I06,708,App,2026-02-17 12:39:15,Collected,2026-02-19 13:03:43,Duplicate booking ID
+B0145094,2026-02-19,Lunch,I06,214,App,2026-02-19 11:20:05,Collected,2026-02-19 12:55:04,Duplicate booking ID
+B0145418,2026-02-20,Breakfast,I04,312,App,2026-02-20 08:01:16,Collected,2026-02-20 08:54:26,Duplicate booking ID
+B0145781,2026-02-20,Lunch,I06,368,Counter,2026-02-20 13:08:00,Collected,2026-02-20 13:08:00,Duplicate booking ID
+B0145859,2026-02-20,Dinner,I15,5,App,2026-02-19 22:42:36,Collected,2026-02-20 19:56:58,Duplicate booking ID
+B0146069,2026-02-21,Lunch,I05,194,Counter,2026-02-21 12:23:05,Collected,2026-02-21 12:23:05,Duplicate booking ID
+B0146132,2026-02-21,Dinner,I16,40,Counter,2026-02-21 20:45:04,Sold out,,Duplicate booking ID
+B0146216,2026-02-23,Breakfast,I04,204,App,2026-02-23 07:48:22,Collected,2026-02-23 08:33:55,Duplicate booking ID
+B0146222,2026-02-23,Breakfast,I04,97,App,2026-02-23 07:59:36,Collected,2026-02-23 09:00:04,Duplicate booking ID
+B0146231,2026-02-23,Breakfast,I02,199,Counter,2026-02-23 08:17:19,Collected,2026-02-23 08:17:19,Duplicate booking ID
+B0146245,2026-02-23,Breakfast,I01,458,Counter,2026-02-23 08:58:29,Collected,2026-02-23 08:58:29,Duplicate booking ID
+B0146368,2026-02-23,Lunch,I07,337,App,2026-02-23 10:10:39,Collected,2026-02-23 12:00:00,Duplicate booking ID
+B0146546,2026-02-23,Lunch,I08,59,Counter,2026-02-23 13:28:48,Collected,2026-02-23 13:28:48,Duplicate booking ID
+B0146577,2026-02-23,Dinner,I16,106,App,2026-02-22 20:51:10,Collected,2026-02-23 19:38:52,Duplicate booking ID
+B0146981,2026-02-24,Lunch,I09,406,App,2026-02-24 11:58:48,Collected,2026-02-24 13:06:20,Duplicate booking ID
+B0147062,2026-02-24,Lunch,I06,188,Counter,2026-02-24 13:03:57,Collected,2026-02-24 13:03:57,Duplicate booking ID
+B0147154,2026-02-24,Dinner,I16,233,Counter,2026-02-24 19:30:01,Collected,2026-02-24 19:30:01,Duplicate booking ID
+B0147182,2026-02-25,Breakfast,I02,415,App,2026-02-23 10:41:59,Collected,2026-02-25 09:07:04,Duplicate booking ID
+B0147191,2026-02-25,Breakfast,I03,568,App,2026-02-24 04:28:24,Collected,2026-02-25 08:18:19,Duplicate booking ID
+B0147863,2026-02-26,Lunch,I11,754,App,2026-02-25 08:40:47,No-show,,Duplicate booking ID
+B0148378,2026-02-27,Lunch,I06,375,App,2026-02-26 12:32:50,Collected,2026-02-27 12:17:35,Duplicate booking ID
+B0148821,2026-02-28,Dinner,I14,239,Counter,2026-02-28 20:14:36,Collected,2026-02-28 20:14:36,Duplicate booking ID
+B0149286,2026-03-03,Breakfast,I03,257,App,2026-03-01 08:26:28,Collected,2026-03-03 08:02:30,Duplicate booking ID
+B0149299,2026-03-03,Breakfast,I01,404,App,2026-03-02 06:36:23,Collected,2026-03-03 08:34:09,Duplicate booking ID
+B0150027,2026-03-06,Breakfast,I02,306,App,2026-03-06 07:09:52,Collected,2026-03-06 07:49:49,Duplicate booking ID
+B0150101,2026-03-06,Lunch,I05,357,App,2026-03-05 09:16:59,Collected,2026-03-06 12:00:00,Duplicate booking ID
+B0150111,2026-03-06,Lunch,I07,509,App,2026-03-05 10:01:32,Collected,2026-03-06 13:53:45,Duplicate booking ID
+B0150114,2026-03-06,Lunch,I07,95,App,2026-03-05 10:14:05,Collected,2026-03-06 13:02:57,Duplicate booking ID
+B0150296,2026-03-06,Dinner,I16,396,App,2026-03-04 17:52:04,Collected,2026-03-06 19:34:47,Duplicate booking ID
+B0150488,2026-03-07,Lunch,I06,396,App,2026-03-07 11:47:45,Collected,2026-03-07 13:56:26,Duplicate booking ID
+B0151190,2026-03-10,Lunch,I06,709,App,2026-03-09 09:12:35,Cancelled,,Duplicate booking ID
+B0151210,2026-03-10,Lunch,I05,729,App,2026-03-09 11:19:29,Sold out,,Duplicate booking ID
+B0151414,2026-03-10,Lunch,I05,524,Counter,2026-03-10 13:05:38,Collected,2026-03-10 13:05:38,Duplicate booking ID
+B0152568,2026-03-12,Lunch,I07,435,Counter,2026-03-12 12:52:13,Collected,2026-03-12 12:52:13,Duplicate booking ID
+B0152633,2026-03-12,Dinner,I16,494,App,2026-03-11 18:14:40,Collected,2026-03-12 19:39:32,Duplicate booking ID
+B0152660,2026-03-12,Dinner,I14,59,App,2026-03-12 18:12:42,Collected,2026-03-12 20:07:52,Duplicate booking ID
+B0153823,2026-03-16,Dinner,I15,587,Counter,2026-03-16 19:00:00,Collected,2026-03-16 19:00:00,Duplicate booking ID
+B0153887,2026-03-17,Breakfast,I01,546,App,2026-03-16 08:14:16,Cancelled,,Duplicate booking ID
+B0154292,2026-03-17,Lunch,I05,80,Counter,2026-03-17 13:29:52,Collected,2026-03-17 13:29:52,Duplicate booking ID
+B0155376,2026-03-23,Breakfast,I04,524,App,2026-03-22 11:48:49,Collected,2026-03-23 08:50:23,Duplicate booking ID
+B0155575,2026-03-23,Lunch,I06,743,App,2026-03-22 14:37:17,Collected,2026-03-23 14:03:59,Duplicate booking ID
+B0155765,2026-03-23,Lunch,I05,694,Counter,2026-03-23 12:48:36,Collected,2026-03-23 12:48:36,Duplicate booking ID
+B0155801,2026-03-23,Lunch,I06,529,Counter,2026-03-23 13:20:20,Collected,2026-03-23 13:20:20,Duplicate booking ID
+B0155926,24/03/2026,Breakfast,I03,696,App,2026-03-23 06:29:42,Collected,2026-03-24 08:02:45,Duplicate booking ID
+B0156250,2026-03-24,Lunch,I06,160,App,2026-03-24 11:32:54,Collected,2026-03-24 12:45:41,Duplicate booking ID
+B0156251,2026-03-24,Lunch,I07,251,App,2026-03-24 11:33:45,Collected,2026-03-24 12:49:27,Duplicate booking ID
+B0156618,2026-03-25,Lunch,I10,72,App,2026-03-23 14:34:49,Collected,2026-03-25 12:39:25,Duplicate booking ID
+B0156958,2026-03-25,Lunch,I05,352,Counter,2026-03-25 13:35:17,Sold out,,Duplicate booking ID
+B0157161,2026-03-26,Breakfast,I01,518,Counter,2026-03-26 07:36:50,Collected,2026-03-26 07:36:50,Duplicate booking ID
+B0157427,2026-03-26,Lunch,I06,150,App,2026-03-26 11:46:42,Collected,2026-03-26 13:02:12,Duplicate booking ID
+B0157858,2026-03-27,Lunch,I05,337,App,2026-03-26 15:50:42,Collected,2026-03-27 12:32:51,Duplicate booking ID
+B0158003,2026-03-27,Lunch,I12,12,Counter,2026-03-27 13:24:40,Collected,2026-03-27 13:24:40,Duplicate booking ID
+B0158055,2026-03-27,Dinner,I16,24,App,2026-03-27 19:02:09,Collected,2026-03-27 19:48:05,Duplicate booking ID
+B0158717,2026-03-30,Lunch,I08,667,Counter,2026-03-30 13:07:10,Collected,2026-03-30 13:07:10,Duplicate booking ID
+B0158846,2026-03-31,Breakfast,I01,407,App,2026-03-30 05:36:25,Collected,2026-03-31 09:27:36,Duplicate booking ID
+B0159014,31/03/2026,Lunch,I05,401,App,2026-03-29 16:06:45,Collected,2026-03-31 12:42:02,Duplicate booking ID
+B0159345,2026-03-31,Dinner,I15,366,App,2026-03-30 18:59:04,Collected,2026-03-31 19:50:07,Duplicate booking ID
+B0159357,2026-03-31,Dinner,I14,297,App,2026-03-31 16:51:43,Cancelled,,Duplicate booking ID
+B0159636,2026-04-01,Lunch,I06,275,App,2026-03-31 14:08:35,Collected,2026-04-01 12:36:58,Duplicate booking ID
+B0159934,2026-04-01,Dinner,I16,22,Counter,2026-04-01 19:17:30,Collected,2026-04-01 19:17:30,Duplicate booking ID
+B0159963,2026-04-02,Breakfast,I01,722,App,2026-04-01 06:39:45,Collected,2026-04-02 08:16:47,Duplicate booking ID
+B0160374,2026-04-04,Lunch,I05,671,App,2026-04-03 09:22:36,Collected,2026-04-04 12:46:15,Duplicate booking ID
+B0160410,2026-04-04,Lunch,I06,661,App,2026-04-04 10:54:24,Collected,2026-04-04 12:53:32,Duplicate booking ID
+B0160645,2026-04-06,Lunch,I05,564,App,2026-04-05 14:12:22,Collected,2026-04-06 12:51:01,Duplicate booking ID
+B0160739,2026-04-06,Lunch,I06,8,App,2026-04-06 12:09:03,Collected,2026-04-06 13:17:24,Duplicate booking ID
+B0161051,07/04/2026,Lunch,I07,758,App,2026-04-05 12:59:04,No-show,,Duplicate booking ID
+B0161203,2026-04-07,Lunch,I05,501,App,2026-04-07 10:47:07,Collected,2026-04-07 12:17:47,Duplicate booking ID
+B0161361,2026-04-07,Lunch,I09,395,Counter,2026-04-07 13:21:29,Collected,2026-04-07 13:21:29,Duplicate booking ID
+B0161386,2026-04-07,Lunch,I06,645,Counter,2026-04-07 14:03:11,Sold out,,Duplicate booking ID
+B0161706,2026-04-08,LUNCH,I10,728,App,2026-04-08 10:26:59,Collected,2026-04-08 12:55:21,Duplicate booking ID
+B0162408,2026-04-09,Dinner,I14,389,App,2026-04-07 22:34:51,Collected,2026-04-09 20:07:53,Duplicate booking ID
+B0163083,2026-04-13,Breakfast,I04,687,App,2026-04-11 07:15:51,Collected,2026-04-13 07:47:29,Duplicate booking ID
+B0163726,2026-04-14,Lunch,I06,200,App,2026-04-13 16:04:19,Collected,2026-04-14 13:28:11,Duplicate booking ID
+B0163886,2026-04-14,Lunch,I05,576,Counter,2026-04-14 13:20:54,Collected,2026-04-14 13:20:54,Duplicate booking ID
+B0164800,2026-04-16,Lunch,I11,145,App,2026-04-16 11:09:24,Collected,2026-04-16 12:41:14,Duplicate booking ID
+B0164991,2026-04-16,Dinner,I16,193,Counter,2026-04-16 19:22:13,Collected,2026-04-16 19:22:13,Duplicate booking ID
+B0165082,2026-04-17,Lunch,I06,662,App,2026-04-15 09:16:20,Cancelled,,Duplicate booking ID
+B0165444,2026-04-18,Breakfast,I01,591,App,2026-04-17 10:32:49,Collected,2026-04-18 08:21:25,Duplicate booking ID
+B0166109,2026-04-21,Breakfast,I04,623,App,2026-04-20 09:32:19,Collected,2026-04-21 08:46:48,Duplicate booking ID
+B0166287,2026-04-21,Lunch,I05,32,App,2026-04-20 12:16:51,Collected,2026-04-21 13:04:28,Duplicate booking ID
+B0166368,2026-04-21, Lunch ,I05,473,App,2026-04-21 10:52:32,Collected,2026-04-21 12:37:48,Duplicate booking ID
+B0166979,22/04/2026,Lunch,I06,292,App,2026-04-21 16:04:17,Collected,2026-04-22 12:58:57,Duplicate booking ID
+B0167102,2026-04-22,Lunch,I10,51,App,2026-04-22 11:55:16,Collected,2026-04-22 12:33:07,Duplicate booking ID
+B0167619,2026-04-23,Lunch,I06,295,App,2026-04-23 10:26:01,Collected,2026-04-23 12:17:42,Duplicate booking ID
+B0167624,2026-04-23,Lunch,I11,702,App,2026-04-23 10:34:54,Collected,2026-04-23 12:40:53,Duplicate booking ID
+B0167679,2026-04-23,Lunch,I11,501,App,2026-04-23 11:39:13,Collected,2026-04-23 12:43:34,Duplicate booking ID
+B0168439,2026-04-25,Lunch,I13,369,App,2026-04-25 12:43:42,Collected,2026-04-25 13:33:44,Duplicate booking ID
+B0168682,2026-04-27,Lunch,I05,72,App,2026-04-26 15:20:37,Collected,2026-04-27 12:00:00,Duplicate booking ID
+B0168755,2026-04-27,Lunch,I05,564,App,2026-04-27 11:35:58,Collected,2026-04-27 13:04:14,Duplicate booking ID
+B0169163,2026-04-28,Lunch,I09,25,App,2026-04-28 10:37:33,Collected,2026-04-28 12:57:34,Duplicate booking ID
+B0169330,2026-04-28,Dinner,I14,724,App,2026-04-26 21:38:37,Collected,2026-04-28 20:04:32,Duplicate booking ID
+B0169979,2026-04-29,Dinner,I15,321,App,2026-04-28 18:15:40,Collected,2026-04-29 19:00:00,Duplicate booking ID
+B0170076,2026-04-30,Breakfast,I02,234,App,2026-04-29 10:23:03,Collected,2026-04-30 08:24:37,Duplicate booking ID
+B0170756,2026-05-04,Lunch,I07,23,App,2026-05-03 14:42:37,Collected,2026-05-04 13:34:45,Duplicate booking ID
+B0171051,2026-05-05,Breakfast,I02,400,App,2026-05-04 07:29:58,Collected,2026-05-05 08:21:32,Duplicate booking ID
+B0171260,2026-05-05,Lunch,I06,587,App,2026-05-04 14:46:44,Collected,2026-05-05 12:34:19,Duplicate booking ID
+B0171504,2026-05-05,Dinner,I16,345,App,2026-05-04 22:02:07,Collected,2026-05-05 19:38:18,Duplicate booking ID
+B0171511,2026-05-05,Dinner,I16,337,App,2026-05-04 23:24:21,Cancelled,,Duplicate booking ID
+B0171657,2026-05-06,Breakfast,I02,203,Counter,2026-05-06 09:00:23,Collected,2026-05-06 09:00:23,Duplicate booking ID
+B0171883,2026-05-06,Lunch,I06,251,App,2026-05-06 12:09:24,Collected,2026-05-06 13:21:43,Duplicate booking ID
+B0171887,2026-05-06,Lunch,I06,591,Counter,2026-05-06 12:11:51,Collected,2026-05-06 12:11:51,Duplicate booking ID
+B0172043,2026-05-06,Dinner,I16,712,Counter,2026-05-06 20:13:09,Collected,2026-05-06 20:13:09,Duplicate booking ID
+B0172226,2026-05-07,Lunch,I07,33,App,2026-05-06 10:31:50,Collected,2026-05-07 12:53:29,Duplicate booking ID
+B0172251,2026-05-07,Lunch,I06,636,App,2026-05-06 12:58:19,Cancelled,,Duplicate booking ID
+B0173085,2026-05-09,Lunch,I05,483,Counter,2026-05-09 13:39:06,Collected,2026-05-09 13:39:06,Duplicate booking ID
+B0173348,2026-05-11,Lunch,I07,53,App,2026-05-11 11:06:04,Collected,2026-05-11 13:07:43,Duplicate booking ID
+B0173410,2026-05-11,Lunch,I06,423,App,2026-05-11 12:41:14,Collected,2026-05-11 13:21:03,Duplicate booking ID
+B0173442,2026-05-11,Lunch,I05,524,Counter,2026-05-11 13:21:43,Collected,2026-05-11 13:21:43,Duplicate booking ID
+B0173890,2026-05-12,Dinner,I16,50,App,2026-05-11 19:44:15,Cancelled,,Duplicate booking ID
+B0173934,2026-05-12,Dinner,I16,322,Counter,2026-05-12 19:40:04,Collected,2026-05-12 19:40:04,Duplicate booking ID
+B0174123,2026-05-13,Lunch,I10,488,App,2026-05-12 08:49:53,Collected,2026-05-13 12:35:11,Duplicate booking ID
+B0174553,2026-05-14,Breakfast,I01,503,Counter,2026-05-14 08:40:02,Collected,2026-05-14 08:40:02,Duplicate booking ID
+B0175113,2026-05-15,Lunch,I12,459,App,2026-05-14 14:01:45,Collected,2026-05-15 12:47:24,Duplicate booking ID
+B0175436,2026-05-16,Lunch,I05,704,App,2026-05-16 10:35:10,Collected,2026-05-16 13:04:13,Duplicate booking ID
+B0175543,2026-05-18,Breakfast,I03,311,App,2026-05-17 10:19:05,Collected,2026-05-18 08:02:53,Duplicate booking ID
+B0175903,2026-05-18,Dinner,I14,390,App,2026-05-17 21:31:58,Collected,2026-05-18 19:22:06,Duplicate booking ID
+B0176351,2026-05-19,Lunch,I09,523,Counter,2026-05-19 13:32:36,Sold out,,Duplicate booking ID
+B0176495,2026-05-20,Breakfast,I02,510,App,2026-05-20 06:57:16,Collected,2026-05-20 08:20:15,Duplicate booking ID
+B0176827,2026-05-20,Lunch,I05,171,Counter,2026-05-20 13:52:08,Collected,2026-05-20 13:52:08,Duplicate booking ID
+B0176903,2026-05-20,Dinner,I16,279,Counter,2026-05-20 19:27:49,Collected,2026-05-20 19:27:49,Duplicate booking ID
+B0177059,2026-05-21,Lunch,I11,548,App,2026-05-20 09:41:15,No-show,,Duplicate booking ID
+B0177104,2026-05-21,Lunch,I05,697,App,2026-05-20 14:54:48,Collected,2026-05-21 13:02:05,Duplicate booking ID
+B0177183,2026-05-21,Lunch,I05,255,App,2026-05-21 11:39:59,Collected,2026-05-21 12:46:11,Duplicate booking ID
+B0177317,2026-05-21,Dinner,I16,284,App,2026-05-20 21:13:12,Collected,2026-05-21 19:33:12,Duplicate booking ID
+B0177397,2026-05-22,Breakfast,I02,3,App,2026-05-21 09:03:56,Sold out,,Duplicate booking ID
+B0177996,2026-05-25,Breakfast,I03,98,App,2026-05-25 07:54:10,Collected,2026-05-25 08:52:28,Duplicate booking ID
+B0178440,2026-05-26,Lunch,I09,384,App,2026-05-24 11:51:52,Collected,2026-05-26 12:50:22,Duplicate booking ID
+B0178784,2026-05-28,Lunch,I06,678,App,2026-05-26 10:09:30,Collected,2026-05-28 12:46:02,Duplicate booking ID
+B0179669,2026-06-01,Breakfast,I01,42,App,2026-05-31 09:10:41,No-show,,Duplicate booking ID
+B0179842,2026-06-01,Lunch,I06,132,App,2026-05-31 15:49:52,Collected,2026-06-01 13:17:28,Duplicate booking ID
+B0179907,2026-06-01,Lunch,I07,472,App,2026-06-01 11:33:19,Collected,2026-06-01 13:12:32,Duplicate booking ID
+B0180091,2026-06-02,Breakfast,I03,723,App,2026-06-01 07:09:36,Sold out,,Duplicate booking ID
+B0180232,2026-06-02,Lunch,I09,681,App,2026-05-31 16:03:43,Cancelled,,Duplicate booking ID
+B0180246,2026-06-02,Lunch,I05,62,App,2026-06-01 09:28:25,Cancelled,,Duplicate booking ID
+B0180482,2026-06-02,Lunch,I06,689,Counter,2026-06-02 14:01:41,Collected,2026-06-02 14:01:41,Duplicate booking ID
+B0180723,2026-06-03,Lunch,I10,358,App,2026-06-01 17:42:21,Sold out,,Duplicate booking ID
+B0181205,2026-06-04,Lunch,I11,171,App,2026-06-02 11:52:33,Collected,2026-06-04 12:41:14,Duplicate booking ID
+B0181431,2026-06-04,Lunch,I11,113,Counter,2026-06-04 12:12:02,Collected,2026-06-04 12:12:02,Duplicate booking ID
+B0181571,2026-06-04,Dinner,I15,279,App,2026-06-03 22:15:15,Collected,2026-06-04 19:51:00,Duplicate booking ID
+B0181731,2026-06-05,Breakfast,I02,590,Counter,2026-06-05 09:25:21,Collected,2026-06-05 09:25:21,Duplicate booking ID
+B0181796,2026-06-05,Lunch,I05,694,App,2026-06-04 11:48:05,Sold out,,Duplicate booking ID
+B0182170,2026-06-06,Lunch,I13,438,App,2026-06-06 11:17:45,Collected,2026-06-06 13:01:23,Duplicate booking ID
+B0182433,2026-06-08,Lunch,I08,462,App,2026-06-07 13:44:10,Collected,2026-06-08 13:03:44,Duplicate booking ID
+B0182710,2026-06-09,Breakfast,I02,756,App,2026-06-07 08:10:34,No-show,,Duplicate booking ID
+B0182753,2026-06-09,Breakfast,I01,598,App,2026-06-08 10:50:22,Collected,2026-06-09 08:40:00,Duplicate booking ID
+B0183040,2026-06-09,Lunch,I07,40,App,2026-06-09 11:23:47,Collected,2026-06-09 13:01:57,Duplicate booking ID
+B0183141,2026-06-09,Lunch,I05,411,Counter,2026-06-09 13:02:31,Collected,2026-06-09 13:02:31,Duplicate booking ID
+B0183227,2026-06-09,Dinner,I14,654,App,2026-06-09 17:18:13,Collected,2026-06-09 19:24:26,Duplicate booking ID
+B0183323,2026-06-10,Breakfast,I04,580,App,2026-06-09 10:09:27,Collected,2026-06-10 08:17:32,Duplicate booking ID
+B0183363,2026-06-10,Breakfast,I01,638,App,2026-06-10 07:08:10,Collected,2026-06-10 09:17:46,Duplicate booking ID
+B0183642,2026-06-10,Lunch,I06,421,App,2026-06-10 11:02:54,Collected,2026-06-10 13:13:25,Duplicate booking ID
+B0183855,2026-06-10,Dinner,I16,744,App,2026-06-10 17:28:30,Collected,2026-06-10 19:00:00,Duplicate booking ID
+B0184032,2026-06-11,Breakfast,I01,249,App,2026-06-11 07:45:21,Collected,2026-06-11 09:19:51,Duplicate booking ID
+B0184127,2026-06-11,Lunch,I05,330,App,2026-06-09 16:45:49,Collected,2026-06-11 13:02:15,Duplicate booking ID
+B0184461,2026-06-11,Lunch,I05,718,Counter,2026-06-11 13:48:54,Collected,2026-06-11 13:48:54,Duplicate booking ID
+B0185027,2026-06-12,Dinner,I15,719,App,2026-06-12 17:40:52,Collected,2026-06-12 19:20:27,Duplicate booking ID
+B0185040,2026-06-12,Dinner,I14,411,Counter,2026-06-12 19:27:52,Collected,2026-06-12 19:27:52,Duplicate booking ID
+B0185343,2026-06-15,Lunch,I07,391,App,2026-06-13 08:32:14,Collected,2026-06-15 12:26:33,Duplicate booking ID
+B0185418,2026-06-15,LUNCH,I08,568,App,2026-06-14 12:30:34,Collected,2026-06-15 12:16:40,Duplicate booking ID
+B0185640,2026-06-15,Dinner,I14,733,App,2026-06-15 16:46:28,Collected,2026-06-15 19:00:00,Duplicate booking ID
+B0186259,2026-06-16,Dinner,I16,616,Counter,2026-06-16 19:35:15,Collected,2026-06-16 19:35:15,Duplicate booking ID
+B0186501,2026-06-17,Lunch,I10,632,App,2026-06-16 13:19:44,Collected,2026-06-17 12:43:39,Duplicate booking ID
+B0186619,2026-06-17,Lunch,I10,731,App,2026-06-17 11:14:32,Collected,2026-06-17 12:28:22,Duplicate booking ID
+B0187653,2026-06-19,Lunch,I05,644,App,2026-06-19 10:38:19,Collected,2026-06-19 12:37:08,Duplicate booking ID
+B0187709,2026-06-19,Lunch,I12,462,App,2026-06-19 11:44:27,Collected,2026-06-19 12:55:17,Duplicate booking ID
+B0187983,2026-06-20,Lunch,I07,728,App,2026-06-20 10:59:25,Collected,2026-06-20 12:58:37,Duplicate booking ID
+B0188139,2026-06-22,Breakfast,I01,552,App,2026-06-22 07:09:48,Cancelled,,Duplicate booking ID
+B0188336,2026-06-22,Lunch,I06,579,App,2026-06-22 11:05:28,Collected,2026-06-22 12:43:09,Duplicate booking ID
+B0188462,2026-06-22,Lunch,I05,283,Counter,2026-06-22 13:24:24,Collected,2026-06-22 13:24:24,Duplicate booking ID
+B0188998,2026-06-23,Dinner,I14,454,App,2026-06-23 18:48:03,Collected,2026-06-23 20:00:02,Duplicate booking ID
+B0189466,2026-06-24,Lunch,I10,531,Counter,2026-06-24 13:10:08,Collected,2026-06-24 13:10:08,Duplicate booking ID
+B0189482,2026-06-24,Lunch,I06,149,Counter,2026-06-24 13:41:14,Collected,2026-06-24 13:41:14,Duplicate booking ID
+B0189891,2026-06-25,Lunch,I06,107,App,2026-06-25 10:24:11,Collected,2026-06-25 12:28:56,Duplicate booking ID
+B0190028,2026-06-25,Lunch,I11,754,Counter,2026-06-25 12:50:07,Collected,2026-06-25 12:50:07,Duplicate booking ID
+B0190133,2026-06-25,Dinner,I15,177,App,2026-06-25 18:05:45,Collected,2026-06-25 20:06:34,Duplicate booking ID
+B0190406,2026-06-26, Lunch ,I07,215,App,2026-06-26 10:28:29,Collected,2026-06-26 12:46:34,Duplicate booking ID
+B0190467,2026-06-26,Lunch,I07,345,App,2026-06-26 12:13:56,Collected,2026-06-26 13:16:42,Duplicate booking ID
+B0190506,2026-06-26,Lunch,I05,687,App,2026-06-26 13:02:26,No-show,,Duplicate booking ID
+B0191215,2026-06-29,Lunch,I07,34,Counter,2026-06-29 13:13:32,Collected,2026-06-29 13:13:32,Duplicate booking ID
+B0191968,2026-07-01,Breakfast,I04,338,App,2026-07-01 07:17:42,Collected,2026-07-01 08:05:43,Duplicate booking ID
+B0192412,2026-07-01,Lunch,I10,728,App,2026-07-01 13:02:19,Sold out,,Duplicate booking ID
+B0192490,2026-07-01,Dinner,I14,204,App,2026-06-30 21:38:13,Collected,2026-07-01 20:13:39,Duplicate booking ID
+B0192619,2026-07-02,Breakfast,I04,530,App,2026-07-02 05:32:04,Collected,2026-07-02 08:01:04,Duplicate booking ID
+B0192824,2026-07-02,Lunch,I05,688,App,2026-07-01 14:17:02,Collected,2026-07-02 13:20:33,Duplicate booking ID
+B0193045,2026-07-02,Lunch,I11,536,Counter,2026-07-02 13:06:57,Collected,2026-07-02 13:06:57,Duplicate booking ID
+B0193184,2026-07-03,Breakfast,,704,App,2026-07-01 05:26:33,Sold out,,Duplicate booking ID
+B0193728,2026-07-04,Breakfast,I02,325,Counter,2026-07-04 09:58:28,Collected,2026-07-04 09:58:28,Duplicate booking ID
+B0193976,2026-07-06,Breakfast,I02,406,Counter,2026-07-06 08:17:50,Collected,2026-07-06 08:17:50,Duplicate booking ID
+B0194181,2026-07-06,Lunch,I05,297,App,2026-07-06 11:06:54,Collected,2026-07-06 12:21:04,Duplicate booking ID
+B0194881,2026-07-07,Lunch,I06,515,Counter,2026-07-07 12:21:25,Collected,2026-07-07 12:21:25,Duplicate booking ID
+B0194883,2026-07-07,Lunch,I07,165,Counter,2026-07-07 12:24:20,Collected,2026-07-07 12:24:20,Duplicate booking ID
+B0195313,2026-07-08,Lunch,I10,700,App,2026-07-07 12:53:20,Collected,2026-07-08 12:33:25,Duplicate booking ID
+B0195371,2026-07-08, Lunch ,I07,664,App,2026-07-08 10:24:26,Collected,2026-07-08 12:50:25,Duplicate booking ID
+B0195467,2026-07-08,Lunch,I05,180,App,2026-07-08 12:15:31,Collected,2026-07-08 12:50:03,Duplicate booking ID
+B0195479,2026-07-08,Lunch,I06,541,App,2026-07-08 12:22:27,Collected,2026-07-08 13:39:14,Duplicate booking ID
+B0195726,2026-07-09,Breakfast,I01,229,App,2026-07-09 07:01:42,Collected,2026-07-09 08:37:18,Duplicate booking ID
+B0196235,2026-07-10,Breakfast,I03,75,App,2026-07-09 04:17:48,Collected,2026-07-10 08:13:40,Duplicate booking ID
+B0196238,2026-07-10,Breakfast,I02,66,App,2026-07-09 05:19:18,Collected,2026-07-10 08:54:41,Duplicate booking ID
+B0196580,2026-07-10,Lunch,I07,118,Counter,2026-07-10 12:49:26,Collected,2026-07-10 12:49:26,Duplicate booking ID
+B0198640,2026-07-15,Dinner,I15,277,App,2026-07-15 18:35:29,Collected,2026-07-15 19:36:15,Duplicate booking ID
+B0199052,2026-07-16,Lunch,I11,389,App,2026-07-16 12:02:10,Collected,2026-07-16 14:19:58,Duplicate booking ID
+B0199493,2026-07-17,Lunch,I05,380,App,2026-07-16 16:15:46,Collected,2026-07-17 13:11:59,Duplicate booking ID
+B0199923,2026-07-18,Dinner,I15,587,App,2026-07-17 20:24:45,Collected,2026-07-18 19:37:39,Duplicate booking ID
+B0200157,2026-07-20,Lunch,I05,244,App,2026-07-19 13:26:51,Collected,2026-07-20 12:45:51,Duplicate booking ID
+B0200314,2026-07-20,Lunch,I06,33,App,2026-07-20 12:24:37,Collected,2026-07-20 13:18:40,Duplicate booking ID
+B0200353,2026-07-20,Lunch,I05,335,Counter,2026-07-20 12:52:39,Collected,2026-07-20 12:52:39,Duplicate booking ID
+B0200551,2026-07-21,Breakfast,I01,297,App,2026-07-20 09:24:51,Collected,2026-07-21 09:08:07,Duplicate booking ID
+B0201047,2026-07-21,Lunch,I09,237,Counter,2026-07-21 13:38:16,Collected,2026-07-21 13:38:16,Duplicate booking ID
+B0201162,2026-07-22,Breakfast,I01,18,App,2026-07-21 04:56:31,Collected,2026-07-22 08:32:55,Duplicate booking ID
+B0201374,2026-07-22,Lunch,I10,36,App,2026-07-21 13:00:39,Cancelled,,Duplicate booking ID
+B0202010,2026-07-23,Lunch,I06,634,App,2026-07-22 16:31:06,Collected,2026-07-23 12:52:47,Duplicate booking ID
+B0202204,2026-07-23,Lunch,I06,370,App,2026-07-23 12:50:16,Collected,2026-07-23 13:53:09,Duplicate booking ID
+B0202306,2026-07-23,Dinner,I16,357,App,2026-07-23 17:34:24,Collected,2026-07-23 19:38:45,Duplicate booking ID
+B0203582,2026-07-27,Lunch,I05,458,Counter,2026-07-27 13:30:49,Sold out,,Duplicate booking ID
+B0203830,2026-07-28,Lunch,I05,207,App,2026-07-28 11:10:37,Collected,2026-07-28 12:24:37,Duplicate booking ID
+B0203893,2026-07-28,Lunch,I09,381,Counter,2026-07-28 13:08:01,Collected,2026-07-28 13:08:01,Duplicate booking ID
+B0203943,28/07/2026,Dinner,I14,251,Counter,2026-07-28 19:32:05,Collected,2026-07-28 19:32:05,Duplicate booking ID
+B0204648,2026-07-30,Breakfast,I04,659,App,2026-07-30 07:26:59,Collected,2026-07-30 08:29:59,Duplicate booking ID
+B0205049,2026-07-30,Dinner,I14,569,App,2026-07-29 23:26:59,Collected,2026-07-30 19:32:32,Duplicate booking ID
+B0205258,2026-07-31,Lunch,I07,103,App,2026-07-30 09:29:48,Collected,2026-07-31 12:12:36,Duplicate booking ID
+B0206189,2026-08-03,Lunch,I07,221,Counter,2026-08-03 12:38:44,Collected,2026-08-03 12:38:44,Duplicate booking ID
+B0206228,2026-08-03,Lunch,I05,358,Counter,2026-08-03 13:09:37,Collected,2026-08-03 13:09:37,Duplicate booking ID
+B0206444,2026-08-04,Breakfast,I02,534,Counter,2026-08-04 08:09:33,Collected,2026-08-04 08:09:33,Duplicate booking ID
+B0206913,2026-08-04,Dinner,I14,687,Counter,2026-08-04 19:00:00,Collected,2026-08-04 19:00:00,Duplicate booking ID
+B0207128,2026-08-05,Lunch,I05,317,App,2026-08-03 15:19:55,Collected,2026-08-05 12:48:43,Duplicate booking ID
+B0207281,2026-08-05,Lunch,I10,627,App,2026-08-05 10:01:05,Collected,2026-08-05 12:14:06,Duplicate booking ID
+B0207569,2026-08-05,Dinner,I14,724,Counter,2026-08-05 20:04:54,Collected,2026-08-05 20:04:54,Duplicate booking ID
+B0208501,2026-08-07,Lunch,I07,216,Counter,2026-08-07 12:49:41,Collected,2026-08-07 12:49:41,Duplicate booking ID
+B0208628,2026-08-07,Dinner,I14,72,Counter,2026-08-07 19:14:47,Collected,2026-08-07 19:14:47,Duplicate booking ID
+B0208801,2026-08-08,Lunch,I13,536,App,2026-08-08 11:46:58,Collected,2026-08-08 12:59:05,Duplicate booking ID
+B0209126,2026-08-10,Lunch,I07,480,App,2026-08-09 15:59:34,Collected,2026-08-10 12:47:36,Duplicate booking ID
+B0209643,2026-08-11,Lunch,I06,,App,2026-08-10 10:11:56,Collected,2026-08-11 12:56:28,Duplicate booking ID
+B0209872,2026-08-11,Lunch,I05,196,App,2026-08-11 12:37:08,Collected,2026-08-11 14:07:32,Duplicate booking ID
+B0210632,2026-08-12,Lunch,I06,666,Counter,2026-08-12 12:39:16,Collected,2026-08-12 12:39:16,Duplicate booking ID
+B0210866,2026-08-13,Breakfast,I01,650,App,2026-08-12 07:21:02,Collected,2026-08-13 09:39:10,Duplicate booking ID
+B0211327,2026-08-13,Dinner,I14,473,App,2026-08-12 22:47:47,Cancelled,,Duplicate booking ID
+B0211403,2026-08-14,Breakfast,I04,584,App,2026-08-12 13:20:08,Collected,2026-08-14 09:31:31,Duplicate booking ID
+B0211865,2026-08-17,Breakfast,I01,721,App,2026-08-16 07:16:53,Collected,2026-08-17 08:13:02,Duplicate booking ID
+B0211872,2026-08-17,Breakfast,I02,202,App,2026-08-16 09:01:29,Collected,2026-08-17 08:37:04,Duplicate booking ID
+B0212003,2026-08-17,Lunch,I05,43,App,2026-08-16 10:10:50,Collected,2026-08-17 12:00:00,Duplicate booking ID
+B0212170,2026-08-17,Lunch,I06,499,App,2026-08-17 12:40:33,Collected,2026-08-17 13:14:55,Duplicate booking ID
+B0212359,18/08/2026,Breakfast,I01,638,App,2026-08-17 12:28:09,Collected,2026-08-18 08:39:46,Duplicate booking ID
+B0212431,18/08/2026,Breakfast,I03,345,Counter,2026-08-18 08:53:42,Collected,2026-08-18 08:53:42,Duplicate booking ID
+B0212839,2026-08-18,Lunch,I07,671,Counter,2026-08-18 13:43:58,Collected,2026-08-18 13:43:58,Duplicate booking ID
+B0212868,2026-08-18,Dinner,I16,272,App,2026-08-17 17:57:15,Collected,2026-08-18 20:19:33,Duplicate booking ID
+B0213634,2026-08-20,Breakfast,I03,652,App,2026-08-20 06:22:29,Collected,2026-08-20 08:52:00,Duplicate booking ID
+B0213736,2026-08-20,Lunch,I05,321,App,2026-08-18 11:08:41,Collected,2026-08-20 12:50:24,Duplicate booking ID
+B0214412,2026-08-21,Lunch,I06,78,App,2026-08-21 10:39:10,Collected,2026-08-21 12:24:50,Duplicate booking ID
+B0214554,2026-08-21,Lunch,I07,664,Counter,2026-08-21 13:21:13,Collected,2026-08-21 13:21:13,Duplicate booking ID
+B0214997,2026-08-24,Lunch,,534,App,2026-08-22 13:25:42,No-show,,Duplicate booking ID
+B0215032,2026-08-24,LUNCH,I07,746,App,2026-08-23 08:45:57,Collected,2026-08-24 12:42:27,Duplicate booking ID
+B0215504,2026-08-25,Breakfast,I02,288,App,2026-08-25 06:00:38,Collected,2026-08-25 08:23:05,Duplicate booking ID
+B0216635,2026-08-26,Dinner,I14,16,App,2026-08-25 16:01:37,Collected,2026-08-26 19:49:20,Duplicate booking ID
+B0216942,2026-08-27,Lunch,I11,77,App,2026-08-26 10:38:16,Cancelled,,Duplicate booking ID
+B0217330,2026-08-28,Breakfast,I03,664,App,2026-08-27 09:49:41,Collected,2026-08-28 08:29:14,Duplicate booking ID
+B0217876,2026-08-29,Lunch,I07,89,App,2026-08-28 09:35:55,Collected,2026-08-29 13:17:56,Duplicate booking ID
+B0218221,2026-08-31,Lunch,I06,86,App,2026-08-30 17:16:29,Collected,2026-08-31 13:18:47,Duplicate booking ID
+B0218295,31/08/2026,Lunch,I05,433,App,2026-08-31 11:42:50,Collected,2026-08-31 13:12:42,Duplicate booking ID
+B0218488,2026-09-01,Breakfast,I04,643,App,2026-08-30 08:44:49,Collected,2026-09-01 08:38:29,Duplicate booking ID
+B0218661,2026-09-01,Lunch,I09,691,App,2026-08-30 14:02:26,Collected,2026-09-01 13:01:50,Duplicate booking ID
+B0218671,2026-09-01,Lunch,I07,32,App,2026-08-30 15:28:24,Collected,2026-09-01 12:59:46,Duplicate booking ID
+B0218832,2026-09-01,Lunch,I05,326,App,2026-09-01 11:10:13,Collected,2026-09-01 13:01:54,Duplicate booking ID
+B0218837,2026-09-01,Lunch,I06,293,App,2026-09-01 11:16:31,Cancelled,,Duplicate booking ID
+B0219795,2026-09-03,Breakfast,I02,94,App,2026-09-03 07:22:14,Sold out,,Duplicate booking ID
+B0220526,2026-09-04,Lunch,I05,683,App,2026-09-02 16:42:36,Collected,2026-09-04 13:28:15,Duplicate booking ID
+B0221264,2026-09-07,Lunch,I05,633,App,2026-09-05 10:27:02,Collected,2026-09-07 13:05:54,Duplicate booking ID
+B0221622,2026-09-07,Dinner,I14,742,App,2026-09-07 17:47:03,Collected,2026-09-07 19:40:30,Duplicate booking ID
+B0222887,2026-09-09,Dinner,I15,136,App,2026-09-09 19:41:22,Collected,2026-09-09 20:14:11,Duplicate booking ID
+B0223239,2026-09-10,Lunch,I11,759,App,2026-09-10 10:46:38,Collected,2026-09-10 13:09:04,Duplicate booking ID
+B0223536,2026-09-10,Dinner,I14,283,Counter,2026-09-10 19:43:35,Collected,2026-09-10 19:43:35,Duplicate booking ID
+B0223813,2026-09-11,Lunch,I05,427,App,2026-09-10 15:42:23,Collected,2026-09-11 13:22:29,Duplicate booking ID
+B0224212,2026-09-12,Lunch,I06,182,App,2026-09-11 15:34:02,Collected,2026-09-12 13:04:05,Duplicate booking ID
+B0224505,2026-09-15,Lunch,I06,682,App,2026-09-14 14:57:10,Collected,2026-09-15 13:00:58,Duplicate booking ID
+B0224553,2026-09-15,Lunch,I05,64,App,2026-09-15 11:03:20,Collected,2026-09-15 12:52:45,Duplicate booking ID
+B0224799,2026-09-16,Breakfast,I03,524,App,2026-09-15 07:50:40,Collected,2026-09-16 09:25:31,Duplicate booking ID
+B0224933,2026-09-16,Lunch,I05,667,App,2026-09-14 16:27:31,Collected,2026-09-16 13:25:22,Duplicate booking ID
+B0225128,2026-09-16,Lunch,I07,256,App,2026-09-16 11:33:18,Collected,2026-09-16 13:15:27,Duplicate booking ID
+B0225554,2026-09-17,Lunch,I11,81,App,2026-09-15 09:30:56,Collected,2026-09-17 12:00:00,Duplicate booking ID
+B0225663,2026-09-17,Lunch,I06,395,App,2026-09-16 12:05:20,Collected,2026-09-17 13:01:22,Duplicate booking ID
+B0225893,2026-09-17,Lunch,I06,727,Counter,2026-09-17 12:17:22,Collected,2026-09-17 12:17:22,Duplicate booking ID
+B0226176,2026-09-18,Breakfast,I01,316,App,2026-09-17 06:03:20,Collected,2026-09-18 08:13:26,Duplicate booking ID
+B0226312,2026-09-18,Lunch,I05,170,App,2026-09-17 09:37:28,Collected,2026-09-18 12:46:29,Duplicate booking ID
+B0226976,2026-09-21,Lunch,I07,98,App,2026-09-19 08:53:49,Collected,2026-09-21 12:38:41,Duplicate booking ID
+B0226982,2026-09-21,Lunch,I08,565,App,2026-09-19 09:58:38,Collected,2026-09-21 12:52:50,Duplicate booking ID
+B0227704,2026-09-22,Lunch,I07,129,App,2026-09-22 10:07:38,Collected,2026-09-22 12:35:04,Duplicate booking ID
+B0228144,2026-09-23,Lunch,I06,616,App,2026-09-21 14:15:39,Collected,2026-09-23 13:04:43,Duplicate booking ID
+B0228201,2026-09-23,Lunch,I06,386,App,2026-09-22 12:02:17,Collected,2026-09-23 12:06:52,Duplicate booking ID
+B0228277,2026-09-23,Lunch,I10,152,App,2026-09-23 10:05:34,Collected,2026-09-23 12:17:53,Duplicate booking ID
+B0228737,2026-09-24, Lunch ,I07,527,App,2026-09-22 11:50:29,Collected,2026-09-24 13:41:36,Duplicate booking ID
+B0228810,2026-09-24,Lunch,I11,376,App,2026-09-23 12:21:44,Cancelled,,Duplicate booking ID
+B0228960,2026-09-24,Lunch,I06,4,App,2026-09-24 11:58:03,Collected,2026-09-24 12:58:42,Duplicate booking ID
+B0229024,2026-09-24,Lunch,I05,536,App,2026-09-24 12:51:43,Collected,2026-09-24 13:37:57,Duplicate booking ID
+B0229028,2026-09-24,Lunch,I05,430,Counter,2026-09-24 12:55:35,Collected,2026-09-24 12:55:35,Duplicate booking ID
+B0229113,2026-09-24,Dinner,I15,137,App,2026-09-23 22:38:03,Collected,2026-09-24 19:33:43,Duplicate booking ID
+B0229283,2026-09-25,Lunch,I07,422,App,2026-09-23 10:50:13,Cancelled,,Duplicate booking ID
+B0229397,2026-09-25,Lunch,I12,748,App,2026-09-25 10:06:37,Collected,2026-09-25 12:26:50,Duplicate booking ID
+B0229424,2026-09-25,Lunch,I06,123,App,2026-09-25 10:55:38,Collected,2026-09-25 13:08:46,Duplicate booking ID
+B0229683,2026-09-26,Breakfast,I03,450,Counter,2026-09-26 08:26:20,Collected,2026-09-26 08:26:20,Duplicate booking ID
+B0230511,2026-09-29,Lunch,I05,465,App,2026-09-27 14:37:13,Collected,2026-09-29 13:17:31,Duplicate booking ID
+B0230616,2026-09-29,Lunch,I09,570,App,2026-09-29 10:24:55,Collected,2026-09-29 12:38:07,Duplicate booking ID
+B0230990,2026-09-30,Breakfast,I04,71,App,2026-09-30 08:32:54,Cancelled,,Duplicate booking ID
+B0231122,2026-09-30,Lunch,I05,111,App,2026-09-29 12:23:33,Collected,2026-09-30 13:37:50,Duplicate booking ID
+B0231266,2026-09-30,Lunch,I10,307,App,2026-09-30 11:23:25,Collected,2026-09-30 13:25:10,Duplicate booking ID
+B0231274,2026-09-30,Lunch,I10,339,App,2026-09-30 11:27:08,No-show,,Duplicate booking ID
+B0231406,2026-09-30,Lunch,I07,135,Counter,2026-09-30 13:08:46,Collected,2026-09-30 13:08:46,Duplicate booking ID
+B0231676,2026-10-01,Lunch,I05,55,App,2026-09-30 10:26:45,Collected,2026-10-01 13:00:03,Duplicate booking ID
+B0231763,2026-10-01,Lunch,I05,491,App,2026-10-01 11:15:34,Collected,2026-10-01 12:46:32,Duplicate booking ID
+B0232066,2026-10-03,Lunch,I06,346,App,2026-10-03 11:57:58,Collected,2026-10-03 12:54:02,Duplicate booking ID
+B0232254,2026-10-05,Lunch,I08,689,App,2026-10-04 09:13:34,Collected,2026-10-05 12:59:01,Duplicate booking ID
+B0232383,2026-10-05,Lunch,I07,537,App,2026-10-05 11:13:45,Collected,2026-10-05 13:01:02,Duplicate booking ID
+B0232428,2026-10-05,Lunch,I06,310,Counter,2026-10-05 12:22:09,Collected,2026-10-05 12:22:09,Duplicate booking ID
+B0232585,2026-10-05,Dinner,I15,172,Counter,2026-10-05 19:44:47,Collected,2026-10-05 19:44:47,Duplicate booking ID
+B0232909,2026-10-06,Lunch,I05,72,App,2026-10-06 10:13:10,Collected,2026-10-06 12:08:35,Duplicate booking ID
+B0233074,2026-10-06,Lunch,I09,748,Counter,2026-10-06 12:50:37,Collected,2026-10-06 12:50:37,Duplicate booking ID
+B0233357,2026-10-07,Breakfast,I01,269,Counter,2026-10-07 08:48:49,Collected,2026-10-07 08:48:49,Duplicate booking ID
+B0233361,2026-10-07,BREAKFAST,I02,288,Counter,2026-10-07 08:57:04,Collected,2026-10-07 08:57:04,Duplicate booking ID
+B0233404,2026-10-07,Lunch,I06,717,App,2026-10-05 14:05:03,Collected,2026-10-07 12:07:50,Duplicate booking ID
+B0233660,2026-10-07,Lunch,I10,1,Counter,2026-10-07 12:37:40,Collected,2026-10-07 12:37:40,Duplicate booking ID
+B0233956,2026-10-08,Lunch,I07,600,App,2026-10-06 10:31:32,Sold out,,Duplicate booking ID
+B0233958,2026-10-08,Lunch,I11,596,App,2026-10-06 10:44:33,Collected,2026-10-08 12:12:10,Duplicate booking ID
+B0234052,2026-10-08,Lunch,I11,632,App,2026-10-07 13:08:38,Collected,2026-10-08 12:34:12,Duplicate booking ID
+B0234642,2026-10-09,Lunch,I12,679,App,2026-10-08 15:00:55,Collected,2026-10-09 12:31:05,Duplicate booking ID
+B0234740,2026-10-09,Lunch,I05,33,App,2026-10-09 12:14:30,Collected,2026-10-09 13:21:54,Duplicate booking ID
+B0234886,2026-10-09,Dinner,I16,744,App,2026-10-09 18:54:35,Collected,2026-10-09 19:26:25,Duplicate booking ID
+B0235171,2026-10-12,Breakfast,I04,119,App,2026-10-11 10:34:45,Sold out,,Duplicate booking ID
+B0235382,2026-10-12,Lunch,I06,641,App,2026-10-12 10:25:23,Collected,2026-10-12 12:46:53,Duplicate booking ID
+B0235409,2026-10-12,Lunch,I06,321,App,2026-10-12 11:01:31,Collected,2026-10-12 12:55:04,Duplicate booking ID
+B0235675,2026-10-13,Breakfast,I03,196,App,2026-10-12 08:19:00,Collected,2026-10-13 08:29:44,Duplicate booking ID
+B0236295,2026-10-14,Breakfast,I01,297,App,2026-10-13 08:09:37,Collected,2026-10-14 09:11:01,Duplicate booking ID
+B0236997,2026-10-15,Lunch,I11,550,App,2026-10-14 09:09:37,Cancelled,,Duplicate booking ID
+B0237153,2026-10-15,Lunch,I05,56,App,2026-10-15 11:07:54,Collected,2026-10-15 12:55:05,Duplicate booking ID
+B0237442,2026-10-16,Breakfast,I04,751,App,2026-10-15 05:57:48,Collected,2026-10-16 07:31:05,Duplicate booking ID
+B0237565,2026-10-16,Lunch,I06,508,App,2026-10-14 14:07:36,Collected,2026-10-16 12:23:02,Duplicate booking ID
+B0237639,2026-10-16,Lunch,I12,49,App,2026-10-15 13:18:05,Collected,2026-10-16 13:38:41,Duplicate booking ID
+B0237662,2026-10-16,Lunch,I05,205,App,2026-10-15 15:33:27,Collected,2026-10-16 12:58:40,Duplicate booking ID
+B0237665,2026-10-16,LUNCH,I06,461,App,2026-10-15 15:40:41,Collected,2026-10-16 12:20:17,Duplicate booking ID
+B0237771,2026-10-16,Lunch,I05,705,App,2026-10-16 12:22:13,Collected,2026-10-16 13:02:04,Duplicate booking ID
+B0238275,2026-10-19,Lunch,I05,651,App,2026-10-18 09:35:51,Collected,2026-10-19 12:52:14,Duplicate booking ID
+B0238718,2026-10-21,Lunch,I05,428,App,2026-10-20 13:47:33,Collected,2026-10-21 13:19:23,Duplicate booking ID
+B0238813,2026-10-21,LUNCH,I10,501,App,2026-10-21 11:58:03,Collected,2026-10-21 13:12:39,Duplicate booking ID
+B0239339,2026-10-22,Lunch,I06,312,App,2026-10-22 11:25:34,Collected,2026-10-22 13:00:03,Duplicate booking ID
+B0239730,2026-10-23,Lunch,I99,23,App,2026-10-21 16:04:49,Collected,2026-10-23 12:31:11,Duplicate booking ID
+B0239782,2026-10-23,LUNCH,I06,233,App,2026-10-22 13:22:16,Collected,2026-10-23 12:50:34,Duplicate booking ID
+B0239821,2026-10-23,Lunch,I07,667,App,2026-10-22 16:54:19,Collected,2026-10-23 14:28:37,Duplicate booking ID
+B0239949,2026-10-23,Lunch,I05,451,Counter,2026-10-23 12:49:26,Collected,2026-10-23 12:49:26,Duplicate booking ID
+B0240761,2026-10-26,Dinner,I16,386,App,2026-10-25 20:42:09,Cancelled,,Duplicate booking ID
+B0240893,2026-10-27,Breakfast,I01,496,App,2026-10-27 07:39:21,Collected,2026-10-27 09:04:02,Duplicate booking ID
+B0241635,2026-10-28,Lunch,I10,563,App,2026-10-27 10:40:15,Sold out,,Duplicate booking ID
+B0241984,2026-10-28,Lunch,I05,271,Counter,2026-10-28 13:57:37,Sold out,,Duplicate booking ID
+B0242207,2026-10-29,Breakfast,I02,161,App,2026-10-29 07:44:45,Collected,2026-10-29 08:17:33,Duplicate booking ID
+B0242282,2026-10-29,Lunch,I11,358,App,2026-10-27 15:45:48,Collected,2026-10-29 13:50:54,Duplicate booking ID
+B0242730,2026-10-30,Breakfast,I02,,App,2026-10-29 09:53:50,Collected,2026-10-30 08:35:11,Duplicate booking ID
+B0243151,2026-10-31,Breakfast,I02,316,App,2026-10-29 09:36:36,Collected,2026-10-31 08:06:31,Duplicate booking ID
+B0243168,2026-10-31,Breakfast,I02,424,App,2026-10-30 07:42:31,Collected,2026-10-31 07:48:15,Duplicate booking ID
+B0243611,2026-11-02,Lunch,I05,642,App,2026-11-02 10:08:59,Collected,2026-11-02 12:03:27,Duplicate booking ID
+B0243661,2026-11-02,Lunch,I07,19,App,2026-11-02 11:17:06,Collected,2026-11-02 12:20:08,Duplicate booking ID
+B0243698,2026-11-02,Lunch,I08,351,Counter,2026-11-02 12:00:00,Collected,2026-11-02 12:00:00,Duplicate booking ID
+B0244027,2026-11-03,Breakfast,I01,217,Counter,2026-11-03 09:31:33,Sold out,,Duplicate booking ID
+B0244139,2026-11-03,Lunch,I07,759,App,2026-11-02 13:34:10,Collected,2026-11-03 13:24:20,Duplicate booking ID
+B0244598,2026-11-04,Breakfast,I01,121,App,2026-11-04 07:20:11,Collected,2026-11-04 08:29:49,Duplicate booking ID
+B0244852,2026-11-04,Lunch,I06,278,App,2026-11-04 10:59:11,Collected,2026-11-04 12:00:00,Duplicate booking ID
+B0244918,2026-11-04,Lunch,I07,361,Counter,2026-11-04 12:00:00,Collected,2026-11-04 12:00:00,Duplicate booking ID
+B0245024,2026-11-04,Lunch,I05,400,Counter,2026-11-04 13:17:06,Collected,2026-11-04 13:17:06,Duplicate booking ID
+B0245074,2026-11-04,Dinner,I14,7,App,2026-11-03 17:23:19,Collected,2026-11-04 19:58:42,Duplicate booking ID
+B0245352,2026-11-05,Lunch,I06,254,App,2026-11-04 09:12:17,Collected,2026-11-05 12:53:28,Duplicate booking ID
+B0245737,05/11/2026,Dinner,I14,458,App,2026-11-05 18:45:17,No-show,,Duplicate booking ID
+B0245866,2026-11-06,Lunch,I05,514,App,2026-11-04 09:29:49,Collected,2026-11-06 13:08:42,Duplicate booking ID
+B0246263,2026-11-06,Dinner,I15,629,Counter,2026-11-06 20:17:53,Collected,2026-11-06 20:17:53,Duplicate booking ID
+B0246335,2026-11-07,Lunch,I05,138,App,2026-11-06 09:46:56,No-show,,Duplicate booking ID
+B0246566,2026-11-09,Breakfast,I01,357,Counter,2026-11-09 08:35:53,Collected,2026-11-09 08:35:53,Duplicate booking ID
+B0246641,2026-11-09,Lunch,I05,502,App,2026-11-08 11:49:14,Collected,2026-11-09 13:20:43,Duplicate booking ID
+B0246687,2026-11-09,Lunch,I06,127,App,2026-11-08 15:35:09,Sold out,,Duplicate booking ID
+B0247227,2026-11-11,Lunch,I06,378,App,2026-11-11 12:38:19,Collected,2026-11-11 13:20:54,Duplicate booking ID
+B0247381,2026-11-12,Breakfast,I03,309,App,2026-11-11 06:00:18,Collected,2026-11-12 09:27:22,Duplicate booking ID
+B0247399,2026-11-12,Breakfast,I02,234,App,2026-11-11 08:04:29,Collected,2026-11-12 08:41:58,Duplicate booking ID
+B0247443,2026-11-12,Breakfast,I04,107,App,2026-11-12 07:02:12,Collected,2026-11-12 08:35:06,Duplicate booking ID
+B0247804,2026-11-12,Lunch,I05,362,Counter,2026-11-12 12:45:15,Collected,2026-11-12 12:45:15,Duplicate booking ID
+B0247912,2026-11-12,Dinner,I16,601,App,2026-11-12 19:17:34,Collected,2026-11-12 20:18:42,Duplicate booking ID
+B0248283,2026-11-13,Lunch,I05,49,Counter,2026-11-13 12:51:18,Collected,2026-11-13 12:51:18,Duplicate booking ID
+B0248513,2026-11-14,Lunch,I07,701,App,2026-11-14 11:55:46,Collected,2026-11-14 12:37:30,Duplicate booking ID
+B0248737,2026-11-16,Lunch,I05,244,App,2026-11-14 12:17:11,No-show,,Duplicate booking ID
+B0249000,2026-11-16,Lunch,I05,373,App,2026-11-16 12:34:01,Sold out,,Duplicate booking ID
+B0249473,2026-11-17,Lunch,I05,519,App,2026-11-16 14:45:15,Collected,2026-11-17 12:20:50,Duplicate booking ID
+B0249601,2026-11-17,Lunch,I09,516,App,2026-11-17 12:04:46,Sold out,,Duplicate booking ID
+B0250294,2026-11-18,Lunch,I10,118,App,2026-11-18 11:07:20,Cancelled,,Duplicate booking ID
+B0250442,2026-11-18,Lunch,I10,171,Counter,2026-11-18 12:58:36,Collected,2026-11-18 12:58:36,Duplicate booking ID
+B0250830,2026-11-19,Lunch,I11,92,App,2026-11-17 14:17:15,Collected,2026-11-19 12:00:00,Duplicate booking ID
+B0251847,2026-11-21,Lunch,I07,216,App,2026-11-21 11:10:36,Collected,2026-11-21 13:03:45,Duplicate booking ID
+B0252349,2026-11-23,Lunch,I05,22,Counter,2026-11-23 12:51:17,Collected,2026-11-23 12:51:17,Duplicate booking ID
+B0252412,2026-11-23,Dinner,I14,423,App,2026-11-21 18:36:45,Collected,2026-11-23 19:54:06,Duplicate booking ID
+B0252669,2026-11-24,Breakfast,I04,194,Counter,2026-11-24 09:34:15,Collected,2026-11-24 09:34:15,Duplicate booking ID
+B0252961,2026-11-24,Lunch,I06,263,Counter,2026-11-24 12:50:41,Collected,2026-11-24 12:50:41,Duplicate booking ID
+B0253369,2026-11-25,Lunch,I05,143,App,2026-11-24 14:14:40,Collected,2026-11-25 13:23:09,Duplicate booking ID
+B0253463,2026-11-25,Lunch,I10,151,App,2026-11-25 11:27:08,Collected,2026-11-25 12:41:34,Duplicate booking ID
+B0253742,2026-11-26,Breakfast,I02,196,App,2026-11-25 06:58:17,No-show,,Duplicate booking ID
+B0254100,2026-11-26,LUNCH,I11,559,App,2026-11-26 12:21:22,Collected,2026-11-26 13:31:35,Duplicate booking ID
+B0254633,2026-11-27,Lunch,I05,386,Counter,2026-11-27 13:14:47,Collected,2026-11-27 13:14:47,Duplicate booking ID
+B0254653,2026-11-27,Lunch,I05,435,Counter,2026-11-27 13:37:32,Collected,2026-11-27 13:37:32,Duplicate booking ID
+B0254773,2026-11-28,Breakfast,I04,29,Counter,2026-11-28 09:04:48,Collected,2026-11-28 09:04:48,Duplicate booking ID
+B0254980,2026-11-30,Breakfast,I02,402,App,2026-11-29 12:12:30,Collected,2026-11-30 08:53:27,Duplicate booking ID
+B0255108,2026-11-30,Lunch,I06,667,App,2026-11-28 16:04:05,Collected,2026-11-30 13:36:52,Duplicate booking ID
+B0255175,2026-11-30,Lunch,I05,181,App,2026-11-29 12:55:09,Collected,2026-11-30 12:51:11,Duplicate booking ID
+B0255521,2026-12-01,Breakfast,I03,368,App,2026-11-29 07:33:36,Collected,2026-12-01 08:38:21,Duplicate booking ID
+B0256548,2026-12-02,Dinner,I15,79,App,2026-11-30 19:03:10,Collected,2026-12-02 19:10:41,Duplicate booking ID
+B0256782,2026-12-03,Lunch,I05,660,App,2026-12-01 12:29:54,Collected,2026-12-03 13:11:32,Duplicate booking ID
+B0257046,2026-12-03,Lunch,I05,155,Counter,2026-12-03 12:42:54,Collected,2026-12-03 12:42:54,Duplicate booking ID
+B0258040,2026-12-07,Lunch,I08,654,App,2026-12-06 15:26:08,Collected,,Duplicate booking ID
+B0258313,2026-12-08,Breakfast,I04,315,App,2026-12-06 06:31:32,Collected,2026-12-08 08:55:18,Duplicate booking ID
+B0258485,2026-12-08,Lunch,I05,470,App,2026-12-07 10:20:14,Collected,2026-12-08 12:20:32,Duplicate booking ID
+B0258537,2026-12-08,Lunch,I05,414,App,2026-12-07 14:51:13,Collected,2026-12-08 13:48:01,Duplicate booking ID
+B0259507,2026-12-10,Breakfast,I04,216,App,2026-12-09 07:00:55,Collected,2026-12-10 08:59:19,Duplicate booking ID
+B0259648,2026-12-10,Breakfast,I02,419,Counter,2026-12-10 09:06:27,Sold out,,Duplicate booking ID
+B0259712,2026-12-10,Lunch,I07,307,App,2026-12-08 15:17:53,Collected,2026-12-10 13:01:33,Duplicate booking ID
+B0259721,2026-12-10,Lunch,I07,103,App,2026-12-08 16:19:23,No-show,,Duplicate booking ID
+B0259999,2026-12-10,Lunch,I05,201,App,2026-12-10 12:27:58,Collected,2026-12-10 13:19:37,Duplicate booking ID
+B0260437,2026-12-11,Lunch,I05,13,App,2026-12-11 10:48:05,Collected,2026-12-11 12:57:59,Duplicate booking ID
+B0261734,2026-12-15,Dinner,I14,417,App,2026-12-15 19:29:23,Collected,2026-12-15 20:20:39,Duplicate booking ID
+B0262080,2026-12-16,Lunch,I10,61,App,2026-12-16 11:32:42,Collected,2026-12-16 12:31:49,Duplicate booking ID
+B0262861,2026-12-18,Breakfast,I04,6,App,2026-12-18 08:46:00,Sold out,,Duplicate booking ID
+B0263049,2026-12-18,Lunch,I05,55,App,2026-12-18 11:32:26,No-show,,Duplicate booking ID
+B0263366,2026-12-19,Lunch,I05,195,Counter,2026-12-19 12:10:55,Collected,2026-12-19 12:10:55,Duplicate booking ID
+B0263572,2026-12-21,Lunch,I06,706,App,2026-12-20 08:54:42,Collected,2026-12-21 12:34:08,Duplicate booking ID
+B0263664,2026-12-21,Lunch,I06,182,App,2026-12-20 15:35:21,Collected,2026-12-21 13:20:05,Duplicate booking ID
+B0263681,2026-12-21,Lunch,I06,731,App,2026-12-20 16:39:41,Collected,2026-12-21 13:37:35,Duplicate booking ID
+B0263813,2026-12-21,Lunch,I06,131,Counter,2026-12-21 12:45:26,Collected,2026-12-21 12:45:26,Duplicate booking ID
+B0264017,2026-12-22,Breakfast,I04,63,App,2026-12-22 06:48:32,Collected,2026-12-22 08:58:21,Duplicate booking ID
+B0264310,2026-12-22,Lunch,I07,455,Counter,2026-12-22 12:45:40,Collected,2026-12-22 12:45:40,Duplicate booking ID
+B0264484,2026-12-23,Breakfast,I02,696,App,2026-12-22 06:56:00,Collected,2026-12-23 08:48:38,Duplicate booking ID
+B0264577,2026-12-23,Lunch,I10,722,App,2026-12-21 09:26:47,No-show,,Duplicate booking ID
+B0264932,2026-12-23,Dinner,I15,722,App,2026-12-22 22:23:45,Collected,2026-12-23 20:03:30,Duplicate booking ID
+B0265337,2026-12-24,Dinner,I15,106,App,2026-12-22 21:23:01,Collected,2026-12-24 20:19:54,Duplicate booking ID
+TEST000,2026-02-22,Lunch,I06,364,App,2026-02-22 09:00:00,Collected,,Canteen closed on service date
+TEST001,2026-05-31,Breakfast,I04,380,App,2026-05-31 09:00:00,Collected,,Canteen closed on service date
+TEST002,2026-05-17,Dinner,I14,292,App,2026-05-17 09:00:00,Collected,,Canteen closed on service date
+TEST003,2026-03-08,Breakfast,I02,420,App,2026-03-08 09:00:00,No-show,,Canteen closed on service date
+TEST004,2025-09-21,Lunch,I07,526,App,2025-09-21 09:00:00,Collected,,Canteen closed on service date
+TEST005,2025-03-23,LUNCH,I06,559,Counter,2025-03-23 09:00:00,Collected,,Canteen closed on service date
+TEST006,2026-10-25,Breakfast,I02,498,App,2026-10-25 09:00:00,No-show,,Canteen closed on service date
+TEST007,2025-12-28,Dinner,I14,146,App,2025-12-28 09:00:00,Collected,,Canteen closed on service date
+TEST008,2025-07-27,Dinner,I15,497,App,2025-07-27 09:00:00,Collected,,Canteen closed on service date
+TEST009,2025-03-09,Lunch,I06,137,App,2025-03-09 09:00:00,Collected,,Canteen closed on service date
+TEST010,2025-09-21,Lunch,I12,148,App,2025-09-21 09:00:00,Collected,,Canteen closed on service date
+TEST011,2025-12-07,LUNCH,I07,110,App,2025-12-07 09:00:00,Collected,,Canteen closed on service date
+TEST012,2025-10-26,Lunch,I07,337,Counter,2025-10-26 09:00:00,Collected,,Canteen closed on service date
+TEST013,2025-08-03,Lunch,I05,99,Counter,2025-08-03 09:00:00,Collected,,Canteen closed on service date
+TEST014,2025-10-05,Breakfast,I03,453,App,2025-10-05 09:00:00,Collected,,Canteen closed on service date
+TEST015,2025-03-16,Dinner,I16,361,App,2025-03-16 09:00:00,Collected,,Canteen closed on service date
+TEST016,2025-09-21,Lunch,I07,592,App,2025-09-21 09:00:00,Collected,,Canteen closed on service date
+TEST017,2026-06-14,Lunch,I05,41,App,2026-06-14 09:00:00,Collected,,Canteen closed on service date
+TEST018,2026-08-30,Lunch,I08,312,App,2026-08-30 09:00:00,Collected,,Canteen closed on service date
+TEST019,2025-08-31,Dinner,I16,50,Counter,2025-08-31 09:00:00,Collected,,Canteen closed on service date
+TEST020,2025-03-30,Lunch,I07,501,Counter,2025-03-30 09:00:00,Collected,,Canteen closed on service date
+TEST021,2025-06-01,Lunch,I11,19,App,2025-06-01 09:00:00,Collected,,Canteen closed on service date
+TEST022,2025-11-30,Lunch,I06,664,App,2025-11-30 09:00:00,Collected,,Canteen closed on service date
+TEST023,2025-02-16,Lunch,I05,674,Counter,2025-02-16 09:00:00,Collected,,Canteen closed on service date
+TEST024,2026-09-20,Lunch,I10,704,App,2026-09-20 09:00:00,Sold out,,Canteen closed on service date
+TEST025,2025-12-28,Dinner,I14,564,App,2025-12-28 09:00:00,No-show,,Canteen closed on service date
+TEST026,2025-08-31,Breakfast,I03,538,App,2025-08-31 09:00:00,Collected,,Canteen closed on service date
+TEST027,2026-12-20,Breakfast,I03,394,App,2026-12-20 09:00:00,Collected,,Canteen closed on service date
+TEST028,2026-04-12,Lunch,I06,336,App,2026-04-12 09:00:00,Collected,,Canteen closed on service date
+TEST029,2026-11-01,Dinner,I16,429,App,2026-11-01 09:00:00,Collected,,Canteen closed on service date
+TEST030,2025-03-02,Breakfast,I03,557,App,2025-03-02 09:00:00,Collected,,Canteen closed on service date
+TEST031,2025-03-09,Breakfast,I03,551,App,2025-03-09 09:00:00,Collected,,Canteen closed on service date
+TEST032,2025-02-23,Dinner,I16,145,Counter,2025-02-23 09:00:00,Collected,,Canteen closed on service date
+TEST033,2025-09-14,Breakfast,I03,,App,2025-09-14 09:00:00,Collected,,Canteen closed on service date
+TEST034,2026-09-06,Lunch,I06,331,App,2026-09-06 09:00:00,Collected,,Canteen closed on service date
+TEST035,2025-01-05,Lunch,I10,645,App,2025-01-05 09:00:00,Collected,,Canteen closed on service date
+TEST036,2025-12-28, Breakfast ,I04,94,App,2025-12-28 09:00:00,Collected,,Canteen closed on service date
+TEST037,2025-08-10,Lunch,I06,581,Counter,2025-08-10 09:00:00,Collected,,Canteen closed on service date
+TEST038,2026-05-17,Lunch,I07,210,App,2026-05-17 09:00:00,Collected,,Canteen closed on service date
+TEST039,2025-09-28,Lunch,I09,484,App,2025-09-28 09:00:00,Collected,,Canteen closed on service date

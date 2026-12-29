@@ -1,0 +1,34 @@
+measure,session,SQL,Excel,DAX,agrees
+Bookings,Breakfast,62500.0,62500,62500.0,True
+Bookings,Dinner,40409.0,40409,40409.0,True
+Bookings,Lunch,160731.0,160731,160731.0,True
+Cancelled,Breakfast,2232.0,2232,2232.0,True
+Cancelled,Dinner,1385.0,1385,1385.0,True
+Cancelled,Lunch,5792.0,5792,5792.0,True
+Collected,Breakfast,52720.0,52720,52720.0,True
+Collected,Dinner,33901.0,33901,33901.0,True
+Collected,Lunch,136791.0,136791,136791.0,True
+Leftover cost (INR),Breakfast,430030.0,430030,430030.0,True
+Leftover cost (INR),Dinner,513569.0,513569,513569.0,True
+Leftover cost (INR),Lunch,1795818.0,1795818,1795818.0,True
+Leftover portions,Breakfast,14566.0,14566,14566.0,True
+Leftover portions,Dinner,10110.0,10110,10110.0,True
+Leftover portions,Lunch,26658.0,26658,26658.0,True
+Meals wanted,Breakfast,56764.0,56764,56764.0,True
+Meals wanted,Dinner,36676.0,36676,36676.0,True
+Meals wanted,Lunch,145900.0,145900,145900.0,True
+No-show,Breakfast,3504.0,3504,3504.0,True
+No-show,Dinner,2348.0,2348,2348.0,True
+No-show,Lunch,9039.0,9039,9039.0,True
+Portions prepared,Breakfast,67665.0,67665,67665.0,True
+Portions prepared,Dinner,44275.0,44275,44275.0,True
+Portions prepared,Lunch,164480.0,164480,164480.0,True
+Portions served,Breakfast,53099.0,53099,53099.0,True
+Portions served,Dinner,34165.0,34165,34165.0,True
+Portions served,Lunch,137822.0,137822,137822.0,True
+Recommended portions,Breakfast,510.0,510,510.0,True
+Recommended portions,Dinner,343.0,343,343.0,True
+Recommended portions,Lunch,1303.0,1303,1303.0,True
+Sold out,Breakfast,4044.0,4044,4044.0,True
+Sold out,Dinner,2775.0,2775,2775.0,True
+Sold out,Lunch,9109.0,9109,9109.0,True

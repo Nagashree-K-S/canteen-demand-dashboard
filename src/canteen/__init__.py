@@ -1,0 +1,1 @@
+"""Canteen demand analytics package."""

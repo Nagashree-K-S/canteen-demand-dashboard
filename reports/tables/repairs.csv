@@ -1,0 +1,6 @@
+repair,rows
+Service date in dd/mm/yyyy,5315
+Session name tidied,7891
+Missing or invalid dish set to Unknown,931
+Missing customer set to Unknown,1284
+Collected but no time recorded (left blank),675

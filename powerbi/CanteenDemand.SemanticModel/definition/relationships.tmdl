@@ -1,0 +1,43 @@
+relationship e73504b2-a4af-5353-b439-220deb6efdaf
+	fromColumn: Booking.'Service date'
+	toColumn: Date.Date
+
+relationship 3ae74128-d6b6-56a5-a7ad-aaae89c7b4a9
+	fromColumn: Booking.'Session ID'
+	toColumn: Session.'Session ID'
+
+relationship 9192c560-259f-5876-bd14-b90e82f2374e
+	fromColumn: Booking.'Item ID'
+	toColumn: Dish.'Item ID'
+
+relationship 911dd888-67dc-5dc4-8751-71a8b289733f
+	fromColumn: Production.'Service date'
+	toColumn: Date.Date
+
+relationship 8b64997e-4c1c-5484-9cf3-5e4df46b0c48
+	fromColumn: Production.'Session ID'
+	toColumn: Session.'Session ID'
+
+relationship ad30af2a-e249-5320-ac73-6e85e8c78b85
+	fromColumn: Production.'Item ID'
+	toColumn: Dish.'Item ID'
+
+relationship b71a5fec-4bda-5629-9ce4-992702fc6e09
+	fromColumn: Forecast.'Service date'
+	toColumn: Date.Date
+
+relationship cebc43d8-bcce-58a3-9c9a-69cb7a0381c4
+	fromColumn: Forecast.'Session ID'
+	toColumn: Session.'Session ID'
+
+relationship 33313b79-dda6-540a-a03a-439a0d4f3988
+	fromColumn: 'Cooking plan'.'Service date'
+	toColumn: Date.Date
+
+relationship 7c76716b-48e8-548f-b0d7-f180c72570c2
+	fromColumn: 'Cooking plan'.'Session ID'
+	toColumn: Session.'Session ID'
+
+relationship 402cea44-11b4-556f-b22b-cb7f5309fa57
+	fromColumn: 'Cooking plan'.'Item ID'
+	toColumn: Dish.'Item ID'
